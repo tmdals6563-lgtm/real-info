@@ -98,12 +98,13 @@
           var d = parts[0], t = parts[1] || '';
           if (Object.prototype.hasOwnProperty.call(DAY_IDX, d) && /^\d{1,2}:\d{2}$/.test(t)) {
             var tp = t.split(':');
-            var minute = parseInt(tp[0], 10) * 60 + parseInt(tp[1], 10);
+            var th = parseInt(tp[0], 10), tm = parseInt(tp[1], 10);
+            var minute = th * 60 + tm;
             if (minute >= 0 && minute < 1440) {
               visitMode = 'custom';
               visitCustom = {
                 weekday: DAY_IDX[d], minute: minute, week: null, date: null,
-                dayKo: DAY_KO[d], hhmm: pad2(tp[0]) + ':' + pad2(tp[1])
+                dayKo: DAY_KO[d], hhmm: pad2(th) + ':' + pad2(tm)
               };
               if (visitDaySel) visitDaySel.value = d;
               if (visitTimeInp) visitTimeInp.value = visitCustom.hhmm;
@@ -569,11 +570,12 @@
     }
     if (!d || !t || !Object.prototype.hasOwnProperty.call(DAY_IDX, d)) return;
     var tp = t.split(':');
-    var minute = parseInt(tp[0], 10) * 60 + parseInt(tp[1], 10);
+    var th = parseInt(tp[0], 10), tm = parseInt(tp[1], 10);
+    var minute = th * 60 + tm;
     if (!(minute >= 0 && minute < 1440)) return;
     setVisit('custom', {
       weekday: DAY_IDX[d], minute: minute, week: null, date: null,
-      dayKo: DAY_KO[d], hhmm: pad2(tp[0]) + ':' + pad2(tp[1])
+      dayKo: DAY_KO[d], hhmm: pad2(th) + ':' + pad2(tm)
     });
   }
   if (visitDaySel) visitDaySel.addEventListener('change', onCustomChange);
