@@ -109,7 +109,10 @@
         "post_month": "2026.12",
         "source_url": "https://blog.naver.com/dal_darang/224528544320",
         "blog_name": "해달네 육아 홈"
-      }
+      },
+      "lat": 36.4834752368316,
+      "lng": 127.263765651298,
+      "kakao_place_url": "https://place.map.kakao.com/1864782775"
     },
     {
       "id": "sejong-naseong-fondcurry",
@@ -238,7 +241,10 @@
         "post_month": "2026.12",
         "source_url": "https://blog.naver.com/wittyjinjin/224527003012",
         "blog_name": "여움네"
-      }
+      },
+      "lat": 36.49172089780334,
+      "lng": 127.26127577565589,
+      "kakao_place_url": "https://place.map.kakao.com/489339616"
     },
     {
       "id": "sejong-naseong-stayinterview",
@@ -289,7 +295,10 @@
         "post_month": "2026.12",
         "source_url": "https://blog.naver.com/melbourn-u/224530464189",
         "blog_name": "-"
-      }
+      },
+      "lat": 36.490230238998535,
+      "lng": 127.26093037738832,
+      "kakao_place_url": "https://place.map.kakao.com/692322828"
     },
     {
       "id": "sejong-naseong-suttori",
@@ -366,7 +375,10 @@
         "post_month": "2026.12",
         "source_url": "https://blog.naver.com/businessbridge/224525894821",
         "blog_name": "린레벤의 취향기록"
-      }
+      },
+      "lat": 36.4913056163064,
+      "lng": 127.260794477603,
+      "kakao_place_url": "https://place.map.kakao.com/602800599"
     },
     {
       "id": "sejong-naseong-sangsangnakji",
@@ -417,7 +429,10 @@
         "post_month": "2026.12",
         "source_url": "https://blog.naver.com/jgaeun4482/224530406437",
         "blog_name": "가니홈 | 맛집 • 리빙"
-      }
+      },
+      "lat": 36.4905004376356,
+      "lng": 127.257681367599,
+      "kakao_place_url": "https://place.map.kakao.com/453997782"
     },
     {
       "id": "sejong-naseong-papyeongok",
@@ -494,7 +509,10 @@
         "post_month": "2026.12",
         "source_url": "https://blog.naver.com/hodori_cre/224528827524",
         "blog_name": "Sway ✨️ hodori_cre"
-      }
+      },
+      "lat": 36.48885375595389,
+      "lng": 127.25988228301256,
+      "kakao_place_url": "https://place.map.kakao.com/508367335"
     },
     {
       "id": "sejong-naseong-toriaez",
@@ -597,7 +615,10 @@
         "post_month": "2026.12",
         "source_url": "https://blog.naver.com/all-daon0511/224525784074",
         "blog_name": "all-daon0511님의 블로그"
-      }
+      },
+      "lat": 36.4900929439966,
+      "lng": 127.257760372507,
+      "kakao_place_url": "https://place.map.kakao.com/1554850295"
     },
     {
       "id": "sejong-naseong-pastaio",
@@ -648,7 +669,10 @@
         "post_month": "2026.12",
         "source_url": "https://blog.naver.com/jingkeminkong/224513854957",
         "blog_name": "민콩단콩 일상모음"
-      }
+      },
+      "lat": 36.4878866737265,
+      "lng": 127.26118477856596,
+      "kakao_place_url": "https://place.map.kakao.com/1294734876"
     },
     {
       "id": "sejong-naseong-frankfinbar",
@@ -750,7 +774,10 @@
         "post_month": "2026.12",
         "source_url": "https://blog.naver.com/bloomyesom/224520757117",
         "blog_name": "일상의 행복한 기록들♡꙳"
-      }
+      },
+      "lat": 36.49159821795765,
+      "lng": 127.25885128491713,
+      "kakao_place_url": "https://place.map.kakao.com/1130293739"
     },
     {
       "id": "sejong-naseong-pongdangshabu",
@@ -827,7 +854,10 @@
         "post_month": "2026.12",
         "source_url": "https://blog.naver.com/jojojo1982/224519442808",
         "blog_name": "먹고 보고 쓰는 하루♡"
-      }
+      },
+      "lat": 36.49051485604501,
+      "lng": 127.25768141535723,
+      "kakao_place_url": "https://place.map.kakao.com/2142524291"
     }
   ]
 }

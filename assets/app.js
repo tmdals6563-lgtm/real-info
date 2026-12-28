@@ -9,6 +9,7 @@
   } catch (e) {
     return;
   }
+  var base = dataEl.getAttribute('data-base') || '';
 
   var chipButtons = Array.prototype.slice.call(document.querySelectorAll('.chip[data-chip]'));
   var cards = Array.prototype.slice.call(document.querySelectorAll('.card[data-place-id]'));
@@ -17,6 +18,11 @@
   var emptyState = document.getElementById('empty-state');
   var unconfirmedSection = document.getElementById('unconfirmed-section');
   var totalAll = places.length;
+
+  var mapPanel = document.getElementById('map-panel');
+  var mapEl = document.getElementById('places-map');
+  var mapFallback = document.getElementById('map-fallback');
+  var mapNote = document.getElementById('map-note');
 
   var chipGroup = {};
   chipButtons.forEach(function (btn) {
@@ -27,6 +33,13 @@
   places.forEach(function (p) { placeById[p.id] = p; });
 
   var selected = [];
+  var lastVisible = null;
+  var mapApi = null;
+
+  function hasGeo(p) {
+    return p && typeof p.lat === 'number' && typeof p.lng === 'number' &&
+      isFinite(p.lat) && isFinite(p.lng);
+  }
 
   function readFromUrl() {
     try {
@@ -71,10 +84,146 @@
     return true;
   }
 
+  /* ---------------- 카카오맵 ---------------- */
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function infoHtml(p) {
+    var tags = (p.tags && p.tags.length)
+      ? '<p class="iw-tags">' + p.tags.map(esc).join(' · ') + '</p>'
+      : '<p class="iw-tags iw-muted">교차 확인 중</p>';
+    return '<div class="iw">' +
+      '<p class="iw-title">' + esc(p.name) + '</p>' +
+      tags +
+      '<p class="iw-link"><a href="' + esc(base + p.url) + '">주차·혼밥 정보 보기 →</a></p>' +
+      '</div>';
+  }
+
+  function useMapFallback() {
+    if (mapEl) mapEl.hidden = true;
+    if (mapFallback) mapFallback.hidden = false;
+    if (mapNote) mapNote.hidden = true;
+    if (mapPanel) mapPanel.classList.add('is-fallback');
+  }
+
+  function setupMap() {
+    var kakao = window.kakao;
+    var geoPlaces = places.filter(hasGeo);
+    if (!kakao || !kakao.maps || !mapEl || !geoPlaces.length) {
+      useMapFallback();
+      return;
+    }
+    var first = geoPlaces[0];
+    var map = new kakao.maps.Map(mapEl, {
+      center: new kakao.maps.LatLng(first.lat, first.lng),
+      level: 4
+    });
+    var infoWindow = new kakao.maps.InfoWindow({ removable: true, disableAutoPan: false });
+    var markers = {};
+
+    geoPlaces.forEach(function (p) {
+      var marker = new kakao.maps.Marker({
+        position: new kakao.maps.LatLng(p.lat, p.lng),
+        title: p.name
+      });
+      markers[p.id] = { marker: marker, place: p };
+      kakao.maps.event.addListener(marker, 'click', function () {
+        infoWindow.setContent(infoHtml(p));
+        infoWindow.open(map, marker);
+        mapApi.currentId = p.id;
+      });
+    });
+    kakao.maps.event.addListener(map, 'click', function () {
+      infoWindow.close();
+      mapApi.currentId = null;
+    });
+
+    mapEl.hidden = false;
+    if (mapFallback) mapFallback.hidden = true;
+    if (mapPanel) mapPanel.classList.remove('is-fallback');
+    if (mapNote) mapNote.hidden = false;
+
+    mapApi = {
+      map: map,
+      markers: markers,
+      infoWindow: infoWindow,
+      currentId: null,
+      LatLng: kakao.maps.LatLng,
+      LatLngBounds: kakao.maps.LatLngBounds
+    };
+
+    if (lastVisible) syncMap(lastVisible);
+  }
+
+  function syncMap(visible) {
+    if (!mapApi || !mapApi.map) return;
+    var map = mapApi.map;
+    var info = mapApi.infoWindow;
+    var bounds = new mapApi.LatLngBounds();
+    var shown = 0;
+    var only = null;
+    var noGeoVisible = 0;
+
+    Object.keys(mapApi.markers).forEach(function (id) {
+      var rec = mapApi.markers[id];
+      if (visible[id]) {
+        rec.marker.setMap(map);
+        bounds.extend(rec.marker.getPosition());
+        shown += 1;
+        only = rec.place;
+      } else {
+        rec.marker.setMap(null);
+      }
+    });
+    places.forEach(function (p) {
+      if (visible[p.id] && !hasGeo(p)) noGeoVisible += 1;
+    });
+
+    if (mapApi.currentId && !visible[mapApi.currentId]) {
+      info.close();
+      mapApi.currentId = null;
+    }
+
+    if (shown === 1 && only) {
+      map.setCenter(new mapApi.LatLng(only.lat, only.lng));
+      map.setLevel(4);
+    } else if (shown > 1) {
+      map.setBounds(bounds, 40, 40, 40, 40);
+    }
+
+    if (mapNote) {
+      var text = '지도에 ' + shown + '곳 표시';
+      if (noGeoVisible > 0) text += ' · 좌표 미확인 ' + noGeoVisible + '곳은 목록에만 표시';
+      mapNote.textContent = text;
+    }
+  }
+
+  function initMap() {
+    if (!mapEl || !mapPanel) return;
+    if (!(window.kakao && window.kakao.maps && typeof window.kakao.maps.load === 'function')) {
+      useMapFallback();
+      return;
+    }
+    try {
+      window.kakao.maps.load(function () {
+        try { setupMap(); } catch (e) { useMapFallback(); }
+      });
+    } catch (e) {
+      useMapFallback();
+    }
+  }
+
+  /* ---------------- 필터 ---------------- */
+
   function apply() {
     var byGroup = groupSelections();
     var anyFilter = selected.length > 0;
     var visibleConfirmed = 0;
+    var visible = {};
 
     cards.forEach(function (card) {
       var place = placeById[card.getAttribute('data-place-id')];
@@ -83,6 +232,7 @@
       var show = isConfirmed ? matches(place, byGroup, null) : !anyFilter;
       if (isConfirmed && show) visibleConfirmed++;
       card.hidden = !show;
+      if (show) visible[place.id] = true;
     });
 
     chipButtons.forEach(function (btn) {
@@ -106,6 +256,9 @@
     }
     if (emptyState) emptyState.hidden = !(anyFilter && visibleConfirmed === 0);
     if (resetBtn) resetBtn.hidden = !anyFilter;
+
+    lastVisible = visible;
+    syncMap(visible);
   }
 
   chipButtons.forEach(function (btn) {
@@ -129,4 +282,5 @@
 
   readFromUrl();
   apply();
+  initMap();
 })();

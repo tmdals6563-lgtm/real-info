@@ -108,7 +108,10 @@
         "post_month": "2026.12",
         "source_url": "https://blog.naver.com/eduvia365/224522480721",
         "blog_name": "대학입시전문 코치"
-      }
+      },
+      "lat": 36.51426052319902,
+      "lng": 127.2584098504907,
+      "kakao_place_url": "https://place.map.kakao.com/27528877"
     },
     {
       "id": "sejong-dodam-gogimyeongjak",
@@ -223,7 +226,10 @@
         "post_month": "2026.12",
         "source_url": "https://blog.naver.com/tjsgud8240/224530093108",
         "blog_name": "놀며 배우는 육아여행"
-      }
+      },
+      "lat": 36.51500775280653,
+      "lng": 127.25791330645434,
+      "kakao_place_url": "https://place.map.kakao.com/1231248603"
     },
     {
       "id": "sejong-dodam-uridae",
@@ -326,7 +332,10 @@
         "post_month": "2026.08",
         "source_url": "https://blog.naver.com/jinmaggie/224383188747",
         "blog_name": "먀꿈's Blog"
-      }
+      },
+      "lat": 36.512853571831,
+      "lng": 127.25894102759,
+      "kakao_place_url": "https://place.map.kakao.com/1749238149"
     },
     {
       "id": "sejong-dodam-izakayaoneul",
@@ -478,7 +487,10 @@
         "post_month": "2026.12",
         "source_url": "https://blog.naver.com/thoreau-/224506457366",
         "blog_name": "채리피킹"
-      }
+      },
+      "lat": 36.51346989377982,
+      "lng": 127.25814040903363,
+      "kakao_place_url": "https://place.map.kakao.com/642980253"
     },
     {
       "id": "sejong-dodam-yakdolgoljip",
@@ -529,7 +541,10 @@
         "post_month": "2026.12",
         "source_url": "https://blog.naver.com/jasjas33/224529144005",
         "blog_name": "내가 좋아하는 모든 것"
-      }
+      },
+      "lat": 36.51320113689999,
+      "lng": 127.2582388732865,
+      "kakao_place_url": "https://place.map.kakao.com/222222149"
     },
     {
       "id": "sejong-dodam-matchandeul",
@@ -580,7 +595,10 @@
         "post_month": "2026.12",
         "source_url": "https://blog.naver.com/kimge1219/224514741733",
         "blog_name": "젤리콧의 소소한 하루모음zip"
-      }
+      },
+      "lat": 36.5143660951707,
+      "lng": 127.257930155831,
+      "kakao_place_url": "https://place.map.kakao.com/2086114315"
     },
     {
       "id": "sejong-dodam-honma",
@@ -631,7 +649,10 @@
         "post_month": "2026.12",
         "source_url": "https://blog.naver.com/happylog26/224502129102",
         "blog_name": "슬기로운 살림•뷰티로그"
-      }
+      },
+      "lat": null,
+      "lng": null,
+      "kakao_place_url": null
     },
     {
       "id": "sejong-dodam-onggimukbang",
@@ -682,7 +703,10 @@
         "post_month": "2026.12",
         "source_url": "https://blog.naver.com/thoreau-/224506385904",
         "blog_name": "채리피킹"
-      }
+      },
+      "lat": 36.5151197242542,
+      "lng": 127.257807620383,
+      "kakao_place_url": "https://place.map.kakao.com/1140920765"
     },
     {
       "id": "sejong-dodam-bareungogi",
@@ -733,7 +757,10 @@
         "post_month": "2026.11",
         "source_url": "https://blog.naver.com/strangeplayground/224493770347",
         "blog_name": "숨만 쉬어도 재밌고 싶다"
-      }
+      },
+      "lat": null,
+      "lng": null,
+      "kakao_place_url": null
     },
     {
       "id": "sejong-dodam-tteudon",
@@ -751,7 +778,10 @@
       "filters": [],
       "tags": [],
       "disputed": [],
-      "lead_quote": null
+      "lead_quote": null,
+      "lat": 36.514271859636594,
+      "lng": 127.25941463363951,
+      "kakao_place_url": "https://place.map.kakao.com/1528081424"
     }
   ]
 }
