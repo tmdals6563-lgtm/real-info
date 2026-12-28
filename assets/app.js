@@ -10,6 +10,7 @@
     return;
   }
   var base = dataEl.getAttribute('data-base') || '';
+  var RH = window.RealInfoHours || null;
 
   var chipButtons = Array.prototype.slice.call(document.querySelectorAll('.chip[data-chip]'));
   var cards = Array.prototype.slice.call(document.querySelectorAll('.card[data-place-id]'));
@@ -19,6 +20,12 @@
   var emptyState = document.getElementById('empty-state');
   var unconfirmedSection = document.getElementById('unconfirmed-section');
   var totalAll = places.length;
+
+  var searchInput = document.getElementById('search-input');
+  var searchClear = document.getElementById('search-clear');
+  var visitChips = Array.prototype.slice.call(document.querySelectorAll('.vchip[data-visit]'));
+  var visitDaySel = document.getElementById('visit-day');
+  var visitTimeInp = document.getElementById('visit-time');
 
   var browse = document.getElementById('browse');
   var viewBtns = Array.prototype.slice.call(document.querySelectorAll('.view-btn[data-view]'));
@@ -33,6 +40,11 @@
     cardById[card.getAttribute('data-place-id')] = card;
   });
 
+  var statusSlots = {};
+  Array.prototype.forEach.call(document.querySelectorAll('[data-status-for]'), function (el) {
+    statusSlots[el.getAttribute('data-status-for')] = el;
+  });
+
   var chipGroup = {};
   chipButtons.forEach(function (btn) {
     chipGroup[btn.getAttribute('data-chip')] = btn.getAttribute('data-group');
@@ -42,9 +54,20 @@
   places.forEach(function (p) { placeById[p.id] = p; });
 
   var selected = [];
+  var query = '';
+  var visitMode = 'all'; /* all | now | +1h | +2h | +3h | custom */
+  var visitCustom = null; /* {weekday, minute, week:null, date:null, dayKo, hhmm} */
+  var placeStatus = {};
   var lastVisible = null;
   var mapApi = null;
   var hoverOpenedId = null;
+  var urlTimer = null;
+
+  var DAYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'];
+  var DAY_KO = { mon: '월', tue: '화', wed: '수', thu: '목', fri: '금', sat: '토', sun: '일' };
+  var DAY_IDX = { mon: 0, tue: 1, wed: 2, thu: 3, fri: 4, sat: 5, sun: 6 };
+
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
 
   function hasGeo(p) {
     return p && typeof p.lat === 'number' && typeof p.lng === 'number' &&
@@ -55,11 +78,50 @@
     try {
       var params = new URLSearchParams(window.location.search);
       var f = params.get('f');
-      if (!f) return;
-      selected = f.split(',').map(function (s) { return s.trim(); }).filter(function (id) {
-        return Object.prototype.hasOwnProperty.call(chipGroup, id);
-      });
+      if (f) {
+        selected = f.split(',').map(function (s) { return s.trim(); }).filter(function (id) {
+          return Object.prototype.hasOwnProperty.call(chipGroup, id);
+        });
+      }
+      var q = params.get('q');
+      if (q && searchInput) {
+        query = q;
+        searchInput.value = q;
+        if (searchClear) searchClear.hidden = false;
+      }
+      var v = params.get('visit');
+      if (v) {
+        if (v === 'now' || v === '+1h' || v === '+2h' || v === '+3h') {
+          visitMode = v;
+        } else if (v.indexOf(',') !== -1) {
+          var parts = v.split(',');
+          var d = parts[0], t = parts[1] || '';
+          if (Object.prototype.hasOwnProperty.call(DAY_IDX, d) && /^\d{1,2}:\d{2}$/.test(t)) {
+            var tp = t.split(':');
+            var minute = parseInt(tp[0], 10) * 60 + parseInt(tp[1], 10);
+            if (minute >= 0 && minute < 1440) {
+              visitMode = 'custom';
+              visitCustom = {
+                weekday: DAY_IDX[d], minute: minute, week: null, date: null,
+                dayKo: DAY_KO[d], hhmm: pad2(tp[0]) + ':' + pad2(tp[1])
+              };
+              if (visitDaySel) visitDaySel.value = d;
+              if (visitTimeInp) visitTimeInp.value = visitCustom.hhmm;
+            }
+          }
+        }
+      }
     } catch (e) { /* noop */ }
+    syncVisitButtons();
+  }
+
+  function visitParam() {
+    if (visitMode === 'all') return null;
+    if (visitMode === 'custom' && visitCustom) {
+      return DAYS[visitCustom.weekday] + ',' +
+        pad2(Math.floor(visitCustom.minute / 60)) + ':' + pad2(visitCustom.minute % 60);
+    }
+    return visitMode;
   }
 
   function writeToUrl() {
@@ -67,8 +129,19 @@
       var url = new URL(window.location.href);
       if (selected.length) url.searchParams.set('f', selected.join(','));
       else url.searchParams.delete('f');
+      var q = query.trim();
+      if (q) url.searchParams.set('q', q);
+      else url.searchParams.delete('q');
+      var v = visitParam();
+      if (v) url.searchParams.set('visit', v);
+      else url.searchParams.delete('visit');
       window.history.replaceState(null, '', url.toString());
     } catch (e) { /* noop */ }
+  }
+
+  function scheduleUrlWrite() {
+    if (urlTimer) window.clearTimeout(urlTimer);
+    urlTimer = window.setTimeout(writeToUrl, 150);
   }
 
   function groupSelections() {
@@ -94,6 +167,44 @@
     return true;
   }
 
+  /* ---------------- 방문 시각 컨텍스트 ---------------- */
+
+  function currentContext() {
+    if (!RH) return { ctx: null, prefix: false, label: '' };
+    if (visitMode === 'now') {
+      return { ctx: RH.kstNow(), prefix: false, label: '지금' };
+    }
+    if (visitMode === '+1h' || visitMode === '+2h' || visitMode === '+3h') {
+      var add = parseInt(visitMode.charAt(1), 10) * 60;
+      return { ctx: RH.kstNow(Date.now() + add * 60000), prefix: true, label: '+' + (add / 60) + '시간' };
+    }
+    if (visitMode === 'custom' && visitCustom) {
+      return { ctx: visitCustom, prefix: true, label: visitCustom.dayKo + ' ' + visitCustom.hhmm };
+    }
+    return { ctx: RH.kstNow(), prefix: false, label: '' };
+  }
+
+  function syncVisitButtons() {
+    visitChips.forEach(function (b) {
+      var mode = b.getAttribute('data-visit');
+      var on = (visitMode === 'custom') ? false : (mode === visitMode);
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if (visitMode !== 'custom') {
+      if (visitDaySel) visitDaySel.value = '';
+      if (visitTimeInp) visitTimeInp.value = '';
+    }
+  }
+
+  function setVisit(mode, custom) {
+    visitMode = mode;
+    visitCustom = custom || null;
+    syncVisitButtons();
+    apply();
+    writeToUrl();
+  }
+
   /* ---------------- 카드 ↔ 지도 연동 ---------------- */
 
   function esc(s) {
@@ -106,8 +217,13 @@
     var tags = (p.tags && p.tags.length)
       ? '<p class="iw-tags">' + p.tags.map(esc).join(' · ') + '</p>'
       : '<p class="iw-tags iw-muted">교차 확인 중</p>';
+    var slot = statusSlots[p.id];
+    var status = slot && slot.textContent
+      ? '<p class="iw-status" data-status="' + esc(slot.getAttribute('data-status') || '') + '">' + esc(slot.textContent) + '</p>'
+      : '';
     return '<div class="iw">' +
       '<p class="iw-title">' + esc(p.name) + '</p>' +
+      status +
       tags +
       '<p class="iw-link"><a href="' + esc(base + p.url) + '">주차·혼밥 정보 보기 →</a></p>' +
       '</div>';
@@ -288,47 +404,85 @@
     });
   });
 
-  /* ---------------- 필터 ---------------- */
+  /* ---------------- 필터 · 검색 · 방문 시각 ---------------- */
 
   function apply() {
     var byGroup = groupSelections();
-    var anyFilter = selected.length > 0;
-    var visibleConfirmed = 0;
-    var visible = {};
+    var q = query.trim().toLowerCase();
+    var visitActive = visitMode !== 'all';
+    var cur = currentContext();
+    var anyPredicate = selected.length > 0 || q.length > 0 || visitActive;
 
+    /* 1) 모든 장소의 상태 배지 갱신 (선택 시각 또는 지금 기준) */
+    places.forEach(function (p) {
+      var slot = statusSlots[p.id];
+      var st = { state: 'unknown' };
+      if (RH && cur.ctx) st = RH.evalAt(p.hours, cur.ctx);
+      var label = RH ? RH.labelFor(st, cur.ctx || {}, cur.prefix) : '시간 확인';
+      placeStatus[p.id] = st;
+      if (slot) {
+        slot.textContent = label;
+        slot.setAttribute('data-status', st.state);
+      }
+    });
+
+    /* 2) 카드 표시/숨김 */
+    var visible = {};
+    var visibleCount = 0;
+    var visibleUnconfirmed = 0;
     cards.forEach(function (card) {
       var place = placeById[card.getAttribute('data-place-id')];
       if (!place) return;
       var isConfirmed = card.getAttribute('data-confirmed') === 'true';
-      var show = isConfirmed ? matches(place, byGroup, null) : !anyFilter;
-      if (isConfirmed && show) visibleConfirmed++;
+      var show = true;
+      if (selected.length) show = matches(place, byGroup, null);
+      if (show && q) show = (place.search || '').indexOf(q) !== -1;
+      if (show && visitActive) show = RH ? RH.isOpenState(placeStatus[place.id]) : true;
+      if (show) {
+        visible[place.id] = true;
+        visibleCount += 1;
+        if (!isConfirmed) visibleUnconfirmed += 1;
+      }
       card.hidden = !show;
-      if (show) visible[place.id] = true;
     });
 
+    /* 3) 조건 칩 건수·가능 여부 (검색·방문 시각과 동시 적용) */
     chipButtons.forEach(function (btn) {
       var id = btn.getAttribute('data-chip');
       var grp = btn.getAttribute('data-group');
       var isSel = selected.indexOf(id) !== -1;
-      var count = places.filter(function (p) {
-        return p.confirmed && p.filters.indexOf(id) !== -1 && matches(p, byGroup, grp);
-      }).length;
+      var count = 0;
+      if (!isSel) {
+        count = places.filter(function (p) {
+          if (!p.confirmed || p.filters.indexOf(id) === -1) return false;
+          if (!matches(p, byGroup, grp)) return false;
+          if (q && (p.search || '').indexOf(q) === -1) return false;
+          if (visitActive && !(RH && RH.isOpenState(placeStatus[p.id]))) return false;
+          return true;
+        }).length;
+      }
       var countEl = btn.querySelector('.chip-count');
-      if (countEl) countEl.textContent = String(count);
+      if (!isSel && countEl) countEl.textContent = String(count);
       btn.setAttribute('aria-pressed', isSel ? 'true' : 'false');
       btn.disabled = !isSel && count === 0;
     });
 
-    if (unconfirmedSection) unconfirmedSection.hidden = anyFilter;
-    var shown = anyFilter ? visibleConfirmed : totalAll;
-    if (resultCount) {
-      resultCount.textContent = anyFilter
-        ? '조건에 맞는 곳 ' + visibleConfirmed + '곳'
-        : '전체 ' + totalAll + '곳';
+    if (unconfirmedSection) {
+      unconfirmedSection.hidden = anyPredicate ? (visibleUnconfirmed === 0) : false;
     }
-    if (headerCount) headerCount.textContent = shown + '곳';
-    if (emptyState) emptyState.hidden = !(anyFilter && visibleConfirmed === 0);
-    if (resetBtn) resetBtn.hidden = !anyFilter;
+
+    if (resultCount) {
+      if (!anyPredicate) {
+        resultCount.textContent = '전체 ' + totalAll + '곳';
+      } else if (visitActive) {
+        resultCount.textContent = cur.label + ' 영업 중 ' + visibleCount + '곳';
+      } else {
+        resultCount.textContent = '조건에 맞는 곳 ' + visibleCount + '곳';
+      }
+    }
+    if (headerCount) headerCount.textContent = (anyPredicate ? visibleCount : totalAll) + '곳';
+    if (emptyState) emptyState.hidden = !(anyPredicate && visibleCount === 0);
+    if (resetBtn) resetBtn.hidden = !anyPredicate;
 
     lastVisible = visible;
     syncMap(visible);
@@ -348,10 +502,87 @@
   if (resetBtn) {
     resetBtn.addEventListener('click', function () {
       selected = [];
+      query = '';
+      if (searchInput) searchInput.value = '';
+      if (searchClear) searchClear.hidden = true;
+      visitMode = 'all';
+      visitCustom = null;
+      syncVisitButtons();
       apply();
       writeToUrl();
     });
   }
+
+  /* 검색창 */
+  if (searchInput) {
+    searchInput.addEventListener('input', function () {
+      query = searchInput.value || '';
+      if (searchClear) searchClear.hidden = !query;
+      apply();
+      scheduleUrlWrite();
+    });
+    searchInput.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape' && query) {
+        query = '';
+        searchInput.value = '';
+        if (searchClear) searchClear.hidden = true;
+        apply();
+        writeToUrl();
+      }
+    });
+  }
+  if (searchClear) {
+    searchClear.addEventListener('click', function () {
+      query = '';
+      if (searchInput) {
+        searchInput.value = '';
+        searchInput.focus();
+      }
+      searchClear.hidden = true;
+      apply();
+      writeToUrl();
+    });
+  }
+
+  /* 방문 시각: 빠른 선택 칩 */
+  visitChips.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var mode = btn.getAttribute('data-visit');
+      if (mode === 'all') setVisit('all', null);
+      else setVisit(mode, null);
+    });
+  });
+
+  /* 방문 시각: 요일 + 시각 직접 선택 */
+  function onCustomChange() {
+    var d = visitDaySel ? visitDaySel.value : '';
+    var t = visitTimeInp ? visitTimeInp.value : '';
+    if (!d && !t) return;
+    var now = RH ? RH.kstNow() : null;
+    if (!d && now) {
+      d = DAYS[now.weekday];
+      if (visitDaySel) visitDaySel.value = d;
+    }
+    if (!t && now) {
+      t = now.hhmm;
+      if (visitTimeInp) visitTimeInp.value = t;
+    }
+    if (!d || !t || !Object.prototype.hasOwnProperty.call(DAY_IDX, d)) return;
+    var tp = t.split(':');
+    var minute = parseInt(tp[0], 10) * 60 + parseInt(tp[1], 10);
+    if (!(minute >= 0 && minute < 1440)) return;
+    setVisit('custom', {
+      weekday: DAY_IDX[d], minute: minute, week: null, date: null,
+      dayKo: DAY_KO[d], hhmm: pad2(tp[0]) + ':' + pad2(tp[1])
+    });
+  }
+  if (visitDaySel) visitDaySel.addEventListener('change', onCustomChange);
+  if (visitTimeInp) visitTimeInp.addEventListener('change', onCustomChange);
+
+  /* 현재 시각 기준 배지는 30초마다 새로 계산 */
+  window.setInterval(function () {
+    if (visitMode === 'all' || visitMode === 'now') apply();
+  }, 30000);
 
   /* 데스크톱 포인터: 카드 호버 → 지도 마커 말풍선·카드 강조 */
   if (window.matchMedia('(hover: hover) and (min-width: 1024px)').matches) {

@@ -28,7 +28,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 6,
           "state": "confirmed",
@@ -171,7 +171,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 6,
           "state": "confirmed",
@@ -329,7 +329,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 2,
           "state": "confirmed",
@@ -481,7 +481,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 2,
           "state": "confirmed",
@@ -682,7 +682,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 3,
           "state": "confirmed",
@@ -778,7 +778,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 3,
           "state": "confirmed",
@@ -870,7 +870,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 3,
           "state": "confirmed",
@@ -962,7 +962,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 2,
           "state": "confirmed",
@@ -1060,7 +1060,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 2,
           "state": "confirmed",

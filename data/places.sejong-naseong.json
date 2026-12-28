@@ -29,7 +29,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 5,
           "state": "confirmed",
@@ -180,7 +180,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 3,
           "state": "confirmed",
@@ -357,7 +357,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 4,
           "state": "confirmed",
@@ -451,7 +451,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 3,
           "state": "confirmed",
@@ -576,7 +576,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 3,
           "state": "confirmed",
@@ -675,7 +675,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 3,
           "state": "confirmed",
@@ -800,7 +800,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 2,
           "state": "confirmed",
@@ -941,7 +941,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 3,
           "state": "confirmed",
@@ -1045,7 +1045,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 3,
           "state": "confirmed",
@@ -1192,7 +1192,7 @@
       "tags": [
         {
           "code": "parking.type",
-          "label": "자주차",
+          "label": "자주식",
           "value": "self",
           "agree": 3,
           "state": "confirmed",

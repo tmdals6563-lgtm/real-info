@@ -885,3 +885,235 @@ main { padding-top: 8px; padding-bottom: 24px; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+/* ---------------- M6: 영업 상태 배지 · 검색 · 방문 시각 · 조건 SEO · 플랜B ---------------- */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  height: 24px;
+  padding: 0 9px;
+  border-radius: 999px;
+  background: #F1F2F4;
+  color: #6B7280;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-variant-numeric: tabular-nums;
+}
+.status-badge:empty { display: none; }
+.status-badge::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: .6;
+}
+.status-badge[data-status="open"] { background: var(--accent-soft); color: var(--accent-ink); }
+.status-badge[data-status="closing_soon"],
+.status-badge[data-status="break"] { background: var(--warn-soft); color: var(--warn); }
+.status-badge[data-status="closed_day"],
+.status-badge[data-status="partial_closed"],
+.status-badge[data-status="closed"],
+.status-badge[data-status="before_open"],
+.status-badge[data-status="unknown"] { background: #F1F2F4; color: #6B7280; }
+.card-status-row { display: flex; min-height: 0; }
+
+/* 키워드 검색 */
+.search-row { margin: 14px 0 0; }
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--surface);
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.search-box:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.search-ico { flex: 0 0 auto; color: var(--faint); }
+.search-input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 550;
+  letter-spacing: -0.01em;
+}
+.search-input::placeholder { color: var(--faint); font-weight: 500; }
+.search-input::-webkit-search-cancel-button { -webkit-appearance: none; }
+.search-clear {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 50%;
+  background: #EEF0F3;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+}
+.search-clear:hover { color: var(--ink); }
+.search-row + .filter-bar { margin-top: 10px; }
+
+/* 방문 시각 필터 */
+.visit-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 6px 0 10px; }
+.visit-label { flex: 0 0 auto; font-size: 12.5px; font-weight: 700; color: var(--muted); white-space: nowrap; }
+.visit-chips {
+  display: flex;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  padding: 2px 0;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.visit-chips::-webkit-scrollbar { display: none; }
+.vchip {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink-2);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .15s ease, border-color .15s ease, color .15s ease;
+}
+.vchip:hover { border-color: var(--ink); }
+.vchip.is-active,
+.vchip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent-ink); }
+.visit-custom { display: flex; align-items: center; gap: 6px; flex: 0 0 auto; }
+.visit-select,
+.visit-time {
+  height: 34px;
+  padding: 0 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink-2);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+.visit-time { width: 108px; }
+.visit-select:focus,
+.visit-time:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+
+/* 조건별 SEO 페이지 바로가기 pill */
+.cond-pills { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; }
+.cond-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink-2);
+  font-size: 12.5px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color .15s ease, background .15s ease, color .15s ease;
+}
+.cond-pill:hover { border-color: var(--ink); text-decoration: none; }
+.cond-pill.is-active { background: var(--ink); border-color: var(--ink); color: #fff; }
+.cond-count { font-size: 11.5px; font-weight: 600; color: var(--faint); font-variant-numeric: tabular-nums; }
+.cond-pill.is-active .cond-count { color: rgba(255, 255, 255, .72); }
+
+/* 상세 히어로 영업 상태 */
+.hero-status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 14px; }
+.hero-status .status-badge { height: 28px; padding: 0 11px; font-size: 12.5px; }
+.hero-hours { font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* 상세: 주차 실패 시 플랜B */
+.planb-note { margin: 0 0 12px; font-size: 12.5px; line-height: 1.6; color: var(--muted); }
+.planb-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 10px; }
+.planb-item { min-width: 0; }
+.planb-item a {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  height: 100%;
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  color: inherit;
+  text-decoration: none;
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.planb-item a:hover { transform: translateY(-2px); border-color: var(--line-strong); box-shadow: var(--shadow-md); text-decoration: none; }
+.planb-rank {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 24px;
+  padding: 0 7px;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.planb-body { display: flex; flex-direction: column; gap: 5px; min-width: 0; flex: 1; }
+.planb-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.planb-name { font-size: 15px; font-weight: 750; letter-spacing: -0.02em; color: var(--ink); }
+.planb-arrow { color: var(--faint); font-size: 18px; line-height: 1; }
+.planb-meta { font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.planb-chips { display: flex; flex-wrap: wrap; gap: 5px; }
+.planb-chips .tag { height: 24px; font-size: 12px; }
+.planb-foot { margin: 10px 0 0; font-size: 11.5px; line-height: 1.6; color: var(--faint); }
+
+/* 카카오맵 인포윈도우 상태 */
+.iw-status { margin: 0 0 4px; font-size: 11.5px; font-weight: 700; color: #0F766E; font-variant-numeric: tabular-nums; }
+.iw-status[data-status="closing_soon"],
+.iw-status[data-status="break"] { color: #92400E; }
+.iw-status[data-status="closed_day"],
+.iw-status[data-status="partial_closed"],
+.iw-status[data-status="closed"],
+.iw-status[data-status="before_open"],
+.iw-status[data-status="unknown"] { color: #6B7280; }
+
+@media (min-width: 640px) {
+  .planb-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .visit-custom { width: 100%; }
+  .visit-select, .visit-time { flex: 1; min-width: 0; }
+  .visit-time { width: auto; }
+  .search-row { margin-top: 12px; }
+  .cond-pill, .vchip { height: 32px; padding: 0 11px; }
+}

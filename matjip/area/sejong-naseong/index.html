@@ -45,11 +45,26 @@
   </nav>
   <h1 class="page-title">세종 나성동 진짜 맛집</h1>
   <p class="page-sub">내돈내산 블로그 2건 이상 교차 확인 10곳 · 최근 확인 2026.12.28</p>
+  <nav class="cond-pills" aria-label="조건별 맛집">
+    <a class="cond-pill is-active" href="/real-info/matjip/area/sejong-naseong/" aria-current="page">전체<span class="cond-count">10</span></a>
+    <a class="cond-pill" href="/real-info/matjip/area/sejong-naseong/free-parking/">무료주차<span class="cond-count">2</span></a>
+    <a class="cond-pill" href="/real-info/matjip/area/sejong-naseong/easy-parking/">주차 쉬움<span class="cond-count">2</span></a>
+    <a class="cond-pill" href="/real-info/matjip/area/sejong-naseong/solo/">혼밥<span class="cond-count">4</span></a>
+    <a class="cond-pill" href="/real-info/matjip/area/sejong-naseong/counter/">다찌·카운터석<span class="cond-count">5</span></a>
+  </nav>
+</div>
+
+<div class="search-row">
+  <div class="search-box">
+    <svg class="search-ico" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <input type="search" id="search-input" class="search-input" placeholder="상호·주소·업종·태그 검색" autocomplete="off" aria-label="키워드 검색">
+    <button type="button" class="search-clear" id="search-clear" hidden aria-label="검색어 지우기">×</button>
+  </div>
 </div>
 
 <div class="filter-bar" id="filters" aria-label="조건 필터">
   <div class="chips-scroller">
-        <button type="button" class="chip" data-chip="self" data-group="parking" aria-pressed="false">자주차<span class="chip-count" data-count-for="self">10</span></button>
+        <button type="button" class="chip" data-chip="self" data-group="parking" aria-pressed="false">자주식<span class="chip-count" data-count-for="self">10</span></button>
         <button type="button" class="chip" data-chip="free" data-group="parking" aria-pressed="false">무료주차<span class="chip-count" data-count-for="free">2</span></button>
         <button type="button" class="chip" data-chip="easy" data-group="parking" aria-pressed="false">주차 쉬움<span class="chip-count" data-count-for="easy">2</span></button>
         <button type="button" class="chip" data-chip="solo_ok" data-group="solo" aria-pressed="false">혼밥 가능<span class="chip-count" data-count-for="solo_ok">4</span></button>
@@ -57,6 +72,30 @@
         <button type="button" class="chip" data-chip="single_table" data-group="solo" aria-pressed="false">1인석<span class="chip-count" data-count-for="single_table">1</span></button>
   </div>
   <button type="button" class="btn-reset" id="filter-reset" hidden>초기화</button>
+</div>
+
+<div class="visit-bar" id="visit-filter" aria-label="방문 시각 기준 필터">
+  <span class="visit-label">방문 시각</span>
+  <div class="visit-chips" role="group" aria-label="빠른 방문 시각 선택">
+    <button type="button" class="vchip is-active" data-visit="all" aria-pressed="true">전체</button>
+    <button type="button" class="vchip" data-visit="now" aria-pressed="false">지금 영업 중</button>
+    <button type="button" class="vchip" data-visit="+1h" aria-pressed="false">+1시간</button>
+    <button type="button" class="vchip" data-visit="+2h" aria-pressed="false">+2시간</button>
+    <button type="button" class="vchip" data-visit="+3h" aria-pressed="false">+3시간</button>
+  </div>
+  <div class="visit-custom">
+    <select id="visit-day" class="visit-select" aria-label="방문 요일 직접 선택">
+      <option value="">요일</option>
+      <option value="mon">월</option>
+      <option value="tue">화</option>
+      <option value="wed">수</option>
+      <option value="thu">목</option>
+      <option value="fri">금</option>
+      <option value="sat">토</option>
+      <option value="sun">일</option>
+    </select>
+    <input type="time" id="visit-time" class="visit-time" step="1800" aria-label="방문 시각 직접 선택">
+  </div>
 </div>
 
 <div class="meta-row">
@@ -73,13 +112,14 @@
     <div class="card-list" id="card-list">
 <article class="card" data-place-id="sejong-naseong-mannattuk" data-confirmed="true" data-filters="self easy solo_ok">
   <a class="card-link" href="/real-info/matjip/place/sejong-naseong-mannattuk/">
+    <div class="card-status-row"><span class="status-badge" data-status-for="sejong-naseong-mannattuk"></span></div>
     <div class="card-top">
       <h3 class="card-name">만나뚝닭 나성점</h3>
       <span class="card-go" aria-hidden="true">›</span>
     </div>
     <p class="card-sub">나성동 · 한식</p>
     <ul class="tags">
-<li class="tag tone-park">자주차</li><li class="tag tone-park">주차 쉬움</li><li class="tag tone-solo">혼밥 가능</li><li class="tag fact-chip fact-hours">영업 매일 10:30 ~ 21:00</li><li class="tag fact-chip fact-parking">주차 2시간 무료</li>    </ul>
+<li class="tag tone-park">자주식</li><li class="tag tone-park">주차 쉬움</li><li class="tag tone-solo">혼밥 가능</li><li class="tag fact-chip fact-hours">영업 매일 10:30 ~ 21:00</li><li class="tag fact-chip fact-parking">주차 2시간 무료</li>    </ul>
     <div class="quote-box">
       <p class="quote">지하 주차장도 있어서 차를 가지고 방문할 때 주차하기 좋았어요.</p>
       <p class="quote-meta">2026.12 · 내돈내산 5명</p>
@@ -88,13 +128,14 @@
   </a>
 </article><article class="card" data-place-id="sejong-naseong-fondcurry" data-confirmed="true" data-filters="self free solo_ok counter">
   <a class="card-link" href="/real-info/matjip/place/sejong-naseong-fondcurry/">
+    <div class="card-status-row"><span class="status-badge" data-status-for="sejong-naseong-fondcurry"></span></div>
     <div class="card-top">
       <h3 class="card-name">퐁드카레</h3>
       <span class="card-go" aria-hidden="true">›</span>
     </div>
     <p class="card-sub">나성동 · 일식·카레</p>
     <ul class="tags">
-<li class="tag tone-park">자주차</li><li class="tag tone-park">2시간 무료</li><li class="tag tone-solo">다찌석</li><li class="tag tag-more">+1</li><li class="tag fact-chip fact-hours">영업 화~일 11:30 ~ 20:00</li><li class="tag fact-chip fact-parking">주차 2시간 무료</li>    </ul>
+<li class="tag tone-park">자주식</li><li class="tag tone-park">2시간 무료</li><li class="tag tone-solo">다찌석</li><li class="tag tag-more">+1</li><li class="tag fact-chip fact-hours">영업 화~일 11:30 ~ 20:00</li><li class="tag fact-chip fact-parking">주차 2시간 무료</li>    </ul>
     <div class="quote-box">
       <p class="quote">주차: 나릿재마을 6단지 상가 지하주차장 2시간 무료 (매장 문 앞 태블릿으로 직접 주차등록)</p>
       <p class="quote-meta">2026.12 · 내돈내산 5명</p>
@@ -103,13 +144,14 @@
   </a>
 </article><article class="card" data-place-id="sejong-naseong-stayinterview" data-confirmed="true" data-filters="self">
   <a class="card-link" href="/real-info/matjip/place/sejong-naseong-stayinterview/">
+    <div class="card-status-row"><span class="status-badge" data-status-for="sejong-naseong-stayinterview"></span></div>
     <div class="card-top">
       <h3 class="card-name">스테이인터뷰 나성점</h3>
       <span class="card-go" aria-hidden="true">›</span>
     </div>
     <p class="card-sub">나성동 · 브런치카페</p>
     <ul class="tags">
-<li class="tag tone-park">자주차</li><li class="tag fact-chip fact-hours">영업 매일 10:00~22:00 (브런치 10:00…</li><li class="tag fact-chip fact-parking">주차 무료</li>    </ul>
+<li class="tag tone-park">자주식</li><li class="tag fact-chip fact-hours">영업 매일 10:00~22:00 (브런치 10:00…</li><li class="tag fact-chip fact-parking">주차 무료</li>    </ul>
     <div class="quote-box">
       <p class="quote">주차: 나릿재마을 4단지 상가 전용 지하주차장 무료</p>
       <p class="quote-meta">2026.12 · 내돈내산 4명</p>
@@ -118,13 +160,14 @@
   </a>
 </article><article class="card" data-place-id="sejong-naseong-suttori" data-confirmed="true" data-filters="self counter single_table">
   <a class="card-link" href="/real-info/matjip/place/sejong-naseong-suttori/">
+    <div class="card-status-row"><span class="status-badge" data-status-for="sejong-naseong-suttori"></span></div>
     <div class="card-top">
       <h3 class="card-name">숯토리 세종나성점</h3>
       <span class="card-go" aria-hidden="true">›</span>
     </div>
     <p class="card-sub">나성동 · 이자카야·야키토리</p>
     <ul class="tags">
-<li class="tag tone-park">자주차</li><li class="tag tone-solo">다찌석</li><li class="tag fact-chip fact-hours">영업 월~토 17:00~02:00</li><li class="tag fact-chip fact-parking">주차 무료</li><li class="tag fact-chip fact-seat">1인석</li>    </ul>
+<li class="tag tone-park">자주식</li><li class="tag tone-solo">다찌석</li><li class="tag fact-chip fact-hours">영업 월~토 17:00~02:00</li><li class="tag fact-chip fact-parking">주차 무료</li><li class="tag fact-chip fact-seat">1인석</li>    </ul>
     <div class="quote-box">
       <p class="quote">나릿재마을 4단지 상가 주차장 이용 가능</p>
       <p class="quote-meta">2026.12 · 내돈내산 4명</p>
@@ -133,13 +176,14 @@
   </a>
 </article><article class="card" data-place-id="sejong-naseong-sangsangnakji" data-confirmed="true" data-filters="self">
   <a class="card-link" href="/real-info/matjip/place/sejong-naseong-sangsangnakji/">
+    <div class="card-status-row"><span class="status-badge" data-status-for="sejong-naseong-sangsangnakji"></span></div>
     <div class="card-top">
       <h3 class="card-name">상상낙지</h3>
       <span class="card-go" aria-hidden="true">›</span>
     </div>
     <p class="card-sub">나성동 · 낙지요리</p>
     <ul class="tags">
-<li class="tag tone-park">자주차</li><li class="tag fact-chip fact-hours">영업 매일 11:00-22:00</li><li class="tag fact-chip fact-parking">주차 2시간 무료</li>    </ul>
+<li class="tag tone-park">자주식</li><li class="tag fact-chip fact-hours">영업 매일 11:00-22:00</li><li class="tag fact-chip fact-parking">주차 2시간 무료</li>    </ul>
     <div class="quote-box">
       <p class="quote">본 건물 지하주차장을 이용할 수 있어서</p>
       <p class="quote-meta">2026.12 · 내돈내산 3명</p>
@@ -148,13 +192,14 @@
   </a>
 </article><article class="card" data-place-id="sejong-naseong-papyeongok" data-confirmed="true" data-filters="self solo_ok">
   <a class="card-link" href="/real-info/matjip/place/sejong-naseong-papyeongok/">
+    <div class="card-status-row"><span class="status-badge" data-status-for="sejong-naseong-papyeongok"></span></div>
     <div class="card-top">
       <h3 class="card-name">파평옥 세종점</h3>
       <span class="card-go" aria-hidden="true">›</span>
     </div>
     <p class="card-sub">나성동 · 해장국</p>
     <ul class="tags">
-<li class="tag tone-park">자주차</li><li class="tag tone-solo">혼밥 가능</li><li class="tag fact-chip fact-hours">영업 매일 11:00 - 22:30</li><li class="tag fact-chip fact-parking">주차 무료</li>    </ul>
+<li class="tag tone-park">자주식</li><li class="tag tone-solo">혼밥 가능</li><li class="tag fact-chip fact-hours">영업 매일 11:00 - 22:30</li><li class="tag fact-chip fact-parking">주차 무료</li>    </ul>
     <div class="quote-box">
       <p class="quote">나성동 어반아트리움 주차장 무료</p>
       <p class="quote-meta">2026.12 · 내돈내산 3명</p>
@@ -163,13 +208,14 @@
   </a>
 </article><article class="card" data-place-id="sejong-naseong-toriaez" data-confirmed="true" data-filters="self solo_ok counter">
   <a class="card-link" href="/real-info/matjip/place/sejong-naseong-toriaez/">
+    <div class="card-status-row"><span class="status-badge" data-status-for="sejong-naseong-toriaez"></span></div>
     <div class="card-top">
       <h3 class="card-name">토리아에즈 세종점</h3>
       <span class="card-go" aria-hidden="true">›</span>
     </div>
     <p class="card-sub">나성동 · 이자카야</p>
     <ul class="tags">
-<li class="tag tone-park">자주차</li><li class="tag tone-solo">다찌석</li><li class="tag tone-solo">혼밥 가능</li><li class="tag fact-chip fact-hours">영업 월~목 17:30 ~ 02:00 / 금~토 1…</li><li class="tag fact-chip fact-parking">주차 공영</li>    </ul>
+<li class="tag tone-park">자주식</li><li class="tag tone-solo">다찌석</li><li class="tag tone-solo">혼밥 가능</li><li class="tag fact-chip fact-hours">영업 월~목 17:30 ~ 02:00 / 금~토 1…</li><li class="tag fact-chip fact-parking">주차 공영</li>    </ul>
     <div class="quote-box">
       <p class="quote">건물 내 지하주차장 이용가능</p>
       <p class="quote-meta">2026.12 · 내돈내산 3명</p>
@@ -178,13 +224,14 @@
   </a>
 </article><article class="card" data-place-id="sejong-naseong-pastaio" data-confirmed="true" data-filters="self counter">
   <a class="card-link" href="/real-info/matjip/place/sejong-naseong-pastaio/">
+    <div class="card-status-row"><span class="status-badge" data-status-for="sejong-naseong-pastaio"></span></div>
     <div class="card-top">
       <h3 class="card-name">파스타이오</h3>
       <span class="card-go" aria-hidden="true">›</span>
     </div>
     <p class="card-sub">나성동 · 양식·파스타</p>
     <ul class="tags">
-<li class="tag tone-park">자주차</li><li class="tag fact-chip fact-hours">영업 11:30~21:30</li><li class="tag fact-chip fact-parking">주차 지하주차장</li><li class="tag fact-chip fact-seat">다찌/카운터석</li>    </ul>
+<li class="tag tone-park">자주식</li><li class="tag fact-chip fact-hours">영업 11:30~21:30</li><li class="tag fact-chip fact-parking">주차 지하주차장</li><li class="tag fact-chip fact-seat">다찌/카운터석</li>    </ul>
     <div class="quote-box">
       <p class="quote">지하주차장 주차 가능</p>
       <p class="quote-meta">2026.12 · 내돈내산 3명</p>
@@ -193,13 +240,14 @@
   </a>
 </article><article class="card" data-place-id="sejong-naseong-frankfinbar" data-confirmed="true" data-filters="self easy counter">
   <a class="card-link" href="/real-info/matjip/place/sejong-naseong-frankfinbar/">
+    <div class="card-status-row"><span class="status-badge" data-status-for="sejong-naseong-frankfinbar"></span></div>
     <div class="card-top">
       <h3 class="card-name">프랭크커핀바 세종점</h3>
       <span class="card-go" aria-hidden="true">›</span>
     </div>
     <p class="card-sub">나성동 · 카페</p>
     <ul class="tags">
-<li class="tag tone-park">자주차</li><li class="tag tone-park">주차 쉬움</li><li class="tag tone-park">주차칸 넓음</li><li class="tag fact-chip fact-hours">영업 월 11:00~22:00 / 화~일 11:00…</li><li class="tag fact-chip fact-parking">주차 무료</li><li class="tag fact-chip fact-seat">다찌/카운터석</li>    </ul>
+<li class="tag tone-park">자주식</li><li class="tag tone-park">주차 쉬움</li><li class="tag tone-park">주차칸 넓음</li><li class="tag fact-chip fact-hours">영업 월 11:00~22:00 / 화~일 11:00…</li><li class="tag fact-chip fact-parking">주차 무료</li><li class="tag fact-chip fact-seat">다찌/카운터석</li>    </ul>
     <div class="quote-box">
       <p class="quote">주차는 아파트 상가 주차 쪽에 하면 된다.</p>
       <p class="quote-meta">2026.12 · 내돈내산 3명</p>
@@ -208,13 +256,14 @@
   </a>
 </article><article class="card" data-place-id="sejong-naseong-pongdangshabu" data-confirmed="true" data-filters="self free">
   <a class="card-link" href="/real-info/matjip/place/sejong-naseong-pongdangshabu/">
+    <div class="card-status-row"><span class="status-badge" data-status-for="sejong-naseong-pongdangshabu"></span></div>
     <div class="card-top">
       <h3 class="card-name">퐁당샤브 세종점</h3>
       <span class="card-go" aria-hidden="true">›</span>
     </div>
     <p class="card-sub">나성동 · 샤브샤브</p>
     <ul class="tags">
-<li class="tag tone-park">자주차</li><li class="tag tone-park">2시간 무료</li><li class="tag fact-chip fact-hours">영업 매일 17:00~24:00(일요일휴무)</li><li class="tag fact-chip fact-parking">식사 후 직원분께 주차 등록 요청하기</li>    </ul>
+<li class="tag tone-park">자주식</li><li class="tag tone-park">2시간 무료</li><li class="tag fact-chip fact-hours">영업 매일 17:00~24:00(일요일휴무)</li><li class="tag fact-chip fact-parking">식사 후 직원분께 주차 등록 요청하기</li>    </ul>
     <div class="quote-box">
       <p class="quote">주차 : 애플타워 지하 주차장</p>
       <p class="quote-meta">2026.12 · 내돈내산 3명</p>
@@ -224,7 +273,7 @@
 </article>    </div>
 
 
-    <p class="list-note">후기 태그·문장은 서로 다른 내돈내산 블로그 2건 이상에서 같은 내용이 확인된 것만 표시하고, 후기가 엇갈리는 항목은 ‘후기 엇갈림’으로 따로 보여 줍니다. 영업시간·휴무·주차 스펙·좌석·화장실 같은 객관 정보는 협찬 글을 포함해 최신 글에서 발췌합니다(출처 연월·원문 링크 표시).</p>
+    <p class="list-note">후기 태그·문장은 서로 다른 내돈내산 블로그 2건 이상에서 같은 내용이 확인된 것만 표시하고, 후기가 엇갈리는 항목은 ‘후기 엇갈림’으로 따로 보여 줍니다. 영업시간·휴무·주차 스펙·좌석·화장실 같은 객관 정보는 협찬 글을 포함해 최신 글에서 발췌합니다(출처 연월·원문 링크 표시). 영업 상태 배지는 이 정보를 바탕으로 계산한 참고값이니 방문 전 실제 운영 여부를 확인하세요.</p>
   </div>
 
   <aside class="map-panel" id="map-panel" aria-label="지도">
@@ -234,7 +283,7 @@
   </aside>
 </div>
 
-<script id="place-data" type="application/json" data-base="/real-info">[{"id": "sejong-naseong-mannattuk", "name": "만나뚝닭 나성점", "confirmed": true, "filters": ["self", "easy", "solo_ok"], "tags": ["자주차", "주차 쉬움", "혼밥 가능"], "lat": 36.4834752368316, "lng": 127.263765651298, "url": "/matjip/place/sejong-naseong-mannattuk/", "area_short": "나성동"}, {"id": "sejong-naseong-fondcurry", "name": "퐁드카레", "confirmed": true, "filters": ["self", "free", "solo_ok", "counter"], "tags": ["자주차", "2시간 무료", "다찌석", "혼밥 가능"], "lat": 36.49172089780334, "lng": 127.26127577565589, "url": "/matjip/place/sejong-naseong-fondcurry/", "area_short": "나성동"}, {"id": "sejong-naseong-stayinterview", "name": "스테이인터뷰 나성점", "confirmed": true, "filters": ["self"], "tags": ["자주차"], "lat": 36.490230238998535, "lng": 127.26093037738832, "url": "/matjip/place/sejong-naseong-stayinterview/", "area_short": "나성동"}, {"id": "sejong-naseong-suttori", "name": "숯토리 세종나성점", "confirmed": true, "filters": ["self", "counter", "single_table"], "tags": ["자주차", "다찌석"], "lat": 36.4913056163064, "lng": 127.260794477603, "url": "/matjip/place/sejong-naseong-suttori/", "area_short": "나성동"}, {"id": "sejong-naseong-sangsangnakji", "name": "상상낙지", "confirmed": true, "filters": ["self"], "tags": ["자주차"], "lat": 36.4905004376356, "lng": 127.257681367599, "url": "/matjip/place/sejong-naseong-sangsangnakji/", "area_short": "나성동"}, {"id": "sejong-naseong-papyeongok", "name": "파평옥 세종점", "confirmed": true, "filters": ["self", "solo_ok"], "tags": ["자주차", "혼밥 가능"], "lat": 36.48885375595389, "lng": 127.25988228301256, "url": "/matjip/place/sejong-naseong-papyeongok/", "area_short": "나성동"}, {"id": "sejong-naseong-toriaez", "name": "토리아에즈 세종점", "confirmed": true, "filters": ["self", "solo_ok", "counter"], "tags": ["자주차", "다찌석", "혼밥 가능"], "lat": 36.4900929439966, "lng": 127.257760372507, "url": "/matjip/place/sejong-naseong-toriaez/", "area_short": "나성동"}, {"id": "sejong-naseong-pastaio", "name": "파스타이오", "confirmed": true, "filters": ["self", "counter"], "tags": ["자주차"], "lat": 36.4878866737265, "lng": 127.26118477856596, "url": "/matjip/place/sejong-naseong-pastaio/", "area_short": "나성동"}, {"id": "sejong-naseong-frankfinbar", "name": "프랭크커핀바 세종점", "confirmed": true, "filters": ["self", "easy", "counter"], "tags": ["자주차", "주차 쉬움", "주차칸 넓음"], "lat": 36.49159821795765, "lng": 127.25885128491713, "url": "/matjip/place/sejong-naseong-frankfinbar/", "area_short": "나성동"}, {"id": "sejong-naseong-pongdangshabu", "name": "퐁당샤브 세종점", "confirmed": true, "filters": ["self", "free"], "tags": ["자주차", "2시간 무료"], "lat": 36.49051485604501, "lng": 127.25768141535723, "url": "/matjip/place/sejong-naseong-pongdangshabu/", "area_short": "나성동"}]</script>
+<script id="place-data" type="application/json" data-base="/real-info">[{"id": "sejong-naseong-mannattuk", "name": "만나뚝닭 나성점", "confirmed": true, "filters": ["self", "easy", "solo_ok"], "tags": ["자주식", "주차 쉬움", "혼밥 가능"], "lat": 36.4834752368316, "lng": 127.263765651298, "url": "/matjip/place/sejong-naseong-mannattuk/", "area_short": "나성동", "search": "만나뚝닭 나성점 세종 나성동 나성동 한식 한식 restaurant 세종특별자치시 나성로 38 메가박스 건물 1층 c동(c101~103호) 자주식 주차 쉬움 혼밥 가능 영업 매일 10:30 ~ 21:00 주차 2시간 무료 면 주차2시간 무료등록 가능하답니다. 매일 10:30 ~ 21:00", "hours": {"hours_known": true, "break_known": true, "closed_known": true, "days": {"mon": {"closed": false, "intervals": [["10:30", "21:00"]], "breaks": [["15:00", "17:00"]], "note": ""}, "tue": {"closed": false, "intervals": [["10:30", "21:00"]], "breaks": [["15:00", "17:00"]], "note": ""}, "wed": {"closed": false, "intervals": [["10:30", "21:00"]], "breaks": [["15:00", "17:00"]], "note": ""}, "thu": {"closed": false, "intervals": [["10:30", "21:00"]], "breaks": [["15:00", "17:00"]], "note": ""}, "fri": {"closed": false, "intervals": [["10:30", "21:00"]], "breaks": [["15:00", "17:00"]], "note": ""}, "sat": {"closed": true, "intervals": [["10:30", "21:00"]], "breaks": [], "note": ""}, "sun": {"closed": false, "intervals": [["10:30", "21:00"]], "breaks": [["15:00", "17:00"]], "note": ""}}, "exceptions": {}}}, {"id": "sejong-naseong-fondcurry", "name": "퐁드카레", "confirmed": true, "filters": ["self", "free", "solo_ok", "counter"], "tags": ["자주식", "2시간 무료", "다찌석", "혼밥 가능"], "lat": 36.49172089780334, "lng": 127.26127577565589, "url": "/matjip/place/sejong-naseong-fondcurry/", "area_short": "나성동", "search": "퐁드카레 세종 나성동 나성동 일식·카레 일식·카레 restaurant 세종특별자치시 나성북1로 51 나릿재마을 6단지 802동 1층 125호 자주식 2시간 무료 다찌석 혼밥 가능 영업 화~일 11:30 ~ 20:00 주차 2시간 무료 주차: 나릿재마을 6단지 상가 지하주차장 2시간 무료 (매장 문 앞 태블릿으로 직접 주차등록) 화~일 11:30 ~ 20:00", "hours": {"hours_known": true, "break_known": true, "closed_known": true, "days": {"mon": {"closed": true, "intervals": [], "breaks": [], "note": ""}, "tue": {"closed": false, "intervals": [["11:30", "20:00"]], "breaks": [["15:00", "17:30"]], "note": ""}, "wed": {"closed": false, "intervals": [["11:30", "20:00"]], "breaks": [["15:00", "17:30"]], "note": ""}, "thu": {"closed": false, "intervals": [["11:30", "20:00"]], "breaks": [["15:00", "17:30"]], "note": ""}, "fri": {"closed": false, "intervals": [["11:30", "20:00"]], "breaks": [["15:00", "17:30"]], "note": ""}, "sat": {"closed": false, "intervals": [["11:30", "20:00"]], "breaks": [["15:00", "17:30"]], "note": ""}, "sun": {"closed": false, "intervals": [["11:30", "20:00"]], "breaks": [["15:00", "17:30"]], "note": ""}}, "exceptions": {}}}, {"id": "sejong-naseong-stayinterview", "name": "스테이인터뷰 나성점", "confirmed": true, "filters": ["self"], "tags": ["자주식"], "lat": 36.490230238998535, "lng": 127.26093037738832, "url": "/matjip/place/sejong-naseong-stayinterview/", "area_short": "나성동", "search": "스테이인터뷰 나성점 세종 나성동 나성동 브런치카페 브런치카페 cafe 세종특별자치시 나성북로 47 나릿재마을 4단지 132호 자주식 영업 매일 10:00~22:00 (브런치 10:00… 주차 무료 주차_ 나릿재마을4단지 상가전용 지하주차장 무료 주차 매일 10:00~22:00 (브런치 10:00~15:00)", "hours": {"hours_known": true, "break_known": false, "closed_known": true, "days": {"mon": {"closed": false, "intervals": [["10:00", "22:00"]], "breaks": [], "note": ""}, "tue": {"closed": false, "intervals": [["10:00", "22:00"]], "breaks": [], "note": ""}, "wed": {"closed": false, "intervals": [["10:00", "22:00"]], "breaks": [], "note": ""}, "thu": {"closed": false, "intervals": [["10:00", "22:00"]], "breaks": [], "note": ""}, "fri": {"closed": false, "intervals": [["10:00", "22:00"]], "breaks": [], "note": ""}, "sat": {"closed": false, "intervals": [["10:00", "22:00"]], "breaks": [], "note": ""}, "sun": {"closed": false, "intervals": [["10:00", "22:00"]], "breaks": [], "note": ""}}, "exceptions": {}}}, {"id": "sejong-naseong-suttori", "name": "숯토리 세종나성점", "confirmed": true, "filters": ["self", "counter", "single_table"], "tags": ["자주식", "다찌석"], "lat": 36.4913056163064, "lng": 127.260794477603, "url": "/matjip/place/sejong-naseong-suttori/", "area_short": "나성동", "search": "숯토리 세종나성점 세종 나성동 나성동 이자카야·야키토리 이자카야·야키토리 restaurant 세종특별자치시 나성북로 47 근린생활시설동 1층 106·107호 (나릿재마을 4단지) 자주식 다찌석 영업 월~토 17:00~02:00 주차 무료 1인석 주차 : 지하주차장 ⭕(무료) 월~토 17:00~02:00", "hours": {"hours_known": true, "break_known": false, "closed_known": true, "days": {"mon": {"closed": false, "intervals": [["17:00", "26:00"]], "breaks": [], "note": ""}, "tue": {"closed": false, "intervals": [["17:00", "26:00"]], "breaks": [], "note": ""}, "wed": {"closed": false, "intervals": [["17:00", "26:00"]], "breaks": [], "note": ""}, "thu": {"closed": false, "intervals": [["17:00", "26:00"]], "breaks": [], "note": ""}, "fri": {"closed": false, "intervals": [["17:00", "26:00"]], "breaks": [], "note": ""}, "sat": {"closed": false, "intervals": [["17:00", "26:00"]], "breaks": [], "note": ""}, "sun": {"closed": true, "intervals": [], "breaks": [], "note": ""}}, "exceptions": {}}}, {"id": "sejong-naseong-sangsangnakji", "name": "상상낙지", "confirmed": true, "filters": ["self"], "tags": ["자주식"], "lat": 36.4905004376356, "lng": 127.257681367599, "url": "/matjip/place/sejong-naseong-sangsangnakji/", "area_short": "나성동", "search": "상상낙지 세종 나성동 나성동 낙지요리 낙지요리 restaurant 세종특별자치시 나성로 133-15 애플타워 2층 205호 자주식 영업 매일 11:00-22:00 주차 2시간 무료 주차2시간 무료 매일 11:00-22:00", "hours": {"hours_known": true, "break_known": true, "closed_known": true, "days": {"mon": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "tue": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "wed": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "thu": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "fri": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "sat": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "sun": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": "1·3째주 일요일 휴무", "closed_weeks": [1, 3]}}, "exceptions": {}}}, {"id": "sejong-naseong-papyeongok", "name": "파평옥 세종점", "confirmed": true, "filters": ["self", "solo_ok"], "tags": ["자주식", "혼밥 가능"], "lat": 36.48885375595389, "lng": 127.25988228301256, "url": "/matjip/place/sejong-naseong-papyeongok/", "area_short": "나성동", "search": "파평옥 세종점 세종 나성동 나성동 해장국 해장국 restaurant 세종특별자치시 나성북로 30 1층 183~185호 자주식 혼밥 가능 영업 매일 11:00 - 22:30 주차 무료 주차정보 : 건물 지하 주차장(상시무료) 매일 11:00 - 22:30", "hours": {"hours_known": true, "break_known": true, "closed_known": true, "days": {"mon": {"closed": false, "intervals": [["11:00", "22:30"]], "breaks": [["15:00", "17:00"]], "note": ""}, "tue": {"closed": false, "intervals": [["11:00", "22:30"]], "breaks": [["15:00", "17:00"]], "note": ""}, "wed": {"closed": false, "intervals": [["11:00", "22:30"]], "breaks": [["15:00", "17:00"]], "note": ""}, "thu": {"closed": false, "intervals": [["11:00", "22:30"]], "breaks": [["15:00", "17:00"]], "note": ""}, "fri": {"closed": false, "intervals": [["11:00", "22:30"]], "breaks": [["15:00", "17:00"]], "note": ""}, "sat": {"closed": false, "intervals": [["11:00", "22:30"]], "breaks": [["15:00", "17:00"]], "note": ""}, "sun": {"closed": false, "intervals": [["11:00", "22:30"]], "breaks": [["15:00", "17:00"]], "note": ""}}, "exceptions": {}}}, {"id": "sejong-naseong-toriaez", "name": "토리아에즈 세종점", "confirmed": true, "filters": ["self", "solo_ok", "counter"], "tags": ["자주식", "다찌석", "혼밥 가능"], "lat": 36.4900929439966, "lng": 127.257760372507, "url": "/matjip/place/sejong-naseong-toriaez/", "area_short": "나성동", "search": "토리아에즈 세종점 세종 나성동 나성동 이자카야 이자카야 restaurant 세종특별자치시 나성로 125-16 스타타워 1층 102호 자주식 다찌석 혼밥 가능 영업 월~목 17:30 ~ 02:00 / 금~토 1… 주차 공영 주차: 건물 지하 주차장 또는 인근 공영주차장 이용 가능하다는 후기가 있어요. 월~목 17:30 ~ 02:00 / 금~토 17:30 ~ 02:30 / 일 17:30 ~ 01:00", "hours": {"hours_known": true, "break_known": false, "closed_known": false, "days": {"mon": {"closed": false, "intervals": [["17:30", "26:00"]], "breaks": [], "note": ""}, "tue": {"closed": false, "intervals": [["17:30", "26:00"]], "breaks": [], "note": ""}, "wed": {"closed": false, "intervals": [["17:30", "26:00"]], "breaks": [], "note": ""}, "thu": {"closed": false, "intervals": [["17:30", "26:00"]], "breaks": [], "note": ""}, "fri": {"closed": false, "intervals": [["17:30", "26:30"]], "breaks": [], "note": ""}, "sat": {"closed": false, "intervals": [["17:30", "26:30"]], "breaks": [], "note": ""}, "sun": {"closed": false, "intervals": [["17:30", "25:00"]], "breaks": [], "note": ""}}, "exceptions": {}}}, {"id": "sejong-naseong-pastaio", "name": "파스타이오", "confirmed": true, "filters": ["self", "counter"], "tags": ["자주식"], "lat": 36.4878866737265, "lng": 127.26118477856596, "url": "/matjip/place/sejong-naseong-pastaio/", "area_short": "나성동", "search": "파스타이오 세종 나성동 나성동 양식·파스타 양식·파스타 restaurant 세종특별자치시 나성로 96 어반아트리움 220호 자주식 영업 11:30~21:30 주차 지하주차장 다찌/카운터석 주차 : 상가내 지하 주차장 11:30~21:30", "hours": {"hours_known": true, "break_known": true, "closed_known": true, "days": {"mon": {"closed": false, "intervals": [["11:30", "21:30"]], "breaks": [["15:00", "17:30"]], "note": ""}, "tue": {"closed": false, "intervals": [["11:30", "21:30"]], "breaks": [["15:00", "17:30"]], "note": ""}, "wed": {"closed": false, "intervals": [["11:30", "21:30"]], "breaks": [["15:00", "17:30"]], "note": ""}, "thu": {"closed": false, "intervals": [["11:30", "21:30"]], "breaks": [["15:00", "17:30"]], "note": ""}, "fri": {"closed": false, "intervals": [["11:30", "21:30"]], "breaks": [["15:00", "17:30"]], "note": ""}, "sat": {"closed": false, "intervals": [["11:30", "21:30"]], "breaks": [["15:00", "17:30"]], "note": ""}, "sun": {"closed": true, "intervals": [["11:30", "21:30"]], "breaks": [], "note": ""}}, "exceptions": {}}}, {"id": "sejong-naseong-frankfinbar", "name": "프랭크커핀바 세종점", "confirmed": true, "filters": ["self", "easy", "counter"], "tags": ["자주식", "주차 쉬움", "주차칸 넓음"], "lat": 36.49159821795765, "lng": 127.25885128491713, "url": "/matjip/place/sejong-naseong-frankfinbar/", "area_short": "나성동", "search": "프랭크커핀바 세종점 세종 나성동 나성동 카페 카페 cafe 세종특별자치시 나성북1로 23 1층 (나릿재마을 5단지 상가) 자주식 주차 쉬움 주차칸 넓음 영업 월 11:00~22:00 / 화~일 11:00… 주차 무료 다찌/카운터석 주차 : 상가 주차장 이용(무료) 월 11:00~22:00 / 화~일 11:00~익일 01:00", "hours": {"hours_known": true, "break_known": true, "closed_known": false, "days": {"mon": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "tue": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}, "wed": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}, "thu": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}, "fri": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}, "sat": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}, "sun": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}}, "exceptions": {}}}, {"id": "sejong-naseong-pongdangshabu", "name": "퐁당샤브 세종점", "confirmed": true, "filters": ["self", "free"], "tags": ["자주식", "2시간 무료"], "lat": 36.49051485604501, "lng": 127.25768141535723, "url": "/matjip/place/sejong-naseong-pongdangshabu/", "area_short": "나성동", "search": "퐁당샤브 세종점 세종 나성동 나성동 샤브샤브 샤브샤브 restaurant 세종특별자치시 나성로 133-15 애플타워 지하주차장(상상낙지와 같은 건물) 자주식 2시간 무료 영업 매일 17:00~24:00(일요일휴무) 식사 후 직원분께 주차 등록 요청하기 식사 후 직원분께 주차 등록 요청하기 매일 17:00~24:00(일요일휴무)", "hours": {"hours_known": true, "break_known": true, "closed_known": true, "days": {"mon": {"closed": false, "intervals": [["17:00", "24:00"]], "breaks": [], "note": ""}, "tue": {"closed": false, "intervals": [["17:00", "24:00"]], "breaks": [], "note": ""}, "wed": {"closed": false, "intervals": [["17:00", "24:00"]], "breaks": [], "note": ""}, "thu": {"closed": false, "intervals": [["17:00", "24:00"]], "breaks": [], "note": ""}, "fri": {"closed": false, "intervals": [["17:00", "24:00"]], "breaks": [], "note": ""}, "sat": {"closed": false, "intervals": [["17:00", "24:00"]], "breaks": [], "note": ""}, "sun": {"closed": true, "intervals": [["17:00", "24:00"]], "breaks": [], "note": ""}}, "exceptions": {}}}]</script>
 </main>
 <footer class="site-footer">
   <div class="wrap footer-in">
@@ -244,6 +293,7 @@
   </div>
 </footer>
 <script src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=0ba64d3fdb9507009da918985d34dae3&amp;autoload=false"></script>
+<script src="/real-info/assets/hours.js?v=20261228" defer></script>
 <script src="/real-info/assets/app.js?v=20261228" defer></script>
 </body>
 </html>
