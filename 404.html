@@ -5,27 +5,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>페이지를 찾을 수 없습니다 — 진짜 정보</title>
 <meta name="robots" content="noindex">
+<link rel="stylesheet" href="/real-info/assets/fonts/pretendard/pretendard-dynamic-subset.css">
 <link rel="stylesheet" href="/real-info/assets/style.css">
 </head>
-<body>
+<body class="page-404">
 <header class="site-header">
   <div class="wrap header-in">
-    <a class="brand" href="/real-info/">진짜 정보</a>
+    <a class="brand" href="/real-info/" aria-label="real-info 진짜 정보 홈">
+      <span class="brand-en">real-info</span><span class="brand-dot" aria-hidden="true">·</span><span class="brand-ko">진짜 정보</span>
+    </a>
     <nav class="site-nav" aria-label="주 메뉴">
       <a href="/real-info/matjip/">진짜 맛집</a>
     </nav>
   </div>
 </header>
-<main class="wrap">
-  <section class="page-head">
+<main class="wrap wrap-narrow">
+  <section class="not-found">
+    <p class="not-found-code">404</p>
     <h1>페이지를 찾을 수 없습니다</h1>
-    <p class="sub">주소가 바뀌었거나 없는 페이지입니다.</p>
-    <p><a href="/real-info/">진짜 정보 홈으로</a> · <a href="/real-info/matjip/">진짜 맛집 목록으로</a></p>
+    <p class="muted">주소가 바뀌었거나 없는 페이지입니다.</p>
+    <div class="action-bar">
+      <a class="btn btn-primary" href="/real-info/">진짜 정보 홈으로</a>
+      <a class="btn btn-outline" href="/real-info/matjip/">진짜 맛집 목록으로</a>
+    </div>
   </section>
 </main>
 <footer class="site-footer">
-  <div class="wrap">
-    <p class="foot-links"><a href="/real-info/">진짜 정보</a> · <a href="/real-info/matjip/">진짜 맛집</a></p>
+  <div class="wrap footer-in">
+    <p class="foot-links"><a href="/real-info/">진짜 정보</a><span aria-hidden="true">·</span><a href="/real-info/matjip/">진짜 맛집</a></p>
   </div>
 </footer>
 </body>

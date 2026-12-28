@@ -15,14 +15,23 @@
   var cards = Array.prototype.slice.call(document.querySelectorAll('.card[data-place-id]'));
   var resetBtn = document.getElementById('filter-reset');
   var resultCount = document.getElementById('result-count');
+  var headerCount = document.getElementById('header-count');
   var emptyState = document.getElementById('empty-state');
   var unconfirmedSection = document.getElementById('unconfirmed-section');
   var totalAll = places.length;
+
+  var browse = document.getElementById('browse');
+  var viewBtns = Array.prototype.slice.call(document.querySelectorAll('.view-btn[data-view]'));
 
   var mapPanel = document.getElementById('map-panel');
   var mapEl = document.getElementById('places-map');
   var mapFallback = document.getElementById('map-fallback');
   var mapNote = document.getElementById('map-note');
+
+  var cardById = {};
+  cards.forEach(function (card) {
+    cardById[card.getAttribute('data-place-id')] = card;
+  });
 
   var chipGroup = {};
   chipButtons.forEach(function (btn) {
@@ -35,6 +44,7 @@
   var selected = [];
   var lastVisible = null;
   var mapApi = null;
+  var hoverOpenedId = null;
 
   function hasGeo(p) {
     return p && typeof p.lat === 'number' && typeof p.lng === 'number' &&
@@ -84,7 +94,7 @@
     return true;
   }
 
-  /* ---------------- 카카오맵 ---------------- */
+  /* ---------------- 카드 ↔ 지도 연동 ---------------- */
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -102,6 +112,29 @@
       '<p class="iw-link"><a href="' + esc(base + p.url) + '">주차·혼밥 정보 보기 →</a></p>' +
       '</div>';
   }
+
+  function setActiveCard(id) {
+    cards.forEach(function (c) {
+      c.classList.toggle('is-active', !!id && c.getAttribute('data-place-id') === id);
+    });
+  }
+
+  function openMarker(id) {
+    if (!mapApi || !mapApi.map) return false;
+    var rec = mapApi.markers[id];
+    if (!rec || rec.marker.getMap() == null) return false;
+    mapApi.infoWindow.setContent(infoHtml(rec.place));
+    mapApi.infoWindow.open(mapApi.map, rec.marker);
+    mapApi.currentId = id;
+    return true;
+  }
+
+  function closeInfo() {
+    if (mapApi && mapApi.infoWindow) mapApi.infoWindow.close();
+    if (mapApi) mapApi.currentId = null;
+  }
+
+  /* ---------------- 카카오맵 ---------------- */
 
   function useMapFallback() {
     if (mapEl) mapEl.hidden = true;
@@ -135,11 +168,17 @@
         infoWindow.setContent(infoHtml(p));
         infoWindow.open(map, marker);
         mapApi.currentId = p.id;
+        setActiveCard(p.id);
+        var card = cardById[p.id];
+        if (card && !card.hidden && window.matchMedia('(min-width: 1024px)').matches) {
+          card.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
       });
     });
     kakao.maps.event.addListener(map, 'click', function () {
       infoWindow.close();
       mapApi.currentId = null;
+      setActiveCard(null);
     });
 
     mapEl.hidden = false;
@@ -197,7 +236,7 @@
 
     if (mapNote) {
       var text = '지도에 ' + shown + '곳 표시';
-      if (noGeoVisible > 0) text += ' · 좌표 미확인 ' + noGeoVisible + '곳은 목록에만 표시';
+      if (noGeoVisible > 0) text += ' · 좌표 미확인 ' + noGeoVisible + '곳은 목록에만';
       mapNote.textContent = text;
     }
   }
@@ -216,6 +255,38 @@
       useMapFallback();
     }
   }
+
+  function relayoutMap() {
+    if (!mapApi || !mapApi.map || typeof mapApi.map.relayout !== 'function') return;
+    try {
+      mapApi.map.relayout();
+      if (lastVisible) syncMap(lastVisible);
+    } catch (e) { /* noop */ }
+  }
+
+  /* ---------------- 모바일 보기 전환(목록/지도) ---------------- */
+
+  function setView(view) {
+    var isMap = view === 'map';
+    if (browse) browse.classList.toggle('show-map', isMap);
+    viewBtns.forEach(function (b) {
+      var on = b.getAttribute('data-view') === view;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if (isMap) {
+      relayoutMap();
+      if (mapPanel) {
+        try { mapPanel.scrollIntoView({ block: 'nearest' }); } catch (e) { /* noop */ }
+      }
+    }
+  }
+
+  viewBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      setView(btn.getAttribute('data-view'));
+    });
+  });
 
   /* ---------------- 필터 ---------------- */
 
@@ -249,11 +320,13 @@
     });
 
     if (unconfirmedSection) unconfirmedSection.hidden = anyFilter;
+    var shown = anyFilter ? visibleConfirmed : totalAll;
     if (resultCount) {
       resultCount.textContent = anyFilter
         ? '조건에 맞는 곳 ' + visibleConfirmed + '곳'
         : '전체 ' + totalAll + '곳';
     }
+    if (headerCount) headerCount.textContent = shown + '곳';
     if (emptyState) emptyState.hidden = !(anyFilter && visibleConfirmed === 0);
     if (resetBtn) resetBtn.hidden = !anyFilter;
 
@@ -277,6 +350,25 @@
       selected = [];
       apply();
       writeToUrl();
+    });
+  }
+
+  /* 데스크톱 포인터: 카드 호버 → 지도 마커 말풍선·카드 강조 */
+  if (window.matchMedia('(hover: hover) and (min-width: 1024px)').matches) {
+    cards.forEach(function (card) {
+      var id = card.getAttribute('data-place-id');
+      card.addEventListener('mouseenter', function () {
+        if (card.hidden) return;
+        setActiveCard(id);
+        if (openMarker(id)) hoverOpenedId = id;
+      });
+      card.addEventListener('mouseleave', function () {
+        setActiveCard(null);
+        if (hoverOpenedId === id) {
+          closeInfo();
+          hoverOpenedId = null;
+        }
+      });
     });
   }
 
