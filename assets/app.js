@@ -27,6 +27,28 @@
   var visitDaySel = document.getElementById('visit-day');
   var visitTimeInp = document.getElementById('visit-time');
 
+  var industryButtons = Array.prototype.slice.call(document.querySelectorAll('.ichip[data-industry]'));
+  var industryIds = [];
+  industryButtons.forEach(function (b) { industryIds.push(b.getAttribute('data-industry')); });
+  var industry = 'all';
+
+  var nearBtn = document.getElementById('near-sort');
+  var nearFeedback = document.getElementById('near-feedback');
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  var nearActive = false;
+  var nearLoading = false;
+  var userPos = null;
+
+  var savedFilterBtn = document.getElementById('saved-filter');
+  var savedCountEl = document.getElementById('saved-count');
+  var detailToggle = document.getElementById('detail-toggle');
+  var detailFilters = document.getElementById('detail-filters');
+  var detailCountEl = document.getElementById('detail-count');
+  var bookmarkApi = window.RealInfoBookmarks || null;
+  var bookmarkMap = {};
+  var bookmarkOnly = false;
+
   var browse = document.getElementById('browse');
   var viewBtns = Array.prototype.slice.call(document.querySelectorAll('.view-btn[data-view]'));
 
@@ -34,10 +56,18 @@
   var mapEl = document.getElementById('places-map');
   var mapFallback = document.getElementById('map-fallback');
   var mapNote = document.getElementById('map-note');
+  var distanceEls = {};
+  Array.prototype.forEach.call(document.querySelectorAll('[data-distance-for]'), function (el) {
+    distanceEls[el.getAttribute('data-distance-for')] = el;
+  });
 
   var cardById = {};
-  cards.forEach(function (card) {
-    cardById[card.getAttribute('data-place-id')] = card;
+  var defaultOrder = {};
+  var cardLists = Array.prototype.slice.call(document.querySelectorAll('.card-list'));
+  cards.forEach(function (card, idx) {
+    var cid = card.getAttribute('data-place-id');
+    cardById[cid] = card;
+    defaultOrder[cid] = idx;
   });
 
   var statusSlots = {};
@@ -83,6 +113,8 @@
           return Object.prototype.hasOwnProperty.call(chipGroup, id);
         });
       }
+      var ind = params.get('industry');
+      if (ind && industryIds.indexOf(ind) !== -1) industry = ind;
       var q = params.get('q');
       if (q && searchInput) {
         query = q;
@@ -114,6 +146,7 @@
       }
     } catch (e) { /* noop */ }
     syncVisitButtons();
+    syncIndustryButtons();
   }
 
   function visitParam() {
@@ -130,6 +163,8 @@
       var url = new URL(window.location.href);
       if (selected.length) url.searchParams.set('f', selected.join(','));
       else url.searchParams.delete('f');
+      if (industry !== 'all') url.searchParams.set('industry', industry);
+      else url.searchParams.delete('industry');
       var q = query.trim();
       if (q) url.searchParams.set('q', q);
       else url.searchParams.delete('q');
@@ -143,6 +178,178 @@
   function scheduleUrlWrite() {
     if (urlTimer) window.clearTimeout(urlTimer);
     urlTimer = window.setTimeout(writeToUrl, 150);
+  }
+
+  /* ---------------- 업종 · 찜 · 세부 조건 ---------------- */
+
+  function syncIndustryButtons() {
+    industryButtons.forEach(function (btn) {
+      var id = btn.getAttribute('data-industry');
+      var on = id === industry;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  function refreshBookmarks() {
+    var ids = (bookmarkApi && typeof bookmarkApi.read === 'function') ? bookmarkApi.read() : [];
+    bookmarkMap = {};
+    (ids || []).forEach(function (id) { bookmarkMap[id] = true; });
+  }
+
+  function bookmarkCount() {
+    return Object.keys(bookmarkMap).length;
+  }
+
+  function isBookmarked(id) {
+    return !!bookmarkMap[id];
+  }
+
+  function syncBookmarkUi() {
+    var n = bookmarkCount();
+    if (savedCountEl) savedCountEl.textContent = String(n);
+    if (savedFilterBtn) {
+      savedFilterBtn.classList.toggle('is-active', bookmarkOnly);
+      savedFilterBtn.setAttribute('aria-pressed', bookmarkOnly ? 'true' : 'false');
+      savedFilterBtn.setAttribute('aria-label', '찜한 곳만 보기 (' + n + '곳)');
+      savedFilterBtn.disabled = !bookmarkOnly && n === 0;
+    }
+  }
+
+  function setDetailOpen(open) {
+    if (!detailToggle || !detailFilters) return;
+    detailFilters.hidden = !open;
+    detailToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    detailToggle.classList.toggle('is-open', open);
+  }
+
+  function showToast(message) {
+    if (!toastEl) return;
+    toastEl.textContent = message;
+    toastEl.hidden = false;
+    if (toastTimer) window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function () { toastEl.hidden = true; }, 3600);
+  }
+
+  /* ---------------- 내 주변 가까운 순 ---------------- */
+
+  function haversineM(lat1, lng1, lat2, lng2) {
+    var R = 6371000;
+    var rad = Math.PI / 180;
+    var dLat = (lat2 - lat1) * rad;
+    var dLng = (lng2 - lng1) * rad;
+    var a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+      Math.cos(lat1 * rad) * Math.cos(lat2 * rad) *
+      Math.sin(dLng / 2) * Math.sin(dLng / 2);
+    return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  }
+
+  function placeDistance(p) {
+    if (!userPos || !hasGeo(p)) return null;
+    return haversineM(userPos.lat, userPos.lng, p.lat, p.lng);
+  }
+
+  function formatDistance(m) {
+    if (m == null || !isFinite(m)) return '';
+    if (m < 1000) return Math.max(0, Math.round(m)) + 'm';
+    return (m / 1000).toFixed(1) + 'km';
+  }
+
+  function syncDistanceBadges() {
+    Object.keys(distanceEls).forEach(function (id) {
+      var el = distanceEls[id];
+      var p = placeById[id];
+      var d = nearActive ? placeDistance(p) : null;
+      if (d == null) {
+        el.hidden = true;
+        el.textContent = '';
+      } else {
+        el.hidden = false;
+        el.textContent = formatDistance(d);
+      }
+    });
+  }
+
+  function orderCardsNear() {
+    cardLists.forEach(function (list) {
+      var listCards = Array.prototype.slice.call(list.querySelectorAll('.card[data-place-id]'));
+      listCards.sort(function (a, b) {
+        var pa = placeById[a.getAttribute('data-place-id')];
+        var pb = placeById[b.getAttribute('data-place-id')];
+        var da = placeDistance(pa);
+        var db = placeDistance(pb);
+        if (da == null && db == null) return defaultOrder[a.getAttribute('data-place-id')] - defaultOrder[b.getAttribute('data-place-id')];
+        if (da == null) return 1;
+        if (db == null) return -1;
+        if (da !== db) return da - db;
+        return defaultOrder[a.getAttribute('data-place-id')] - defaultOrder[b.getAttribute('data-place-id')];
+      });
+      listCards.forEach(function (card) { list.appendChild(card); });
+    });
+  }
+
+  function restoreDefaultOrder() {
+    cardLists.forEach(function (list) {
+      var listCards = Array.prototype.slice.call(list.querySelectorAll('.card[data-place-id]'));
+      listCards.sort(function (a, b) {
+        return defaultOrder[a.getAttribute('data-place-id')] - defaultOrder[b.getAttribute('data-place-id')];
+      });
+      listCards.forEach(function (card) { list.appendChild(card); });
+    });
+  }
+
+  function syncNearButton() {
+    if (!nearBtn) return;
+    nearBtn.classList.toggle('is-active', nearActive);
+    nearBtn.setAttribute('aria-pressed', nearActive ? 'true' : 'false');
+    nearBtn.disabled = nearLoading;
+    var label = nearBtn.querySelector('span');
+    if (label) label.textContent = nearLoading ? '위치 확인 중' : '가까운 순';
+  }
+
+  function nearErrorText(err) {
+    var code = err && err.code;
+    if (code === 1) return '위치 권한이 필요해요. 브라우저에서 위치를 허용한 뒤 다시 눌러 주세요.';
+    if (code === 2) return '현재 위치를 확인할 수 없어요. 잠시 후 다시 시도해 주세요.';
+    if (code === 3) return '위치 확인 시간이 오래 걸려요. 다시 시도해 주세요.';
+    return '위치를 확인하지 못했어요. 잠시 후 다시 시도해 주세요.';
+  }
+
+  function toggleNearSort() {
+    if (nearLoading) return;
+    if (nearActive) {
+      nearActive = false;
+      userPos = null;
+      if (nearFeedback) nearFeedback.hidden = true;
+      syncNearButton();
+      apply();
+      return;
+    }
+    if (!navigator.geolocation || typeof navigator.geolocation.getCurrentPosition !== 'function') {
+      showToast('이 브라우저에서는 위치 기능을 사용할 수 없어요.');
+      return;
+    }
+    nearLoading = true;
+    syncNearButton();
+    navigator.geolocation.getCurrentPosition(
+      function (pos) {
+        nearLoading = false;
+        nearActive = true;
+        userPos = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+        if (nearFeedback) {
+          nearFeedback.textContent = '현재 위치 기준 가까운 순으로 정렬했어요.';
+          nearFeedback.hidden = false;
+        }
+        syncNearButton();
+        apply();
+      },
+      function (err) {
+        nearLoading = false;
+        syncNearButton();
+        showToast(nearErrorText(err));
+      },
+      { enableHighAccuracy: false, timeout: 8000, maximumAge: 300000 }
+    );
   }
 
   function groupSelections() {
@@ -596,7 +803,8 @@
     var searchActive = searchPlan.active;
     var visitActive = visitMode !== 'all';
     var cur = currentContext();
-    var anyPredicate = selected.length > 0 || searchActive || visitActive;
+    var industryActive = industry !== 'all';
+    var anyPredicate = selected.length > 0 || searchActive || visitActive || industryActive || bookmarkOnly;
 
     /* 1) 모든 장소의 상태 배지 갱신 (선택 시각 또는 지금 기준) */
     places.forEach(function (p) {
@@ -620,7 +828,9 @@
       if (!place) return;
       var isConfirmed = card.getAttribute('data-confirmed') === 'true';
       var show = true;
-      if (selected.length) show = matches(place, byGroup, null);
+      if (industryActive && place.industry !== industry) show = false;
+      if (show && bookmarkOnly && !isBookmarked(place.id)) show = false;
+      if (show && selected.length) show = matches(place, byGroup, null);
       if (show && searchActive) show = searchMatches(place, searchPlan);
       if (show && visitActive) show = RH ? RH.isOpenState(placeStatus[place.id]) : true;
       if (show) {
@@ -640,6 +850,8 @@
       if (!isSel) {
         count = places.filter(function (p) {
           if (!p.confirmed || p.filters.indexOf(id) === -1) return false;
+          if (industryActive && p.industry !== industry) return false;
+          if (bookmarkOnly && !isBookmarked(p.id)) return false;
           if (!matches(p, byGroup, grp)) return false;
           if (searchActive && !searchMatches(p, searchPlan)) return false;
           if (visitActive && !(RH && RH.isOpenState(placeStatus[p.id]))) return false;
@@ -651,6 +863,30 @@
       btn.setAttribute('aria-pressed', isSel ? 'true' : 'false');
       btn.disabled = !isSel && count === 0;
     });
+
+    /* 3b) 업종 칩 건수·가능 여부 (다른 모든 조건과 AND) */
+    industryButtons.forEach(function (btn) {
+      var id = btn.getAttribute('data-industry');
+      var isSel = id === industry;
+      var count = places.filter(function (p) {
+        if (id !== 'all' && p.industry !== id) return false;
+        if (!matches(p, byGroup, null)) return false;
+        if (searchActive && !searchMatches(p, searchPlan)) return false;
+        if (visitActive && !(RH && RH.isOpenState(placeStatus[p.id]))) return false;
+        if (bookmarkOnly && !isBookmarked(p.id)) return false;
+        return true;
+      }).length;
+      var countEl = btn.querySelector('.chip-count');
+      if (countEl) countEl.textContent = String(count);
+      btn.classList.toggle('is-active', isSel);
+      btn.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+      btn.disabled = !isSel && count === 0;
+    });
+
+    if (detailCountEl) {
+      detailCountEl.textContent = String(selected.length);
+      detailCountEl.hidden = selected.length === 0;
+    }
 
     if (unconfirmedSection) {
       unconfirmedSection.hidden = anyPredicate ? (visibleUnconfirmed === 0) : false;
@@ -666,8 +902,19 @@
       }
     }
     if (headerCount) headerCount.textContent = (anyPredicate ? visibleCount : totalAll) + '곳';
-    if (emptyState) emptyState.hidden = !(anyPredicate && visibleCount === 0);
+    if (emptyState) {
+      var emptyMsg = '검색 조건에 맞는 곳이 없어요 — 검색어를 줄이거나 필터를 초기화해 보세요.';
+      if (bookmarkOnly && bookmarkCount() === 0) {
+        emptyMsg = '아직 찜한 곳이 없어요 — 카드의 하트를 눌러 저장해 보세요.';
+      }
+      emptyState.textContent = emptyMsg;
+      emptyState.hidden = !(anyPredicate && visibleCount === 0);
+    }
     if (resetBtn) resetBtn.hidden = !anyPredicate;
+
+    syncDistanceBadges();
+    if (nearActive && userPos) orderCardsNear();
+    else if (Object.keys(defaultOrder).length) restoreDefaultOrder();
 
     lastVisible = visible;
     syncMap(visible);
@@ -684,15 +931,67 @@
     });
   });
 
+  industryButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (btn.disabled) return;
+      industry = btn.getAttribute('data-industry') || 'all';
+      syncIndustryButtons();
+      apply();
+      writeToUrl();
+    });
+  });
+
+  if (savedFilterBtn) {
+    savedFilterBtn.addEventListener('click', function () {
+      if (savedFilterBtn.disabled) return;
+      bookmarkOnly = !bookmarkOnly;
+      syncBookmarkUi();
+      apply();
+    });
+  }
+
+  if (detailToggle) {
+    detailToggle.addEventListener('click', function () {
+      setDetailOpen(detailFilters ? detailFilters.hidden : false);
+    });
+  }
+
+  if (nearBtn) {
+    nearBtn.addEventListener('click', toggleNearSort);
+  }
+
+  document.addEventListener('realinfo:bookmarkchange', function () {
+    refreshBookmarks();
+    syncBookmarkUi();
+    apply();
+  });
+  window.addEventListener('storage', function (ev) {
+    if (ev.key === (bookmarkApi && bookmarkApi.key)) {
+      refreshBookmarks();
+      syncBookmarkUi();
+      apply();
+    }
+  });
+  window.addEventListener('pageshow', function () {
+    refreshBookmarks();
+    syncBookmarkUi();
+    apply();
+  });
+
   if (resetBtn) {
     resetBtn.addEventListener('click', function () {
       selected = [];
+      industry = 'all';
+      bookmarkOnly = false;
       query = '';
       if (searchInput) searchInput.value = '';
       if (searchClear) searchClear.hidden = true;
       visitMode = 'all';
       visitCustom = null;
+      setDetailOpen(false);
       syncVisitButtons();
+      syncIndustryButtons();
+      syncBookmarkUi();
       apply();
       writeToUrl();
     });
@@ -789,7 +1088,10 @@
     });
   }
 
+  refreshBookmarks();
   readFromUrl();
+  syncBookmarkUi();
+  setDetailOpen(selected.length > 0);
   apply();
   initMap();
 })();

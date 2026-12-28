@@ -15,6 +15,7 @@
       "name": "만나뚝닭 나성점",
       "category": "restaurant",
       "subcategory": "한식",
+      "industry": "korean",
       "address_road": "세종특별자치시 나성로 38",
       "address_detail": "메가박스 건물 1층 C동(C101~103호)",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-mannattuk/",
@@ -119,7 +120,7 @@
           "blog_name": "로쉐의 에브리블로그"
         },
         "break_time": {
-          "value": "15:00 ~ 17:00",
+          "value": "15:00~17:00",
           "quote": "영업시간: 매일 10:30 ~ 21:00 / 브레이크타임 15:00 ~ 17:00 / 라스트오더 20:10",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/colorontheb/224531566926",
@@ -133,7 +134,7 @@
           "blog_name": "로쉐의 에브리블로그"
         },
         "parking_spec": {
-          "value": "면 주차2시간 무료등록 가능하답니다.",
+          "value": "2시간 무료 · 주차 등록 필요",
           "quote": "밥먹고 나가기전 패드에 차량번호 입력하시면 주차2시간 무료등록 가능하답니다.",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/luv_seyoung/224504266545",
@@ -146,7 +147,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "남녀화장실구분",
+          "value": "남녀 구분",
           "quote": "포장, 배달, 단체이용가능, 유아의자있음,남녀화장실구분, 예약가능",
           "post_month": "2026.08",
           "source_url": "https://blog.naver.com/hyeon_mz/224382583204",
@@ -166,6 +167,7 @@
       "name": "퐁드카레",
       "category": "restaurant",
       "subcategory": "일식·카레",
+      "industry": "japanese",
       "address_road": "세종특별자치시 나성북1로 51",
       "address_detail": "나릿재마을 6단지 802동 1층 125호",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-fondcurry/",
@@ -296,7 +298,7 @@
           "blog_name": "여움네"
         },
         "break_time": {
-          "value": "15:00 ~ 17:30",
+          "value": "15:00~17:30",
           "quote": "브레이크타임: 15:00 ~ 17:30",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/wittyjinjin/224527003012",
@@ -310,7 +312,7 @@
           "blog_name": "여움네"
         },
         "parking_spec": {
-          "value": "주차: 나릿재마을 6단지 상가 지하주차장 2시간 무료 (매장 문 앞 태블릿으로 직접 주차등록)",
+          "value": "나릿재마을 6단지 상가 지하주차장 · 2시간 무료 · 매장 앞 태블릿 등록",
           "quote": "주차: 나릿재마을 6단지 상가 지하주차장 2시간 무료 (매장 문 앞 태블릿으로 직접 주차등록)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/wittyjinjin/224527003012",
@@ -327,7 +329,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "화장실 (외부)",
+          "value": "외부 화장실",
           "quote": "화장실 (외부)",
           "post_month": "2026.08",
           "source_url": "https://blog.naver.com/ease-o-/224392540782",
@@ -347,6 +349,7 @@
       "name": "스테이인터뷰 나성점",
       "category": "cafe",
       "subcategory": "브런치카페",
+      "industry": "cafe_brunch",
       "address_road": "세종특별자치시 나성북로 47",
       "address_detail": "나릿재마을 4단지 132호",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-stayinterview/",
@@ -407,7 +410,7 @@
           "blog_name": "메현이 잡로그"
         },
         "parking_spec": {
-          "value": "주차_ 나릿재마을4단지 상가전용 지하주차장 무료 주차",
+          "value": "나릿재마을 4단지 상가전용 지하주차장 · 무료",
           "quote": "주차_ 나릿재마을4단지 상가전용 지하주차장 무료 주차",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/wowpkh_/224533027066",
@@ -420,7 +423,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "화장실은 건물 화장실을 이용하셔야 하지만 손 씻는 공간은 카페 내부에 마련되어 있습니다!",
+          "value": "건물 화장실 이용 · 세면대 카페 내부",
           "quote": "화장실은 건물 화장실을 이용하셔야 하지만 손 씻는 공간은 카페 내부에 마련되어 있습니다!",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/ssslmk97/224528344433",
@@ -440,6 +443,7 @@
       "name": "숯토리 세종나성점",
       "category": "restaurant",
       "subcategory": "이자카야·야키토리",
+      "industry": "japanese",
       "address_road": "세종특별자치시 나성북로 47",
       "address_detail": "근린생활시설동 1층 106·107호 (나릿재마을 4단지)",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-suttori/",
@@ -527,7 +531,7 @@
           "blog_name": "채크인"
         },
         "parking_spec": {
-          "value": "주차 : 지하주차장 ⭕(무료)",
+          "value": "지하주차장 · 무료",
           "quote": "주차 : 지하주차장 ⭕(무료)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/forspring_/224529011009",
@@ -548,7 +552,7 @@
           "blog_name": "하양의 일상 기록장"
         },
         "restroom": {
-          "value": "화장실: 매장 밖으로 나가서 왼쪽 코너!",
+          "value": "매장 밖 · 왼쪽 코너",
           "quote": "화장실: 매장 밖으로 나가서 왼쪽 코너!",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/jerryandcheese/224512147620",
@@ -568,6 +572,7 @@
       "name": "상상낙지",
       "category": "restaurant",
       "subcategory": "낙지요리",
+      "industry": "korean",
       "address_road": "세종특별자치시 나성로 133-15",
       "address_detail": "애플타워 2층 205호",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-sangsangnakji/",
@@ -575,7 +580,8 @@
       "verified_post_count": 3,
       "latest_post_date": "2026-12-25",
       "filters": [
-        "self"
+        "self",
+        "no_break"
       ],
       "tags": [
         {
@@ -627,14 +633,14 @@
           "blog_name": "사부작스토리"
         },
         "closed_days": {
-          "value": "1, 3째주 일요일",
+          "value": "매월 1·3째주 일요일",
           "quote": "상상낙지 영업시간 - 1, 3째주 일요일 정기휴무",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/big_bebe_/224486373761",
           "blog_name": "big.bebe"
         },
         "parking_spec": {
-          "value": "주차2시간 무료",
+          "value": "2시간 무료",
           "quote": "주차2시간 무료",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/merystory/224534272347",
@@ -647,7 +653,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "화장실은 상가 공용 화장실 이용할 수 있어요.",
+          "value": "상가 공용",
           "quote": "화장실은 상가 공용 화장실 이용할 수 있어요.",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/amee2003/224491569193",
@@ -667,6 +673,7 @@
       "name": "파평옥 세종점",
       "category": "restaurant",
       "subcategory": "해장국",
+      "industry": "korean",
       "address_road": "세종특별자치시 나성북로 30",
       "address_detail": "1층 183~185호",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-papyeongok/",
@@ -759,7 +766,7 @@
           "blog_name": "순둡보이의 맛집 여행"
         },
         "parking_spec": {
-          "value": "주차정보 : 건물 지하 주차장(상시무료)",
+          "value": "건물 지하주차장 · 상시 무료",
           "quote": "주차정보 : 건물 지하 주차장(상시무료)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/chanbabman/224533602907",
@@ -772,7 +779,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "화장실: 건물 공용 화장실이고, 상가에 남녀 구분된 화장실이 있어요.",
+          "value": "건물 공용 · 남녀 구분",
           "quote": "화장실: 건물 공용 화장실이고, 상가에 남녀 구분된 화장실이 있어요.",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/foodtour_daegwang/224515210977",
@@ -792,6 +799,7 @@
       "name": "토리아에즈 세종점",
       "category": "restaurant",
       "subcategory": "이자카야",
+      "industry": "japanese",
       "address_road": "세종특별자치시 나성로 125-16",
       "address_detail": "스타타워 1층 102호",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-toriaez/",
@@ -898,7 +906,7 @@
         "break_time": null,
         "closed_days": null,
         "parking_spec": {
-          "value": "주차: 건물 지하 주차장 또는 인근 공영주차장 이용 가능하다는 후기가 있어요.",
+          "value": "건물 지하주차장 또는 인근 공영주차장",
           "quote": "주차: 건물 지하 주차장 또는 인근 공영주차장 이용 가능하다는 후기가 있어요.",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/park2532/224514586587",
@@ -915,7 +923,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "매장에는 무선 인터넷과 남녀 구분 화장실이 마련돼 있어요.",
+          "value": "매장 내 · 남녀 구분",
           "quote": "매장에는 무선 인터넷과 남녀 구분 화장실이 마련돼 있어요.",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/criceto-/224495176438",
@@ -935,6 +943,7 @@
       "name": "파스타이오",
       "category": "restaurant",
       "subcategory": "양식·파스타",
+      "industry": "western",
       "address_road": "세종특별자치시 나성로 96",
       "address_detail": "어반아트리움 220호",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-pastaio/",
@@ -1002,7 +1011,7 @@
           "blog_name": "먹고 보고 쓰는 하루♡"
         },
         "parking_spec": {
-          "value": "주차 : 상가내 지하 주차장",
+          "value": "상가 지하주차장",
           "quote": "주차 : 상가내 지하 주차장",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/jojojo1982/224521464481",
@@ -1019,7 +1028,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "건물 내 공용 화장실을 이용하는 형태예요",
+          "value": "건물 내 공용",
           "quote": "건물 내 공용 화장실을 이용하는 형태예요",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/hayong0301/224493636335",
@@ -1039,6 +1048,7 @@
       "name": "프랭크커핀바 세종점",
       "category": "cafe",
       "subcategory": "카페",
+      "industry": "cafe_brunch",
       "address_road": "세종특별자치시 나성북1로 23",
       "address_detail": "1층 (나릿재마을 5단지 상가)",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-frankfinbar/",
@@ -1048,7 +1058,8 @@
       "filters": [
         "self",
         "easy",
-        "counter"
+        "counter",
+        "no_break"
       ],
       "tags": [
         {
@@ -1151,7 +1162,7 @@
         },
         "closed_days": null,
         "parking_spec": {
-          "value": "주차 : 상가 주차장 이용(무료)",
+          "value": "상가 주차장 · 무료",
           "quote": "주차 : 상가 주차장 이용(무료)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/rorome0729/224528593368",
@@ -1168,7 +1179,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "화장실 위치가 좀 빙 돌아가야 했다.",
+          "value": "진입로 우회",
           "quote": "화장실 위치가 좀 빙 돌아가야 했다.",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/bloomyesom/224520757117",
@@ -1188,6 +1199,7 @@
       "name": "퐁당샤브 세종점",
       "category": "restaurant",
       "subcategory": "샤브샤브",
+      "industry": "meat",
       "address_road": "세종특별자치시 나성로 133-15",
       "address_detail": "애플타워 지하주차장(상상낙지와 같은 건물)",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-pongdangshabu/",
@@ -1196,7 +1208,8 @@
       "latest_post_date": "2026-12-16",
       "filters": [
         "self",
-        "free"
+        "free",
+        "no_break"
       ],
       "tags": [
         {
@@ -1280,7 +1293,7 @@
           "blog_name": "Jungsummmx"
         },
         "parking_spec": {
-          "value": "식사 후 직원분께 주차 등록 요청하기",
+          "value": "식사 후 직원에게 등록",
           "quote": "식사 후 직원분께 주차 등록 요청하기",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/wjsgwls1/224503732621",
@@ -1293,7 +1306,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "남/녀 화장실 구분",
+          "value": "남녀 구분",
           "quote": "단체 이용, 유아의자, 남/녀 화장실 구분",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/raniddi/224469515946",

@@ -15,6 +15,7 @@
       "name": "카페더코너",
       "category": "cafe",
       "subcategory": "카페",
+      "industry": "cafe_brunch",
       "address_road": "세종특별자치시 보듬3로 8-20",
       "address_detail": "세종한신휴시티 상가 1층 140호",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-cafethecorner/",
@@ -126,7 +127,7 @@
           "blog_name": "놀며 배우는 육아여행"
         },
         "parking_spec": {
-          "value": "4시간이나 무료 주차가 가능합니다👍🏻",
+          "value": "4시간 무료 주차 가능",
           "quote": "4시간이나 무료 주차가 가능합니다👍🏻",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/a_321/224531531834",
@@ -139,7 +140,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "화장실은 밖으로 나가야 하지만 깔끔하게",
+          "value": "외부 화장실 · 깔끔",
           "quote": "화장실은 밖으로 나가야 하지만 깔끔하게",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/a_321/224531531834",
@@ -159,6 +160,7 @@
       "name": "고기명작 세종도담점",
       "category": "restaurant",
       "subcategory": "고깃집",
+      "industry": "meat",
       "address_road": "세종특별자치시 보듬3로 8-29",
       "address_detail": "해피라움6 107~109호",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-gogimyeongjak/",
@@ -167,7 +169,8 @@
       "latest_post_date": "2026-12-25",
       "filters": [
         "self",
-        "free"
+        "free",
+        "no_break"
       ],
       "tags": [
         {
@@ -283,7 +286,7 @@
         },
         "closed_days": null,
         "parking_spec": {
-          "value": "지하주차장 4시간 무료",
+          "value": "지하주차장 · 4시간 무료",
           "quote": "지하주차장 4시간 무료",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/superstar1125/224526814511",
@@ -296,7 +299,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "특이사항 : 남/녀 화장실 구분",
+          "value": "남녀 구분",
           "quote": "특이사항 : 남/녀 화장실 구분, 룸 있음, 유아의자 있음",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/kkoyoarchive/224470237353",
@@ -316,6 +319,7 @@
       "name": "우리대 세종직영점",
       "category": "restaurant",
       "subcategory": "칼국수·수제비",
+      "industry": "korean",
       "address_road": null,
       "address_detail": "도담동 먹자골목 초입 (도로명 주소 미확인)",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-uridae/",
@@ -421,7 +425,7 @@
           "blog_name": "먀꿈's Blog"
         },
         "break_time": {
-          "value": "15:00 - 17:00",
+          "value": "15:00~17:00",
           "quote": "브레이크타임 15:00 - 17:00 라스트오더 21:30",
           "post_month": "2026.10",
           "source_url": "https://blog.naver.com/9heezzang/224448188527",
@@ -435,7 +439,7 @@
           "blog_name": "나는 짱이 될거야"
         },
         "parking_spec": {
-          "value": "주차 : 건물 주차장 무료",
+          "value": "건물 주차장 · 무료",
           "quote": "주차 : 건물 주차장 무료",
           "post_month": "2026.08",
           "source_url": "https://blog.naver.com/jinmaggie/224383188747",
@@ -470,6 +474,7 @@
       "name": "이자카야 오늘 (도담동)",
       "category": "restaurant",
       "subcategory": "이자카야",
+      "industry": "japanese",
       "address_road": "세종특별자치시 보듬3로 8-13",
       "address_detail": "1층 108·109호",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-izakayaoneul/",
@@ -632,7 +637,7 @@
           "blog_name": "채리피킹"
         },
         "parking_spec": {
-          "value": "지하 주차장 무료 이용",
+          "value": "지하주차장 · 무료",
           "quote": "지하 주차장 무료 이용",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/vermi1i0n/224505865144",
@@ -653,7 +658,7 @@
           "blog_name": "바쁜아빠의 육아 일상"
         },
         "restroom": {
-          "value": "화장실은 흰색 커튼 열고 자동문 뒷문으로 나가면 상가 안쪽에 있다.",
+          "value": "상가 안쪽 · 자동문 뒷문 출입",
           "quote": "화장실은 흰색 커튼 열고 자동문 뒷문으로 나가면 상가 안쪽에 있다.",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/thoreau-/224506457366",
@@ -673,6 +678,7 @@
       "name": "약돌고집",
       "category": "restaurant",
       "subcategory": "고깃집",
+      "industry": "meat",
       "address_road": "세종특별자치시 보듬3로 8-11",
       "address_detail": "JM빌딩 1층 104·105호",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-yakdolgoljip/",
@@ -734,7 +740,7 @@
           "blog_name": "스노우볼 굴리기"
         },
         "parking_spec": {
-          "value": "주차는 건물 지하주차장을 무료로 이용할 수 있습니다.",
+          "value": "건물 지하주차장 · 무료",
           "quote": "주차는 건물 지하주차장을 무료로 이용할 수 있습니다.",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/apd_2/224532903517",
@@ -751,7 +757,7 @@
           "blog_name": "나아가는 블로그"
         },
         "restroom": {
-          "value": "남녀 화장실 구분",
+          "value": "남녀 구분",
           "quote": "대기공간, 남녀 화장실 구분",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/yokkomilog/224529881068",
@@ -771,6 +777,7 @@
       "name": "맛찬들왕소금구이 세종도담점",
       "category": "restaurant",
       "subcategory": "고깃집",
+      "industry": "meat",
       "address_road": "세종특별자치시 보듬3로 8-23",
       "address_detail": "1층",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-matchandeul/",
@@ -831,7 +838,7 @@
           "blog_name": "아랍두부의 취향저장소"
         },
         "parking_spec": {
-          "value": "지하주차장 무료주차",
+          "value": "지하주차장 · 무료",
           "quote": "지하주차장 무료주차",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/wansuk1761/224513909981",
@@ -844,7 +851,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "남/녀 화장실",
+          "value": "남녀 구분",
           "quote": "편의시설: 키즈메뉴, 아기의자, 단체, 남/녀 화장실, 주차",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/raniddi/224486319629",
@@ -864,6 +871,7 @@
       "name": "혼마",
       "category": "restaurant",
       "subcategory": "이자카야·참치",
+      "industry": "japanese",
       "address_road": "세종특별자치시 보듬3로 8-12",
       "address_detail": "라온프라이빗 1차 상가",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-honma/",
@@ -924,7 +932,7 @@
           "blog_name": "Life is short. Enjoy every moment."
         },
         "parking_spec": {
-          "value": "주차 : 지하 주차장 무료 이용 가능",
+          "value": "지하주차장 · 무료",
           "quote": "주차 : 지하 주차장 무료 이용 가능",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/bests2u/224503058115",
@@ -937,7 +945,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "남/녀 외부 화장실",
+          "value": "외부 화장실 · 남녀 구분",
           "quote": "남/녀 외부 화장실",
           "post_month": "2026.10",
           "source_url": "https://blog.naver.com/btobtwice000/224459139202",
@@ -957,6 +965,7 @@
       "name": "옹기묵방",
       "category": "restaurant",
       "subcategory": "고깃집·흑돼지",
+      "industry": "meat",
       "address_road": "세종특별자치시 보듬3로 8-29",
       "address_detail": "해피라움6 1층 102-2·103호 (고기명작과 같은 건물·다른 상호)",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-onggimukbang/",
@@ -964,7 +973,8 @@
       "verified_post_count": 2,
       "latest_post_date": "2026-12-06",
       "filters": [
-        "self"
+        "self",
+        "no_break"
       ],
       "tags": [
         {
@@ -1023,7 +1033,7 @@
           "blog_name": "오늘도 잘 먹고 잘 살기"
         },
         "parking_spec": {
-          "value": "주차: 건물 지하주차장 2시간 무료 (주차 등록은 직원분께 말씀)",
+          "value": "건물 지하주차장 · 2시간 무료 · 직원에게 등록",
           "quote": "주차: 건물 지하주차장 2시간 무료 (주차 등록은 직원분께 말씀)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/thoreau-/224506385904",
@@ -1036,7 +1046,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "남녀 구분 화장실도 있어요.",
+          "value": "남녀 구분",
           "quote": "단체 이용과 예약이 가능하고 유아의자, 무선 인터넷, 남녀 구분 화장실도 있어요.",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/hw_pick/224478581807",
@@ -1056,6 +1066,7 @@
       "name": "바른고기연구소",
       "category": "restaurant",
       "subcategory": "고깃집",
+      "industry": "meat",
       "address_road": "세종특별자치시 보듬3로 8-27",
       "address_detail": "새한프라자 1층",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-bareungogi/",
@@ -1108,7 +1119,7 @@
           "blog_name": "위버로그 (WeberLog)"
         },
         "break_time": {
-          "value": "15:00-16:30",
+          "value": "15:00~16:30",
           "quote": "월~금 16:00-23:00 (22:20 라스트오더) / 일 12:00-23:00 (15:00-16:30 브레이크타임) / 토 휴무",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/homesteel90/224532958370",
@@ -1122,7 +1133,7 @@
           "blog_name": "HeraLog26"
         },
         "parking_spec": {
-          "value": "나갈 때 주차등록 필요",
+          "value": "출차 시 주차 등록 필요",
           "quote": "나갈 때 주차등록 필요",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/abelskfkdrkdud/224512872264",
@@ -1135,7 +1146,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "남/녀 화장실 구분",
+          "value": "남녀 구분",
           "quote": "네이버 플레이스 기준으로 단체 이용 가능, 예약, 유아의자, 남/녀 화장실 구분, 무선 인터넷, 주차가 안내되어 있습니다.",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/we_ubermensch/224524130607",
@@ -1155,6 +1166,7 @@
       "name": "뜨돈 세종도담점",
       "category": "restaurant",
       "subcategory": "돈가스",
+      "industry": "western",
       "address_road": "세종특별자치시 보듬4로 9",
       "address_detail": "카림에비뉴 상가",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-tteudon/",
@@ -1174,7 +1186,7 @@
           "blog_name": "쀼의 눈높이"
         },
         "break_time": {
-          "value": "15:00-17:00",
+          "value": "15:00~17:00",
           "quote": "브레이크타임 ; 15:00-17:00",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/z1family/224491379105",
@@ -1188,7 +1200,7 @@
           "blog_name": "쀼의 눈높이"
         },
         "parking_spec": {
-          "value": "매장에는 주차를 등록하면 한 시간 무료라고 적혀 있었다.",
+          "value": "1시간 무료 · 주차 등록 필요",
           "quote": "매장에는 주차를 등록하면 한 시간 무료라고 적혀 있었다.",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/dayell61/224517147671",

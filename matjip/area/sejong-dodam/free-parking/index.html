@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#F6F7F9">
 <link rel="stylesheet" href="/real-info/assets/fonts/pretendard/pretendard-dynamic-subset.css">
-<link rel="stylesheet" href="/real-info/assets/style.css?v=20261228m8">
+<link rel="stylesheet" href="/real-info/assets/style.css?v=20261228m9">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ItemList", "name": "도담동 무료주차 진짜 맛집", "numberOfItems": 2, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-cafethecorner/", "name": "카페더코너"}, {"@type": "ListItem", "position": 2, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-gogimyeongjak/", "name": "고기명작 세종도담점"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "진짜 정보", "item": "https://tmdals6563-lgtm.github.io/real-info/"}, {"@type": "ListItem", "position": 2, "name": "진짜 맛집", "item": "https://tmdals6563-lgtm.github.io/real-info/matjip/"}, {"@type": "ListItem", "position": 3, "name": "세종 도담동", "item": "https://tmdals6563-lgtm.github.io/real-info/matjip/area/sejong-dodam/"}, {"@type": "ListItem", "position": 4, "name": "무료주차", "item": "https://tmdals6563-lgtm.github.io/real-info/matjip/area/sejong-dodam/free-parking/"}]}]}</script>
 </head>
 <body class="page-list">
@@ -61,14 +61,50 @@
     <input type="search" id="search-input" class="search-input" placeholder="상호·동네·메뉴 검색 (예: 도담동 삼겹살)" autocomplete="off" aria-label="키워드 검색">
     <button type="button" class="search-clear" id="search-clear" hidden aria-label="검색어 지우기">×</button>
   </div>
+  <button type="button" class="near-btn" id="near-sort" aria-pressed="false" aria-label="내 주변 가까운 순으로 정렬">
+    <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" focusable="false"><path d="M10 2.5c-3 0-5.4 2.3-5.4 5.2 0 4 5.4 9.8 5.4 9.8s5.4-5.8 5.4-9.8c0-2.9-2.4-5.2-5.4-5.2Z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="10" cy="7.8" r="1.8" fill="currentColor"/></svg>
+    <span>가까운 순</span>
+  </button>
 </div>
+<p class="near-feedback" id="near-feedback" role="status" aria-live="polite" hidden></p>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-<div class="filter-bar" id="filters" aria-label="조건 필터">
-  <div class="chips-scroller">
-        <button type="button" class="chip" data-chip="self" data-group="parking" aria-pressed="false">자주식<span class="chip-count" data-count-for="self">2</span></button>
-        <button type="button" class="chip" data-chip="free" data-group="parking" aria-pressed="false">무료주차<span class="chip-count" data-count-for="free">2</span></button>
+<div class="filter-panel" id="filters" aria-label="조건 필터">
+  <div class="filter-row filter-row-industry">
+    <span class="filter-group-label">업종</span>
+    <div class="chips-scroller" id="industry-chips" role="group" aria-label="업종 필터">
+      <button type="button" class="chip ichip is-active" data-industry="all" aria-pressed="true">전체<span class="chip-count" data-industry-count="all">2</span></button>
+      <button type="button" class="chip ichip" data-industry="meat" aria-pressed="false">고기·구이<span class="chip-count" data-industry-count="meat">1</span></button>
+      <button type="button" class="chip ichip" data-industry="cafe_brunch" aria-pressed="false">카페·브런치<span class="chip-count" data-industry-count="cafe_brunch">1</span></button>
+    </div>
   </div>
-  <button type="button" class="btn-reset" id="filter-reset" hidden>초기화</button>
+  <div class="filter-toolbar">
+    <button type="button" class="saved-chip" id="saved-filter" aria-pressed="false" aria-label="찜한 곳만 보기">
+      <svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true" focusable="false"><path d="M10 16.8s-6-3.7-6-8.2A3.4 3.4 0 0 1 10 6.2a3.4 3.4 0 0 1 6 2.4c0 4.5-6 8.2-6 8.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+      <span>찜 <span id="saved-count">0</span></span>
+    </button>
+    <button type="button" class="detail-toggle" id="detail-toggle" aria-expanded="false" aria-controls="detail-filters">
+      <span>세부 조건</span>
+      <span class="detail-count" id="detail-count" hidden>0</span>
+      <svg class="detail-chevron" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M4 6.2 8 10l4-3.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <button type="button" class="btn-reset" id="filter-reset" hidden>초기화</button>
+  </div>
+  <div class="detail-filters" id="detail-filters" hidden>
+    <div class="filter-row" data-filter-group="parking">
+      <span class="filter-group-label">주차</span>
+      <div class="chips-scroller" role="group" aria-label="주차 필터">
+        <button type="button" class="chip dchip" data-chip="self" data-group="parking" aria-pressed="false">자주식<span class="chip-count" data-count-for="self">2</span></button>
+        <button type="button" class="chip dchip" data-chip="free" data-group="parking" aria-pressed="false">무료주차<span class="chip-count" data-count-for="free">2</span></button>
+      </div>
+    </div>
+    <div class="filter-row" data-filter-group="break">
+      <span class="filter-group-label">운영</span>
+      <div class="chips-scroller" role="group" aria-label="운영 필터">
+        <button type="button" class="chip dchip" data-chip="no_break" data-group="break" aria-pressed="false">브레이크 없음<span class="chip-count" data-count-for="no_break">1</span></button>
+      </div>
+    </div>
+  </div>
 </div>
 
 <div class="visit-bar" id="visit-filter" aria-label="방문 시각 기준 필터">
@@ -109,7 +145,10 @@
     <div class="card-list" id="card-list">
 <article class="card" data-place-id="sejong-dodam-cafethecorner" data-confirmed="true" data-filters="self free">
   <a class="card-link" href="/real-info/matjip/place/sejong-dodam-cafethecorner/">
-    <div class="card-status-row"><span class="status-badge" data-status-for="sejong-dodam-cafethecorner"></span></div>
+    <div class="card-status-row">
+      <span class="status-badge" data-status-for="sejong-dodam-cafethecorner"></span>
+      <span class="distance-badge" data-distance-for="sejong-dodam-cafethecorner" hidden></span>
+    </div>
     <div class="card-top">
       <h3 class="card-name">카페더코너</h3>
       <span class="card-go" aria-hidden="true">›</span>
@@ -123,9 +162,15 @@
     </div>
     <p class="card-fact-meta">운영·좌석·주차 객관 정보 최신 2026.12</p>
   </a>
-</article><article class="card" data-place-id="sejong-dodam-gogimyeongjak" data-confirmed="true" data-filters="self free">
+  <button type="button" class="card-bookmark bookmark-btn" data-bookmark-id="sejong-dodam-cafethecorner" data-bookmark-name="카페더코너" aria-pressed="false" aria-label="카페더코너 찜하기">
+    <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M10 16.8s-6-3.7-6-8.2A3.4 3.4 0 0 1 10 6.2a3.4 3.4 0 0 1 6 2.4c0 4.5-6 8.2-6 8.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+  </button>
+</article><article class="card" data-place-id="sejong-dodam-gogimyeongjak" data-confirmed="true" data-filters="self free no_break">
   <a class="card-link" href="/real-info/matjip/place/sejong-dodam-gogimyeongjak/">
-    <div class="card-status-row"><span class="status-badge" data-status-for="sejong-dodam-gogimyeongjak"></span></div>
+    <div class="card-status-row">
+      <span class="status-badge" data-status-for="sejong-dodam-gogimyeongjak"></span>
+      <span class="distance-badge" data-distance-for="sejong-dodam-gogimyeongjak" hidden></span>
+    </div>
     <div class="card-top">
       <h3 class="card-name">고기명작 세종도담점</h3>
       <span class="card-go" aria-hidden="true">›</span>
@@ -139,6 +184,9 @@
     </div>
     <p class="card-fact-meta">운영·좌석·주차 객관 정보 최신 2026.12</p>
   </a>
+  <button type="button" class="card-bookmark bookmark-btn" data-bookmark-id="sejong-dodam-gogimyeongjak" data-bookmark-name="고기명작 세종도담점" aria-pressed="false" aria-label="고기명작 세종도담점 찜하기">
+    <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M10 16.8s-6-3.7-6-8.2A3.4 3.4 0 0 1 10 6.2a3.4 3.4 0 0 1 6 2.4c0 4.5-6 8.2-6 8.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+  </button>
 </article>    </div>
 
 
@@ -153,7 +201,7 @@
 </div>
 
 <script id="search-config" type="application/json">{"stopwords": ["맛집", "맛집추천", "식당", "가게", "곳", "추천", "근처", "주변", "세종시", "세종", "세종특별자치시", "맛있는", "유명한", "인기", "동네", "밥집", "먹을곳", "먹을만한곳", "갈곳", "갈만한곳", "맛있는집"], "particles": ["에서는", "으로는", "에서", "으로", "부터", "까지", "처럼", "보다", "이나", "이랑", "하고", "이다", "입니다", "은", "는", "이", "가", "을", "를", "에", "의", "도", "만", "와", "과", "로", "랑", "나"], "concepts": [{"id": "meat", "aliases": ["삼겹살", "삼겹살집", "목살", "돼지고기", "돼지", "고기집", "고깃집", "고기", "구이", "고기구이", "한돈", "흑돼지", "오겹살"], "targets": ["고깃집", "고기", "흑돼지", "돼지", "한돈", "삼겹살", "목살", "오겹살", "소금구이"]}, {"id": "izakaya", "aliases": ["술집", "이자카야", "꼬치", "꼬치구이", "야키토리", "혼술"], "targets": ["이자카야", "야키토리", "술집", "참치", "사시미", "꼬치"]}, {"id": "cafe", "aliases": ["카페", "카페집", "커피", "커피숍", "디저트"], "targets": ["카페", "커피", "디저트", "브런치"]}, {"id": "curry", "aliases": ["카레", "카레집", "커리", "커리집", "일본카레"], "targets": ["카레", "커리"]}, {"id": "pasta", "aliases": ["파스타", "파스타집", "생면파스타", "이탈리안", "양식"], "targets": ["파스타", "양식", "이탈리안"]}, {"id": "noodle", "aliases": ["국수", "국수집", "칼국수", "칼국수집", "수제비", "면요리"], "targets": ["칼국수", "수제비", "국수"]}, {"id": "dacham", "aliases": ["다찌", "다찌석", "카운터", "카운터석", "카운터자리", "바좌석", "바자리", "바테이블", "바 테이블"], "targets": ["다찌", "다찌석", "카운터", "카운터석", "바테이블", "바 테이블"]}, {"id": "solo", "aliases": ["혼밥", "혼밥가능", "혼밥 가능", "혼밥집", "혼자밥", "1인", "1인석", "1인좌석", "혼자"], "targets": ["혼밥", "1인", "1인석", "혼자"]}, {"id": "parking", "aliases": ["주차", "주차장", "주차가능", "주차 가능", "주차할곳", "주차되는"], "targets": ["주차", "자주식", "기계식", "발렛", "공영", "무료", "쉬움"]}, {"id": "free_parking", "aliases": ["무료주차", "무료 주차", "주차무료", "무료주차장", "공짜주차", "주차공짜", "무료"], "targets": ["무료"]}, {"id": "self_parking", "aliases": ["자주식", "자주식주차"], "targets": ["자주식"]}, {"id": "easy_parking", "aliases": ["주차쉬움", "주차 쉬움", "쉬움", "주차편한", "주차 편한", "주차편해", "주차하기편한", "주차하기편해", "주차쉽게"], "targets": ["쉬움", "주차쉬움"]}, {"id": "no_parking", "aliases": ["주차불가", "주차 불가", "주차불가능", "주차없음", "주차안됨", "주차안돼"], "targets": ["주차불가", "주차 불가"]}, {"id": "mechanical", "aliases": ["기계식", "기계주차", "기계주차장"], "targets": ["기계식"]}, {"id": "valet", "aliases": ["발렛", "발렛주차", "발렛파킹"], "targets": ["발렛"]}, {"id": "public_parking", "aliases": ["공영주차장", "공영주차", "공영"], "targets": ["공영"]}, {"id": "wide_slot", "aliases": ["주차칸넓음", "주차칸 넓음", "주차넓음", "주차장넓음", "넓은주차장"], "targets": ["주차칸넓음", "주차칸 넓음", "넓"]}, {"id": "donkatsu", "aliases": ["돈까스", "돈가스", "수제돈까스", "수제돈가스", "왕돈까스"], "targets": ["돈가스", "돈까스"]}]}</script>
-<script id="place-data" type="application/json" data-base="/real-info">[{"id": "sejong-dodam-cafethecorner", "name": "카페더코너", "confirmed": true, "filters": ["self", "free"], "parking_summary": "자주식 · 무료", "tags": [], "lat": 36.51426052319902, "lng": 127.2584098504907, "url": "/matjip/place/sejong-dodam-cafethecorner/", "area_short": "도담동", "search": "카페더코너 세종 도담동 도담동 도담 카페 cafe 세종특별자치시 보듬3로 8-20 세종한신휴시티 상가 1층 140호 자주식 4시간 무료 주차칸 넓음 영업 월~일 11:00-01:00 자주식 · 무료 월~일 11:00-01:00 영업시간: 월~일 / 11:00-01:00 연중무휴 휴무일 연중무휴 4시간이나 무료 주차가 가능합니다👍🏻 화장실은 밖으로 나가야 하지만 깔끔하게 건물 지하주차장을 이용할 수 있어요. 주차 건물 지하주차장 4시간 무료 주차에요. 주차 지원 매장 등록 시 최대 4시간 무료 특히 도담동이 워낙 복잡해서 주차 스트레스 받는 경우가 많은데, 여기는 주차장이 넓어서 초보운전인 사람도 문제없이 편하게 주차할 수 있어서 시작부터 완전 합격이었음! 주차장은 상당히 넓습니다. 도담동 카페 늦게까지 하는 카페더코너 세종 블루리본 커피 맛집 추천 세종 도담동 카페 '카페더코너' 후기|일요일 오후 허니브레드와 음료 | bts 액자가 담긴 벽면 세종 카페 추천, 블루리본 12개 도담동 카페더코너 솔직 후기 [세종 도담동] 카페 더 코너 : 밤 늦게까지 하는 세종시 카페 추천 세종 도담동 카페더코너, 주차가 편한 로스팅카페 데이트 [세종 도담동 카페] 카페더코너, 블루리본 12년 연속 흑임자 빙수 후기 (주차 팁) 도담동 카페 주차 편한 세종시 카페 카페 더 코너 토마토주스 허니브레드 찐 맛집 세종 도담동카페 카페더코너 토마토주스 맛집 블루리본 카페 후기", "hours": {"hours_known": true, "break_known": false, "closed_known": true, "days": {"mon": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}, "tue": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}, "wed": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}, "thu": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}, "fri": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}, "sat": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}, "sun": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}}, "exceptions": {}}}, {"id": "sejong-dodam-gogimyeongjak", "name": "고기명작 세종도담점", "confirmed": true, "filters": ["self", "free"], "parking_summary": "자주식 · 무료", "tags": ["후기 엇갈림"], "lat": 36.51500775280653, "lng": 127.25791330645434, "url": "/matjip/place/sejong-dodam-gogimyeongjak/", "area_short": "도담동", "search": "고기명작 세종도담점 세종 도담동 도담동 도담 고깃집 restaurant 세종특별자치시 보듬3로 8-29 해피라움6 107~109호 자주식 4시간 무료 주차 난이도 영업 월목, 일요일 11:00~22:00 자주식 · 무료 월목, 일요일 11:00~22:00 영업시간 : 월목, 일요일 11:00~22:00 없음 영업 : 월~목·일 11:00~22:00, 금·토 11:30~23:00, 브레이크타임 없음 지하주차장 4시간 무료 특이사항 : 남/녀 화장실 구분 특이사항 : 남/녀 화장실 구분, 룸 있음, 유아의자 있음 주차 : 건물 주차장 이용 가능 건물 지하에 주차장이 마련되어 있어서 고기명작 세종 도담점은 건물 지하주차장에 무려 최대 4시간까지 무료 주차 지원을 해주셔서 주차 걱정이 싹 사라졌답니다! 세종고기집 고기명작 세종도담점, 룸 회식부터 가족 외식까지 만족스러운 오겹살 맛집 도담동맛집 고기명작 흑돼지오겹살 구워주는 고기집 연말 가족 식사, 회식은 왜 도담동맛집 '고기명작' 인가 세종 맛집 세종도담동맛집 고기명작세종도담점 내돈내산 후기 세종시 도담동 맛집 고기명작 세종 도담점, 구워주고 룸있는 국내산 듀록 오겹살, 모임\u0026회식 추천 도담동 먹자골목 명당에 고기명작 세종도담(ft.한눈메뉴판)", "hours": {"hours_known": true, "break_known": true, "closed_known": false, "days": {"mon": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "tue": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "wed": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "thu": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "fri": {"closed": false, "intervals": [["11:30", "23:00"]], "breaks": [], "note": ""}, "sat": {"closed": false, "intervals": [["11:30", "23:00"]], "breaks": [], "note": ""}, "sun": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}}, "exceptions": {}}}]</script>
+<script id="place-data" type="application/json" data-base="/real-info">[{"id": "sejong-dodam-cafethecorner", "name": "카페더코너", "confirmed": true, "industry": "cafe_brunch", "filters": ["self", "free"], "parking_summary": "자주식 · 무료", "tags": [], "lat": 36.51426052319902, "lng": 127.2584098504907, "url": "/matjip/place/sejong-dodam-cafethecorner/", "area_short": "도담동", "search": "카페더코너 세종 도담동 도담동 도담 카페 cafe 세종특별자치시 보듬3로 8-20 세종한신휴시티 상가 1층 140호 자주식 4시간 무료 주차칸 넓음 영업 월~일 11:00-01:00 자주식 · 무료 월~일 11:00-01:00 영업시간: 월~일 / 11:00-01:00 연중무휴 휴무일 연중무휴 4시간 무료 주차 가능 4시간이나 무료 주차가 가능합니다👍🏻 외부 화장실 · 깔끔 화장실은 밖으로 나가야 하지만 깔끔하게 건물 지하주차장을 이용할 수 있어요. 주차 건물 지하주차장 4시간 무료 주차에요. 주차 지원 매장 등록 시 최대 4시간 무료 특히 도담동이 워낙 복잡해서 주차 스트레스 받는 경우가 많은데, 여기는 주차장이 넓어서 초보운전인 사람도 문제없이 편하게 주차할 수 있어서 시작부터 완전 합격이었음! 주차장은 상당히 넓습니다. 도담동 카페 늦게까지 하는 카페더코너 세종 블루리본 커피 맛집 추천 세종 도담동 카페 '카페더코너' 후기|일요일 오후 허니브레드와 음료 | bts 액자가 담긴 벽면 세종 카페 추천, 블루리본 12개 도담동 카페더코너 솔직 후기 [세종 도담동] 카페 더 코너 : 밤 늦게까지 하는 세종시 카페 추천 세종 도담동 카페더코너, 주차가 편한 로스팅카페 데이트 [세종 도담동 카페] 카페더코너, 블루리본 12년 연속 흑임자 빙수 후기 (주차 팁) 도담동 카페 주차 편한 세종시 카페 카페 더 코너 토마토주스 허니브레드 찐 맛집 세종 도담동카페 카페더코너 토마토주스 맛집 블루리본 카페 후기", "hours": {"hours_known": true, "break_known": false, "closed_known": true, "days": {"mon": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}, "tue": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}, "wed": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}, "thu": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}, "fri": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}, "sat": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}, "sun": {"closed": false, "intervals": [["11:00", "25:00"]], "breaks": [], "note": ""}}, "exceptions": {}}}, {"id": "sejong-dodam-gogimyeongjak", "name": "고기명작 세종도담점", "confirmed": true, "industry": "meat", "filters": ["self", "free", "no_break"], "parking_summary": "자주식 · 무료", "tags": ["후기 엇갈림"], "lat": 36.51500775280653, "lng": 127.25791330645434, "url": "/matjip/place/sejong-dodam-gogimyeongjak/", "area_short": "도담동", "search": "고기명작 세종도담점 세종 도담동 도담동 도담 고깃집 restaurant 세종특별자치시 보듬3로 8-29 해피라움6 107~109호 자주식 4시간 무료 주차 난이도 영업 월목, 일요일 11:00~22:00 자주식 · 무료 월목, 일요일 11:00~22:00 영업시간 : 월목, 일요일 11:00~22:00 없음 영업 : 월~목·일 11:00~22:00, 금·토 11:30~23:00, 브레이크타임 없음 지하주차장 · 4시간 무료 지하주차장 4시간 무료 남녀 구분 특이사항 : 남/녀 화장실 구분, 룸 있음, 유아의자 있음 주차 : 건물 주차장 이용 가능 건물 지하에 주차장이 마련되어 있어서 고기명작 세종 도담점은 건물 지하주차장에 무려 최대 4시간까지 무료 주차 지원을 해주셔서 주차 걱정이 싹 사라졌답니다! 세종고기집 고기명작 세종도담점, 룸 회식부터 가족 외식까지 만족스러운 오겹살 맛집 도담동맛집 고기명작 흑돼지오겹살 구워주는 고기집 연말 가족 식사, 회식은 왜 도담동맛집 '고기명작' 인가 세종 맛집 세종도담동맛집 고기명작세종도담점 내돈내산 후기 세종시 도담동 맛집 고기명작 세종 도담점, 구워주고 룸있는 국내산 듀록 오겹살, 모임\u0026회식 추천 도담동 먹자골목 명당에 고기명작 세종도담(ft.한눈메뉴판)", "hours": {"hours_known": true, "break_known": true, "closed_known": false, "days": {"mon": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "tue": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "wed": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "thu": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "fri": {"closed": false, "intervals": [["11:30", "23:00"]], "breaks": [], "note": ""}, "sat": {"closed": false, "intervals": [["11:30", "23:00"]], "breaks": [], "note": ""}, "sun": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}}, "exceptions": {}}}]</script>
 </main>
 <footer class="site-footer">
   <div class="wrap footer-in">
@@ -163,7 +211,8 @@
   </div>
 </footer>
 <script src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=0ba64d3fdb9507009da918985d34dae3&amp;autoload=false"></script>
-<script src="/real-info/assets/hours.js?v=20261228m8" defer></script>
-<script src="/real-info/assets/app.js?v=20261228m8" defer></script>
+<script src="/real-info/assets/hours.js?v=20261228m9" defer></script>
+<script src="/real-info/assets/bookmarks.js?v=20261228m9" defer></script>
+<script src="/real-info/assets/app.js?v=20261228m9" defer></script>
 </body>
 </html>

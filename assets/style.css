@@ -1118,3 +1118,207 @@ main { padding-top: 8px; padding-bottom: 24px; }
   .search-row { margin-top: 12px; }
   .cond-pill, .vchip { height: 32px; padding: 0 11px; }
 }
+
+/* ---------------- M9: 가까운 순 · 찜 · 필터 세분화 · 스펙 요약 ---------------- */
+:root {
+  --heart: #E11D48;
+  --heart-soft: #FFF1F2;
+  --heart-border: #FECDD3;
+}
+
+.search-row { display: flex; align-items: center; gap: 8px; }
+.search-row .search-box { flex: 1; min-width: 0; }
+.near-btn {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 44px;
+  padding: 0 13px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--ink-2);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background .15s ease, border-color .15s ease, color .15s ease;
+}
+.near-btn:hover:not(:disabled) { border-color: var(--ink); color: var(--ink); }
+.near-btn.is-active,
+.near-btn[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent-ink); }
+.near-btn:disabled { opacity: .62; cursor: default; }
+.near-btn svg { flex: 0 0 auto; }
+.near-feedback {
+  margin: 7px 2px 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--accent-ink);
+}
+
+.toast {
+  position: fixed;
+  z-index: 100;
+  left: 50%;
+  bottom: max(20px, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  padding: 11px 15px;
+  border-radius: 12px;
+  background: rgba(17, 24, 39, .94);
+  color: #fff;
+  box-shadow: var(--shadow-md);
+  font-size: 13px;
+  line-height: 1.45;
+  text-align: center;
+  pointer-events: none;
+}
+
+.filter-panel {
+  margin: 11px 0 6px;
+  padding: 10px 12px 9px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+.filter-row { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.filter-row + .filter-row { margin-top: 8px; }
+.filter-row-industry { padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.filter-group-label {
+  flex: 0 0 auto;
+  width: 38px;
+  font-size: 12px;
+  font-weight: 750;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.filter-row .chip { height: 34px; padding: 0 11px; font-size: 12.5px; }
+.filter-row .chips-scroller { gap: 6px; }
+.filter-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-top: 9px; }
+.saved-chip,
+.detail-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface-soft);
+  color: var(--ink-2);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background .15s ease, border-color .15s ease, color .15s ease;
+}
+.saved-chip:hover:not(:disabled),
+.detail-toggle:hover { border-color: var(--line-strong); color: var(--ink); }
+.saved-chip[aria-pressed="true"] { background: var(--heart-soft); border-color: var(--heart-border); color: var(--heart); }
+.saved-chip:disabled { color: var(--faint); background: #F4F5F7; cursor: default; }
+.saved-chip svg { flex: 0 0 auto; }
+.saved-chip[aria-pressed="true"] svg path { fill: currentColor; }
+.detail-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.detail-chevron { transition: transform .18s ease; color: var(--muted); }
+.detail-toggle.is-open .detail-chevron { transform: rotate(180deg); }
+.detail-filters { margin-top: 9px; padding-top: 9px; border-top: 1px dashed var(--line); }
+.detail-filters .filter-row + .filter-row { margin-top: 7px; }
+.filter-panel .btn-reset { margin-left: auto; height: 34px; padding: 0 11px; font-size: 12.5px; }
+
+.card { position: relative; }
+.card-status-row { align-items: center; gap: 6px; padding-right: 34px; }
+.card-top { padding-right: 34px; }
+.distance-badge {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: var(--accent-ink);
+  font-size: 11.5px;
+  font-weight: 750;
+  line-height: 1;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.card-bookmark,
+.hero-bookmark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  font-family: inherit;
+  cursor: pointer;
+  transition: background .15s ease, border-color .15s ease, color .15s ease, transform .15s ease;
+}
+.card-bookmark {
+  position: absolute;
+  z-index: 2;
+  top: 13px;
+  right: 13px;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: 50%;
+}
+.card-bookmark:hover,
+.hero-bookmark:hover { border-color: var(--heart-border); color: var(--heart); background: var(--heart-soft); }
+.card-bookmark:active,
+.hero-bookmark:active { transform: scale(.95); }
+.card-bookmark svg path,
+.hero-bookmark svg path { fill: none; stroke: currentColor; }
+.card-bookmark.is-saved,
+.card-bookmark[aria-pressed="true"],
+.hero-bookmark.is-saved,
+.hero-bookmark[aria-pressed="true"] {
+  background: var(--heart-soft);
+  border-color: var(--heart-border);
+  color: var(--heart);
+}
+.card-bookmark.is-saved svg path,
+.card-bookmark[aria-pressed="true"] svg path,
+.hero-bookmark.is-saved svg path,
+.hero-bookmark[aria-pressed="true"] svg path { fill: currentColor; }
+
+.place-hero-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.place-hero-top .place-eyebrow { margin: 0; }
+.hero-bookmark { flex: 0 0 auto; height: 34px; padding: 0 11px; border-radius: 999px; font-size: 12.5px; font-weight: 750; }
+
+@media (max-width: 640px) {
+  .near-btn { height: 42px; padding: 0 11px; font-size: 12.5px; }
+  .search-box { height: 42px; }
+  .filter-panel { padding: 9px 10px 8px; }
+  .filter-group-label { width: 34px; font-size: 11.5px; }
+  .filter-row { gap: 8px; }
+  .filter-row .chip { height: 32px; padding: 0 10px; font-size: 12px; }
+  .card-bookmark { top: 11px; right: 11px; width: 30px; height: 30px; }
+  .card-status-row, .card-top { padding-right: 30px; }
+  .place-hero-top { align-items: center; }
+  .hero-bookmark { height: 32px; padding: 0 10px; }
+}
