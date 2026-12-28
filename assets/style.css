@@ -1607,8 +1607,9 @@ main { padding-top: 8px; padding-bottom: 24px; }
 
 /* ---------------- M14: 전용 관리자 페이지 (/admin/) ---------------- */
 .admin-tag { background: var(--ink); color: #fff; }
+.page-admin #admin-login { margin-top: 20px; }
 .admin-card .report-page-sub { margin-bottom: 14px; }
-.admin-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin: 8px 0 14px; }
+.admin-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin: 20px 0 14px; }
 .admin-top .report-page-title { margin: 0; }
 .admin-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .stat-card { display: grid; gap: 4px; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); }
