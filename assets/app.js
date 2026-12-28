@@ -432,7 +432,10 @@
       ? '<p class="iw-parking">주차: ' + esc(p.parking_summary) + '</p>'
       : '';
     var media = [];
-    if (p.youtube) media.push('유튜브 ' + p.youtube.video_count);
+    if (p.youtube) {
+      var ytChannels = (p.youtube.unique_channels != null) ? p.youtube.unique_channels : p.youtube.video_count;
+      media.push('유튜브 ' + ytChannels + '채널');
+    }
     if (p.gov_spend) media.push('업추비 ' + p.gov_spend.count + '건');
     var mediaLine = media.length
       ? '<p class="iw-media">' + esc(media.join(' · ')) + '</p>'
