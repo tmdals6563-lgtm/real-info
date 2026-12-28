@@ -1,5 +1,6 @@
-/* real-info M12 — 실시간 커뮤니티(D1 API) 연동
-   - 장소 상세: 배지·스펙별 1탭 평가(맞아요/달라요), 최근 반영 이력(changelog), 정보·사장님 제보 모달
+/* real-info M12/M13 — 실시간 커뮤니티(D1 API) 연동
+   - 장소 상세: 스펙 박스 안 인라인 👍/👎 평가(맞아요/달라요) + 태그 평가 한 줄,
+     최근 반영 이력(changelog), 정보·사장님 제보 모달
    - 목록(/matjip/): 이달의 기여 닉네임 TOP 10 (비어 있으면 숨김)
    - 사용자 입력·닉네임·로그는 전부 textContent 로만 렌더링한다(HTML 문자열 주입 금지).
    - 관리자 토큰/시크릿은 절대 포함하지 않는다(공개 GET·투표·제보만 사용). */
@@ -67,47 +68,61 @@
     return kst.getUTCFullYear() + '.' + (m < 10 ? '0' + m : String(m));
   }
 
-  /* ---------------- 장소 상세: 1탭 평가 + 반영 이력 ---------------- */
+  /* ---------------- 장소 상세: 스펙 박스 인라인 👍/👎 평가 + 반영 이력 ---------------- */
   function initPlace() {
     var placeId = config.place_id;
     if (!placeId) return;
-    var rows = Array.prototype.slice.call(document.querySelectorAll('.vote-row[data-vote-target]'));
+    var groups = Array.prototype.slice.call(document.querySelectorAll('[data-vote-group]'));
     var fallback = document.getElementById('community-fallback');
     var changelogBox = document.getElementById('community-changelog');
     var changelogList = document.getElementById('community-changelog-list');
     var state = { votes: {} };
 
-    function setMsg(row, text, isError) {
-      var msg = row.querySelector('[data-vote-msg]');
+    function groupKey(group) {
+      return group.getAttribute('data-vote-group') || '';
+    }
+
+    function setMsg(group, text, isError) {
+      var msg = group.querySelector('[data-vote-msg]');
       if (!msg) return;
       msg.textContent = text || '';
       msg.classList.toggle('is-error', !!isError);
     }
 
+    function setCount(group, kind, n) {
+      var el = group.querySelector('[data-count="' + kind + '"]');
+      if (!el) return;
+      el.textContent = n > 0 ? String(n) : '';
+    }
+
     function renderVote(target) {
-      rows.forEach(function (row) {
-        if (row.getAttribute('data-vote-target') !== target) return;
-        var countsEl = row.querySelector('[data-counts-for]');
-        var recheckEl = row.querySelector('[data-recheck-for]');
+      groups.forEach(function (group) {
+        if (groupKey(group) !== target) return;
         var v = state.votes[target];
-        if (countsEl) {
-          if (v && ((v.yes || 0) + (v.no || 0)) > 0) {
-            countsEl.textContent = '맞아요 ' + (v.yes || 0) + ' · 달라요 ' + (v.no || 0);
-          } else {
-            countsEl.textContent = '아직 평가 없음';
-          }
-        }
-        if (recheckEl) recheckEl.hidden = !(v && v.needs_recheck);
+        var yes = v ? (v.yes || 0) : 0;
+        var no = v ? (v.no || 0) : 0;
+        setCount(group, 'yes', yes);
+        setCount(group, 'no', no);
+        var recheckEl = group.querySelector('[data-recheck-for]');
+        var needRecheck = !!(v && (v.needs_recheck || no >= 2 || (v.disagree || 0) >= 2));
+        if (recheckEl) recheckEl.hidden = !needRecheck;
+        group.classList.toggle('needs-recheck', needRecheck);
       });
     }
 
     function renderAllVotes() {
-      rows.forEach(function (row) { renderVote(row.getAttribute('data-vote-target')); });
+      groups.forEach(function (group) { renderVote(groupKey(group)); });
     }
 
-    function setRowDisabled(row, disabled) {
-      Array.prototype.forEach.call(row.querySelectorAll('.vote-btn[data-vote]'), function (btn) {
+    function setGroupDisabled(group, disabled) {
+      Array.prototype.forEach.call(group.querySelectorAll('.thumb-btn[data-vote]'), function (btn) {
         btn.disabled = !!disabled;
+      });
+    }
+
+    function setPressed(group, pressedBtn) {
+      Array.prototype.forEach.call(group.querySelectorAll('.thumb-btn[data-vote]'), function (btn) {
+        btn.setAttribute('aria-pressed', btn === pressedBtn ? 'true' : 'false');
       });
     }
 
@@ -161,14 +176,14 @@
       });
     }
 
-    rows.forEach(function (row) {
-      var target = row.getAttribute('data-vote-target');
-      Array.prototype.forEach.call(row.querySelectorAll('.vote-btn[data-vote]'), function (btn) {
+    groups.forEach(function (group) {
+      var target = groupKey(group);
+      Array.prototype.forEach.call(group.querySelectorAll('.thumb-btn[data-vote]'), function (btn) {
         btn.addEventListener('click', function () {
           if (btn.disabled) return;
           var verdict = btn.getAttribute('data-vote');
-          setRowDisabled(row, true);
-          setMsg(row, '', false);
+          setGroupDisabled(group, true);
+          setMsg(group, '', false);
           communityFetch('/api/votes', {
             method: 'POST',
             json: { place_id: placeId, target_key: target, verdict: verdict }
@@ -176,21 +191,22 @@
             var data = r.data || {};
             if (r.status === 201 && data.ok !== false) {
               updateFromCounts(target, data.counts);
-              row.classList.add('is-voted');
-              setMsg(row, '평가가 저장됐어요.', false);
+              group.classList.add('is-voted');
+              setPressed(group, btn);
+              setMsg(group, '평가가 저장됐어요.', false);
               return;
             }
             if (r.status === 409 && data.error === 'already_voted') {
-              setMsg(row, '오늘은 이미 평가했어요. 내일 다시 할 수 있어요.', false);
+              setMsg(group, '오늘은 이미 평가했어요', false);
               return;
             }
             if (r.status === 429) {
-              setMsg(row, '오늘 너무 많이 평가했어요. 내일 다시 해주세요.', true);
-              setRowDisabled(row, false);
+              setMsg(group, '오늘 너무 많이 평가했어요. 내일 다시 해주세요.', true);
+              setGroupDisabled(group, false);
               return;
             }
-            setMsg(row, data.message || '평가를 저장하지 못했어요. 잠시 뒤 다시 시도해 주세요.', true);
-            setRowDisabled(row, false);
+            setMsg(group, data.message || '평가를 저장하지 못했어요. 잠시 뒤 다시 시도해 주세요.', true);
+            setGroupDisabled(group, false);
           });
         });
       });
