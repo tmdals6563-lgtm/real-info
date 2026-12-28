@@ -1,6 +1,8 @@
-/* real-info M14 — 전용 관리자 페이지(/admin/)
-   - 로그인: 사용자가 입력한 관리자 토큰을 sessionStorage 에만 임시 저장(탭 닫으면 삭제) + 로그아웃(토큰 삭제)
-   - 토큰은 HTML·JS·저장소 어디에도 하드코딩하지 않는다(입력값은 sessionStorage 외에 어디에도 남기지 않음).
+/* real-info M15 — 전용 관리자 페이지(/admin/)
+   - 로그인(M15): 아이디 + 비밀번호를 POST /api/admin/login 으로 보내고, 서버가 발급한 8시간 만료 세션 토큰만
+     sessionStorage 에 보관한다(탭 닫으면 삭제). "로그아웃" 은 POST /api/admin/logout 후 세션을 지운다.
+   - 아이디·비밀번호·토큰은 HTML·JS·저장소 어디에도 하드코딩하지 않는다.
+   - 401 이면 즉시 세션을 지우고 로그인 화면으로 돌아간다.
    - 제보 검수(목록·상태 필터·승인/반려·changelog 요약/출처/메모), 사장님 인증 검수(승인/반려)
    - API 응답·사용자 입력(제보 내용·닉네임·연락처·메모)은 전부 textContent 로만 렌더링한다(HTML 문자열 주입 금지). */
 (function () {
@@ -41,7 +43,8 @@
   /* ---------------- elements ---------------- */
   var loginBox = document.getElementById('admin-login');
   var loginForm = document.getElementById('admin-login-form');
-  var tokenInput = document.getElementById('admin-token');
+  var usernameInput = document.getElementById('admin-username');
+  var passwordInput = document.getElementById('admin-password');
   var loginBtn = document.getElementById('admin-login-btn');
   var loginError = document.getElementById('admin-login-error');
   var dashboard = document.getElementById('admin-dashboard');
@@ -105,6 +108,23 @@
     });
   }
 
+  /* 로그인·로그아웃은 Authorization 헤더 없이 호출한다(아이디·비밀번호는 요청 본문으로만 전송). */
+  function authEndpointFetch(path, json) {
+    return fetch(API_BASE + path, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(json || {}),
+      credentials: 'omit',
+      cache: 'no-store'
+    }).then(function (res) {
+      return res.json().catch(function () { return null; }).then(function (data) {
+        return { status: res.status, ok: res.ok, data: data };
+      });
+    }).catch(function () {
+      return { status: 0, ok: false, data: null };
+    });
+  }
+
   /* ---------------- view helpers ---------------- */
   function showLoginError(text) {
     if (!loginError) return;
@@ -114,7 +134,8 @@
   function showLogin(text) {
     if (loginBox) loginBox.hidden = false;
     dashboard.hidden = true;
-    if (tokenInput) tokenInput.value = '';
+    if (usernameInput) usernameInput.value = '';
+    if (passwordInput) passwordInput.value = '';
     showLoginError(text || '');
   }
   function showDashboard() {
@@ -129,7 +150,7 @@
   }
   function handleUnauthorized(r) {
     if (r && r.status === 401) {
-      signOut('관리자 토큰이 올바르지 않거나 만료되었어요. 다시 로그인해 주세요.');
+      signOut('로그인이 만료되었어요. 다시 로그인해 주세요.');
       return true;
     }
     return false;
@@ -503,39 +524,52 @@
   }
 
   /* ---------------- events ---------------- */
+  function enterDashboard() {
+    showDashboard();
+    adminFetch('/api/admin/overview').then(function (r) {
+      if (handleUnauthorized(r)) return;
+      if (r.status === 200 && r.ok && r.data && r.data.ok !== false) renderOverview(r.data);
+      loadReports(true);
+      loadApprovedCount();
+      loadClaims();
+    });
+  }
+
   loginForm.addEventListener('submit', function (ev) {
     ev.preventDefault();
-    var token = tokenInput ? String(tokenInput.value || '').trim() : '';
-    if (!token) {
-      showLoginError('관리자 토큰을 입력해 주세요.');
-      if (tokenInput) tokenInput.focus();
+    var username = usernameInput ? String(usernameInput.value || '').trim() : '';
+    var password = passwordInput ? String(passwordInput.value || '') : '';
+    if (!username || !password) {
+      showLoginError('아이디와 비밀번호를 입력해 주세요.');
+      if (!username && usernameInput) usernameInput.focus();
+      else if (passwordInput) passwordInput.focus();
       return;
     }
     showLoginError('');
     if (loginBtn) loginBtn.disabled = true;
-    state.token = token;
-    adminFetch('/api/admin/overview').then(function (r) {
+    authEndpointFetch('/api/admin/login', { username: username, password: password }).then(function (r) {
       if (loginBtn) loginBtn.disabled = false;
-      if (r.status === 200 && r.ok && r.data && r.data.ok !== false) {
-        storeToken(token);
-        if (tokenInput) tokenInput.value = '';
-        showDashboard();
-        renderOverview(r.data);
-        loadReports(true);
-        loadApprovedCount();
-        loadClaims();
+      var data = r.data || {};
+      if (r.status === 200 && r.ok && data.ok !== false && typeof data.token === 'string' && data.token) {
+        state.token = data.token;
+        storeToken(data.token);
+        if (usernameInput) usernameInput.value = '';
+        if (passwordInput) passwordInput.value = '';
+        enterDashboard();
         return;
       }
       state.token = '';
       clearStoredToken();
-      if (tokenInput) tokenInput.value = '';
-      if (r.status === 401) showLoginError('관리자 토큰이 올바르지 않아요.');
+      if (passwordInput) passwordInput.value = '';
+      if (r.status === 401) showLoginError('아이디 또는 비밀번호가 올바르지 않아요.');
+      else if (r.status === 429) showLoginError('로그인 시도가 너무 많아요. 잠시 후 다시 시도해 주세요.');
       else if (r.status === 503) showLoginError('관리자 기능이 아직 설정되지 않았어요.');
       else showLoginError(errorText(r, '로그인하지 못했어요. 잠시 뒤 다시 시도해 주세요.'));
     });
   });
 
   if (logoutBtn) logoutBtn.addEventListener('click', function () {
+    authEndpointFetch('/api/admin/logout', {});
     signOut('');
     clearChildren(reportList);
     clearChildren(claimsList);
@@ -608,7 +642,7 @@
       }
       state.token = '';
       clearStoredToken();
-      if (r.status === 401) showLogin('저장된 토큰이 만료되었어요. 다시 로그인해 주세요.');
+      if (r.status === 401) showLogin('로그인이 만료되었어요. 다시 로그인해 주세요.');
       else showLogin(errorText(r, '다시 로그인해 주세요.'));
     });
   }
