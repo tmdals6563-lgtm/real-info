@@ -5,148 +5,9 @@
     "short_name": "나성동",
     "city": "세종특별자치시"
   },
-  "updated_at": "2026-12-28T22:50:00+09:00",
+  "updated_at": "2026-12-28T23:45:00+09:00",
   "count": 68,
   "places": [
-    {
-      "id": "sejong-naseong-haenyeowaeobu",
-      "area_id": "sejong-naseong",
-      "area_name": "세종 나성동",
-      "name": "해녀와어부",
-      "category": "restaurant",
-      "subcategory": "해물·생선",
-      "industry": "korean",
-      "address_road": "세종특별자치시 나성로 38",
-      "address_detail": "",
-      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-haenyeowaeobu/",
-      "verified_blogger_count": 14,
-      "verified_post_count": 14,
-      "latest_post_date": "20261228",
-      "filters": [
-        "self",
-        "free"
-      ],
-      "tags": [
-        {
-          "code": "parking.type",
-          "label": "자주식",
-          "value": "self",
-          "agree": 4,
-          "state": "confirmed",
-          "quotes": [
-            {
-              "quote": "공영주차장 이용",
-              "post_month": "2026.12",
-              "source_url": "https://blog.naver.com/donokiki/224532600693",
-              "blog_name": "독거인의 짠내로그 :)",
-              "post_id": "ev_509a7a5d9cc4",
-              "confidence": 0.85
-            },
-            {
-              "quote": "건물 내 지하주차장에 무료로 주차할 수 있어 차를 가져오는 인원이 있어도 부담이 덜합니다.",
-              "post_month": "2026.12",
-              "source_url": "https://blog.naver.com/nune13/224526660713",
-              "blog_name": "먹고 마시고",
-              "post_id": "ev_09450ae4cb0a",
-              "confidence": 0.85
-            }
-          ]
-        },
-        {
-          "code": "parking.free",
-          "label": "무료주차",
-          "value": true,
-          "agree": 2,
-          "state": "confirmed",
-          "quotes": [
-            {
-              "quote": "건물 내 지하주차장에 무료로 주차할 수 있어 차를 가져오는 인원이 있어도 부담이 덜합니다.",
-              "post_month": "2026.12",
-              "source_url": "https://blog.naver.com/nune13/224526660713",
-              "blog_name": "먹고 마시고",
-              "post_id": "ev_09450ae4cb0a",
-              "confidence": 0.85
-            },
-            {
-              "quote": "무료주차장도 있어서 이쪽을 이용하셔도 좋을 것 같아요.",
-              "post_month": "2026.09",
-              "source_url": "https://blog.naver.com/hawbi-/224411124381",
-              "blog_name": "hawbi-님의 블로그",
-              "post_id": "ev_c04b748252be",
-              "confidence": 0.85
-            }
-          ]
-        },
-        {
-          "code": "solo.low_wait",
-          "label": "웨이팅 있음",
-          "value": false,
-          "agree": 3,
-          "state": "confirmed",
-          "quotes": [
-            {
-              "quote": "대기석도 길게 마련되어 있었는데 이 자리도 금방 꽉 차고 뒤로 줄이 길게 이어졌답니다.",
-              "post_month": "2026.09",
-              "source_url": "https://blog.naver.com/hawbi-/224411124381",
-              "blog_name": "hawbi-님의 블로그",
-              "post_id": "ev_c04b748252be",
-              "confidence": 0.85
-            },
-            {
-              "quote": "주말엔 웨이팅도 있다고 해요",
-              "post_month": "2026.08",
-              "source_url": "https://blog.naver.com/iammeerae/224389407701",
-              "blog_name": "make it count",
-              "post_id": "ev_27fc71d03b18",
-              "confidence": 0.85
-            }
-          ]
-        }
-      ],
-      "disputed": [],
-      "lead_quote": {
-        "quote": "공영주차장 이용",
-        "post_month": "2026.12",
-        "source_url": "https://blog.naver.com/donokiki/224532600693",
-        "blog_name": "독거인의 짠내로그 :)"
-      },
-      "facts": {
-        "hours": {
-          "value": "17:30-24:00 / 일요일",
-          "quote": "영업시간 : 17:30-24:00/일요일 정기휴무",
-          "post_month": "2026.10",
-          "source_url": "https://blog.naver.com/kbc810/224452867727",
-          "blog_name": "home in bloom"
-        },
-        "break_time": null,
-        "closed_days": {
-          "value": "매주 일요일",
-          "quote": "월요일부터 토요일까지 17:30~24:00에 영업하고, 매주 일요일은 정기휴무예요.",
-          "post_month": "2026.11",
-          "source_url": "https://blog.naver.com/criceto-/224495096075",
-          "blog_name": "criceto"
-        },
-        "parking_spec": {
-          "value": "건물 지하주차장 · 무료",
-          "quote": "건물 내 지하주차장에 무료로 주차할 수 있어 차를 가져오는 인원이 있어도 부담이 덜합니다.",
-          "post_month": "2026.12",
-          "source_url": "https://blog.naver.com/nune13/224526660713",
-          "blog_name": "먹고 마시고"
-        },
-        "counter_seat": {
-          "value": "unknown"
-        },
-        "solo_seat": {
-          "value": "unknown"
-        },
-        "restroom": null
-      },
-      "parking_summary": "자주식 · 무료",
-      "latest_fact_month": "2026.12",
-      "lat": 36.4834752368316,
-      "lng": 127.263765651298,
-      "kakao_place_url": "https://place.map.kakao.com/575752718"
-    },
     {
       "id": "sejong-naseong-cheongmigwan",
       "area_id": "sejong-naseong",
@@ -445,7 +306,7 @@
       },
       "facts": {
         "hours": {
-          "value": "평일 16:00 ~ 24:00 / 토~일 12:00 ~ 24:00",
+          "value": "평일 16:00~24:00 / 토~일 12:00~24:00",
           "quote": "영업시간 : 평일 16:00 ~ 24:00 / 토·일 12:00 ~ 24:00 (라스트오더 22:30)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/luhy10/224531348584",
@@ -623,7 +484,7 @@
       },
       "facts": {
         "hours": {
-          "value": "화~수 / 일 11:00 ~ 17:00 / 목~금 / 토 11:00 ~ 20:00",
+          "value": "화~수·일 11:00~17:00 / 목~금·토 11:00~20:00",
           "quote": "영업시간 : 화·수·일 11:00 ~ 17:00 / 목·금·토 11:00 ~ 20:00 (매주 월요일 휴무)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/sisnop17/224530271090",
@@ -644,7 +505,7 @@
           "blog_name": "미라벨노트의 행복기록소"
         },
         "parking_spec": {
-          "value": "무료",
+          "value": "무료 주차",
           "quote": "주차 : 무료주차 가능",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/sisnop17/224530271090",
@@ -774,7 +635,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 09:00 ~ 22:00 (재료 소진 시 조기 마감 가능, 공휴일 방문 전 확인 추천)",
+          "value": "매일 09:00~22:00 (재료 소진 시 조기 마감, 공휴일 방문 전 확인)",
           "quote": "영업시간 : 매일 09:00 ~ 22:00 (재료 소진 시 조기 마감 가능, 공휴일 방문 전 확인 추천)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/sisnop17/224529879185",
@@ -945,7 +806,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 11:30-21:30",
+          "value": "매일 11:30~21:30",
           "quote": "운영시간: 매일 / 11:30-21:30",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/miniqquni/224508534462",
@@ -966,7 +827,7 @@
           "blog_name": "Minivers 나의작은우주"
         },
         "parking_spec": {
-          "value": "4시간 된다 캬",
+          "value": "4시간 무료 주차 가능",
           "quote": "주차는 4시간이나 된다 캬",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/jaelimize/224503158982",
@@ -1154,7 +1015,7 @@
       },
       "facts": {
         "hours": {
-          "value": "11:30-20:00",
+          "value": "11:30~20:00",
           "quote": "영업시간은 11:30-20:00",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/no_zerocoke/224460715238",
@@ -1175,7 +1036,7 @@
           "blog_name": "맛깔끼노"
         },
         "parking_spec": {
-          "value": "건물 지하에 하시고 나갈 때 카운터에서 셀프 정산 하시면 돼요",
+          "value": "건물 지하주차장 · 출차 시 카운터 셀프 정산",
           "quote": "주차는 건물 지하에 하시고 나갈 때 카운터에서 셀프 정산 하시면 돼요",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/no_zerocoke/224460715238",
@@ -1300,7 +1161,7 @@
       },
       "facts": {
         "hours": {
-          "value": "11:30 ~ 22:00(평일)",
+          "value": "평일 11:30~22:00",
           "quote": "영업시간: 11:30 ~ 22:00(평일)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/pkw067/224510771796",
@@ -1530,7 +1391,7 @@
       },
       "facts": {
         "hours": {
-          "value": "월-토 09:30-18:30",
+          "value": "월~토 09:30~18:30",
           "quote": "영업 시간 월-토 09:30-18:30",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/alslqpfl2004/224512659084",
@@ -1675,7 +1536,7 @@
           "blog_name": "푸드 마스터의 Taste Story"
         },
         "parking_spec": {
-          "value": "무료",
+          "value": "무료 주차",
           "quote": "주차: 무료 주차 가능",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/oneulpicklog/224522129236",
@@ -1838,7 +1699,7 @@
       },
       "facts": {
         "hours": {
-          "value": "월-토 11:00 ~20:40",
+          "value": "월~토 11:00~20:40",
           "quote": "영업시간 : 월-토 11:00 ~20:40(매주 월 정기휴무 / 브레이크타임 14:40 ~17:30 / 라스트오더 14:00 20:00",
           "post_month": "2026.10",
           "source_url": "https://blog.naver.com/dearthescent/224460568107",
@@ -2147,7 +2008,7 @@
       },
       "facts": {
         "hours": {
-          "value": "AM11:00~AM7:00",
+          "value": "11:00~익일 07:00",
           "quote": "영업시간 AM11:00~AM7:00",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/20wldud3/224506303576",
@@ -2156,7 +2017,7 @@
         "break_time": null,
         "closed_days": null,
         "parking_spec": {
-          "value": "건물 지하에 하시면 됩니다~",
+          "value": "건물 지하주차장",
           "quote": "주차는 건물 지하에 하시면 됩니다~!",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/ssslmk97/224514668428",
@@ -2321,7 +2182,7 @@
           "blog_name": "jme_trio님의 블로그"
         },
         "closed_days": {
-          "value": "없음, 15:00~17:00",
+          "value": "없음",
           "quote": "휴무 없음, 15:00~17:00 브레이크타임",
           "post_month": "2025.02",
           "source_url": "https://blog.naver.com/kkoyoarchive/223766617807",
@@ -2429,7 +2290,7 @@
           "code": "solo.quiet",
           "label": "조용",
           "value": true,
-          "agree": 4,
+          "agree": 3,
           "state": "confirmed",
           "quotes": [
             {
@@ -2460,7 +2321,7 @@
       },
       "facts": {
         "hours": {
-          "value": "화 - 금 12 : 00 - 23 : 30",
+          "value": "화~금 12:00~23:30",
           "quote": "영업시간 : 화 - 금 12 : 00 - 23 : 30",
           "post_month": "2026.08",
           "source_url": "https://blog.naver.com/happy_maroon/224365997597",
@@ -2516,8 +2377,7 @@
       "verified_post_count": 14,
       "latest_post_date": "20261202",
       "filters": [
-        "free",
-        "quiet"
+        "free"
       ],
       "tags": [
         {
@@ -2566,31 +2426,6 @@
               "source_url": "https://blog.naver.com/kbc810/224380503831",
               "blog_name": "home in bloom",
               "post_id": "ev_b125ac8488ac",
-              "confidence": 0.85
-            }
-          ]
-        },
-        {
-          "code": "solo.quiet",
-          "label": "조용",
-          "value": true,
-          "agree": 2,
-          "state": "confirmed",
-          "quotes": [
-            {
-              "quote": "룸도 있어서 가족 모임이나 조용한 식사 원할 시에도 이용하면 좋겠어요.",
-              "post_month": "2026.10",
-              "source_url": "https://blog.naver.com/lkhy27/224454326947",
-              "blog_name": "짹짹이네",
-              "post_id": "ev_5f845ad13284",
-              "confidence": 0.85
-            },
-            {
-              "quote": "대중적이고 안정적인 맛을 제공합니다.",
-              "post_month": "2026.06",
-              "source_url": "https://blog.naver.com/ezhair/224321857704",
-              "blog_name": "파비아노",
-              "post_id": "ev_1ae372144cad",
               "confidence": 0.85
             }
           ]
@@ -2643,7 +2478,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 10:30 - 21:00",
+          "value": "매일 10:30~21:00",
           "quote": "영업시간 : 매일 10:30 - 21:00",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/iwilru/224476044203",
@@ -2789,7 +2624,7 @@
       },
       "facts": {
         "hours": {
-          "value": "월요일부터 금요일까지 10:00~19:00, 토요일은 10:00~18:30",
+          "value": "월~금 10:00~19:00 / 토 10:00~18:30",
           "quote": "영업시간은 월요일부터 금요일까지 10:00~19:00, 토요일은 10:00~18:30이에요.",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/criceto-/224495236392",
@@ -2854,7 +2689,6 @@
         "self",
         "free",
         "easy",
-        "solo_ok",
         "quiet",
         "no_break"
       ],
@@ -2935,31 +2769,6 @@
           ]
         },
         {
-          "code": "solo.solo_ok",
-          "label": "혼밥 가능",
-          "value": true,
-          "agree": 3,
-          "state": "confirmed",
-          "quotes": [
-            {
-              "quote": "혼자 방문한 분들도",
-              "post_month": "2026.10",
-              "source_url": "https://blog.naver.com/kwokareview22/224442803696",
-              "blog_name": "떠나야 사는 쿼카, 살맛입니다.",
-              "post_id": "ev_eff306554908",
-              "confidence": 0.85
-            },
-            {
-              "quote": "넉넉한 좌석 덕분에 혼자서도",
-              "post_month": "2025.02",
-              "source_url": "https://blog.naver.com/happyyy779/223777870197",
-              "blog_name": "happyyy779님의 블로그",
-              "post_id": "ev_970ee02439f6",
-              "confidence": 0.85
-            }
-          ]
-        },
-        {
           "code": "solo.quiet",
           "label": "조용",
           "value": true,
@@ -2994,7 +2803,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 09:00 ~ 20:00",
+          "value": "매일 09:00~20:00",
           "quote": "영업시간: 매일 09:00 ~ 20:00",
           "post_month": "2026.10",
           "source_url": "https://blog.naver.com/kwokareview22/224442803696",
@@ -3166,7 +2975,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 11:00-21:00",
+          "value": "매일 11:00~21:00",
           "quote": "영업시간 : 매일 11:00-21:00",
           "post_month": "2026.10",
           "source_url": "https://blog.naver.com/ji_won_n/224442857926",
@@ -3194,7 +3003,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "남녀 구분",
+          "value": "상가 내 · 남녀 구분",
           "quote": "특이사항 : 무한리필 뷔페, 남/녀 화장실 구분(상가 내)",
           "post_month": "2026.09",
           "source_url": "https://blog.naver.com/kkoyoarchive/224400438568",
@@ -3287,7 +3096,7 @@
       },
       "facts": {
         "hours": {
-          "value": "화~토 11:00 - 18:00 / 일 13:00 - 17:00",
+          "value": "화~토 11:00~18:00 / 일 13:00~17:00",
           "quote": "영업시간 : 화~토 11:00 - 18:00 / 일 13:00 - 17:00",
           "post_month": "2026.08",
           "source_url": "https://blog.naver.com/dkstpdyd102/224372050946",
@@ -3325,6 +3134,145 @@
       "lat": 36.48924126187446,
       "lng": 127.26111678453954,
       "kakao_place_url": "https://place.map.kakao.com/1274407348"
+    },
+    {
+      "id": "sejong-naseong-haenyeowaeobu",
+      "area_id": "sejong-naseong",
+      "area_name": "세종 나성동",
+      "name": "해녀와어부",
+      "category": "restaurant",
+      "subcategory": "해물·생선",
+      "industry": "korean",
+      "address_road": "세종특별자치시 나성로 38",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-haenyeowaeobu/",
+      "verified_blogger_count": 13,
+      "verified_post_count": 13,
+      "latest_post_date": "20261228",
+      "filters": [
+        "self",
+        "free"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "건물 내 지하주차장에 무료로 주차할 수 있어 차를 가져오는 인원이 있어도 부담이 덜합니다.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/nune13/224526660713",
+              "blog_name": "먹고 마시고",
+              "post_id": "ev_09450ae4cb0a",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차 : 지하주차장 이용",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/kbc810/224452867727",
+              "blog_name": "home in bloom",
+              "post_id": "ev_b90c2d44584e",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "건물 내 지하주차장에 무료로 주차할 수 있어 차를 가져오는 인원이 있어도 부담이 덜합니다.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/nune13/224526660713",
+              "blog_name": "먹고 마시고",
+              "post_id": "ev_09450ae4cb0a",
+              "confidence": 0.85
+            },
+            {
+              "quote": "무료주차장도 있어서 이쪽을 이용하셔도 좋을 것 같아요.",
+              "post_month": "2026.09",
+              "source_url": "https://blog.naver.com/hawbi-/224411124381",
+              "blog_name": "hawbi-님의 블로그",
+              "post_id": "ev_c04b748252be",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.low_wait",
+          "label": "웨이팅 있음",
+          "value": false,
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "대기석도 길게 마련되어 있었는데 이 자리도 금방 꽉 차고 뒤로 줄이 길게 이어졌답니다.",
+              "post_month": "2026.09",
+              "source_url": "https://blog.naver.com/hawbi-/224411124381",
+              "blog_name": "hawbi-님의 블로그",
+              "post_id": "ev_c04b748252be",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주말엔 웨이팅도 있다고 해요",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/iammeerae/224389407701",
+              "blog_name": "make it count",
+              "post_id": "ev_27fc71d03b18",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "건물 내 지하주차장에 무료로 주차할 수 있어 차를 가져오는 인원이 있어도 부담이 덜합니다.",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/nune13/224526660713",
+        "blog_name": "먹고 마시고"
+      },
+      "facts": {
+        "hours": {
+          "value": "17:30~24:00",
+          "quote": "영업시간 : 17:30-24:00/일요일 정기휴무",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/kbc810/224452867727",
+          "blog_name": "home in bloom"
+        },
+        "break_time": null,
+        "closed_days": {
+          "value": "매주 일요일",
+          "quote": "월요일부터 토요일까지 17:30~24:00에 영업하고, 매주 일요일은 정기휴무예요.",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/criceto-/224495096075",
+          "blog_name": "criceto"
+        },
+        "parking_spec": {
+          "value": "건물 지하주차장 · 무료",
+          "quote": "건물 내 지하주차장에 무료로 주차할 수 있어 차를 가져오는 인원이 있어도 부담이 덜합니다.",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/nune13/224526660713",
+          "blog_name": "먹고 마시고"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": "자주식 · 무료",
+      "latest_fact_month": "2026.12",
+      "lat": 36.4834752368316,
+      "lng": 127.263765651298,
+      "kakao_place_url": "https://place.map.kakao.com/575752718"
     },
     {
       "id": "sejong-naseong-kape45",
@@ -3456,7 +3404,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 10:50 ~ 23:00 (변동 가능)",
+          "value": "매일 10:50~23:00 (변동 가능)",
           "quote": "영업시간: 매일 10:50 ~ 23:00 (변동 가능)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/41265-/224529805008",
@@ -3648,7 +3596,6 @@
         "self",
         "free",
         "easy",
-        "quiet",
         "no_break"
       ],
       "tags": [
@@ -3726,31 +3673,6 @@
               "confidence": 0.85
             }
           ]
-        },
-        {
-          "code": "solo.quiet",
-          "label": "조용",
-          "value": true,
-          "agree": 2,
-          "state": "confirmed",
-          "quotes": [
-            {
-              "quote": "조용히 시간을 보낼 수 있는 우리만의 작은 공간도 있었고",
-              "post_month": "2026.10",
-              "source_url": "https://blog.naver.com/blah-blog/224429900924",
-              "blog_name": "반려가족의 일상이야기",
-              "post_id": "ev_5358ff33ec35",
-              "confidence": 0.85
-            },
-            {
-              "quote": "아이가 크림이 가득 든 메론빵을 맛있게 먹었다는 가족 단위 후기와 함께, 쑥떡빵의 쫀득한 식감을 긍정적으로 언급하는 반응도 확인할 수 있어요.",
-              "post_month": "2026.09",
-              "source_url": "https://blog.naver.com/shsekelove/224409583447",
-              "blog_name": "맛집레이더",
-              "post_id": "ev_41d6ada3a089",
-              "confidence": 0.85
-            }
-          ]
         }
       ],
       "disputed": [],
@@ -3762,7 +3684,7 @@
       },
       "facts": {
         "hours": {
-          "value": "연중무휴 24시간 운영(10:00~22:00 유인 운영) / 11:00~15:00 브런치 가능",
+          "value": "연중무휴 24시간 운영 (10:00~22:00 유인 운영) / 11:00~15:00 브런치 가능",
           "quote": "영업시간: 연중무휴 24시간 운영(10:00~22:00 유인 운영) / 11:00~15:00 브런치 가능",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/raniddi/224516199785",
@@ -3889,7 +3811,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 11:00 ~ 23:00 (연중무휴)",
+          "value": "매일 11:00~23:00 (연중무휴)",
           "quote": "영업시간: 매일 11:00 ~ 23:00 (연중무휴)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/rayulbuza/224518877023",
@@ -3927,7 +3849,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "남녀 구분",
+          "value": "매장 내 · 남녀 구분",
           "quote": "화장실은 매장 안에 있고 남녀 따로 되어 있어요",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/orff5811/224497508155",
@@ -4084,7 +4006,7 @@
       },
       "facts": {
         "hours": {
-          "value": "11:00 ~ 21:50 매일",
+          "value": "매일 11:00~21:50",
           "quote": "영업시간 11:00 ~ 21:50 매일",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/day_off_togo/224502311799",
@@ -4407,7 +4329,7 @@
           "blog_name": "먹고사는 이야기"
         },
         "parking_spec": {
-          "value": "콜키지(유료), 유아의자",
+          "value": "주차 가능",
           "quote": "단체, 포장, 배달, 예약, 주차, 콜키지(유료), 유아의자",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/suz1nl/224508266695",
@@ -4575,7 +4497,7 @@
       },
       "facts": {
         "hours": {
-          "value": "월-금 16:30-24:00 / 토~일 12:00-23:00",
+          "value": "월~금 16:30~24:00 / 토~일 12:00~23:00",
           "quote": "영업시간 : 월-금 16:30-24:00 / 토·일 12:00-23:00",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/eoulic/224504473328",
@@ -4764,21 +4686,21 @@
       },
       "facts": {
         "hours": {
-          "value": "변경된 거 모르고 저희는 10시 20분쯤 들어갔어요",
-          "quote": "오픈 시간 변경된 거 모르고 저희는 10시 20분쯤 들어갔어요.",
+          "value": "월 09:30~15:00 / 화~금 09:30~21:00 / 주말·공휴일 11:00~15:30",
+          "quote": "▪ 월요일 / 9:30 ~ 15:00\n(둘째, 넷째 주 정기휴무)\n▪ 화 ~ 금 / 9:30 ~ 21:00\n(쉬는 시간 15:30~18:00)\n▪ 주말, 공휴일 / 11:00~15:30",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/jam_s_/224467840587",
           "blog_name": "소소하게 사진기록"
         },
         "break_time": {
-          "value": "9:30~21:00",
-          "quote": "9:30 - 21:00 (15시~ 18시 브레이크타임)",
-          "post_month": "2026.12",
-          "source_url": "https://blog.naver.com/jjangeun77/224520067625",
-          "blog_name": "짱으니"
+          "value": "15:30~18:00",
+          "quote": "(쉬는 시간 15:30~18:00)",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/jam_s_/224467840587",
+          "blog_name": "소소하게 사진기록"
         },
         "closed_days": {
-          "value": "월요일",
+          "value": "매월 2·4째주 월요일",
           "quote": "매달 2,4번째 월요일 정기휴무",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/jjangeun77/224520067625",
@@ -4981,7 +4903,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 11:00 ~ 22:00",
+          "value": "매일 11:00~22:00",
           "quote": "운영시간 : 매일 11:00 ~ 22:00 (브레이크타임 15:00 ~ 17:00)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/mayrose_may/224520220658",
@@ -5017,7 +4939,7 @@
           "blog_name": "혤리의 맛따라 멋따라"
         },
         "restroom": {
-          "value": "휠체어 출입이 가능한 출입구와 화장실",
+          "value": "휠체어 이용 가능",
           "quote": "휠체어 출입이 가능한 출입구와 화장실, 장애인 주차구역도 갖추고 있다.",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/bbodegy1/224477243811",
@@ -5160,7 +5082,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 11:00 ~ 22:00",
+          "value": "매일 11:00~22:00",
           "quote": "영업시간: 매일 11:00 ~ 22:00 (브레이크타임 15:00 ~ 17:00 / 라스트오더 21:20 / 정기 휴무일은 확인되지 않았다)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/harmony2u/224509018418",
@@ -5194,7 +5116,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "모두 휠체어 이용이 가능하다",
+          "value": "휠체어 이용 가능",
           "quote": "유아의자가 준비되어 있고 출입구·좌석·화장실 모두 휠체어 이용이 가능하다.",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/harmony2u/224509018418",
@@ -5906,7 +5828,7 @@
       },
       "facts": {
         "hours": {
-          "value": "10:00-22:00",
+          "value": "10:00~22:00",
           "quote": "영업시간: 10:00-22:00",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/eungggg_lee/224490050461",
@@ -5940,7 +5862,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "남녀 구분",
+          "value": "건물 복도 · 남녀 구분",
           "quote": "화장실 건물 복도 남/녀 구분",
           "post_month": "2026.04",
           "source_url": "https://blog.naver.com/codewos/224252461637",
@@ -6155,7 +6077,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 12:00-24:00",
+          "value": "매일 12:00~24:00",
           "quote": "영업시간 : 매일 12:00-24:00",
           "post_month": "2026.09",
           "source_url": "https://blog.naver.com/minji9265/224412855797",
@@ -6170,7 +6092,7 @@
           "blog_name": "알파슌의 하루"
         },
         "parking_spec": {
-          "value": "건물 지하주차장 · 2시간 무료",
+          "value": "건물 지하주차장 · 2시간 30분 무료",
           "quote": "건물 지하 주차장 2시간 30분 무료 주차 지원",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/skd4561/224465525592",
@@ -6485,7 +6407,7 @@
       },
       "facts": {
         "hours": {
-          "value": "월요일부터 토요일까지 10:30~21:00이다",
+          "value": "월~토 10:30~21:00",
           "quote": "영업시간은 월요일부터 토요일까지 10:30~21:00이다.",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/jshsea/224471177802",
@@ -6519,7 +6441,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "건물 내부 화장실 편히 쓸 수",
+          "value": "건물 내부 화장실",
           "quote": "화장실은 건물 내부 화장실 편히 쓸 수 있어요.",
           "post_month": "2026.09",
           "source_url": "https://blog.naver.com/jssuli/224398363009",
@@ -6721,7 +6643,7 @@
           "blog_name": "♥ 다정한 싱클레어 ♥"
         },
         "parking_spec": {
-          "value": "건물 내 주차/ 주차 적용 2시간",
+          "value": "건물 주차장 · 2시간 무료",
           "quote": "주차: 건물 내 주차/ 주차 적용 2시간",
           "post_month": "2026.10",
           "source_url": "https://blog.naver.com/raniddi/224441875177",
@@ -6826,7 +6748,7 @@
       },
       "facts": {
         "hours": {
-          "value": "11:30 - 22:00",
+          "value": "11:30~22:00",
           "quote": "영업시간 11:30 - 22:00",
           "post_month": "2026.06",
           "source_url": "https://blog.naver.com/moony614/224324800207",
@@ -6998,7 +6920,7 @@
       },
       "facts": {
         "hours": {
-          "value": "11:30~22:30, 연중무휴",
+          "value": "11:30~22:30 / 연중무휴",
           "quote": "영업시간: 11:30~22:30, 연중무휴",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/mzmz99999/224523218463",
@@ -7032,7 +6954,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "남/여 화장실 구분",
+          "value": "남녀 구분",
           "quote": "남/여 화장실 구분, 단체·예약 가능, WIFI 이용가능",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/momen_briefing/224474683312",
@@ -7124,7 +7046,7 @@
       },
       "facts": {
         "hours": {
-          "value": "화~일요일 11:30~23:00",
+          "value": "화~일 11:30~23:00",
           "quote": "영업시간 화~일요일 11:30~23:00",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/kkbyuristory/224478071070",
@@ -7152,7 +7074,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "매장 밖",
+          "value": "매장 밖 · 건물 내부 화장실",
           "quote": "화장실은 매장 밖 건물 내부에 위치해 있다",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/skwjdgks1998/224502174112",
@@ -7270,7 +7192,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 11:00 - 21:00",
+          "value": "매일 11:00~21:00",
           "quote": "영업시간: 매일 11:00 - 21:00",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/ko_kia/224498511923",
@@ -7384,7 +7306,7 @@
       },
       "facts": {
         "hours": {
-          "value": "화-토 10:00~17:00",
+          "value": "화~토 10:00~17:00",
           "quote": "영업시간 : 화-토 10:00~17:00",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/chaeum_beautyplus/224512802588",
@@ -7405,7 +7327,7 @@
           "blog_name": "Always"
         },
         "parking_spec": {
-          "value": "건물 주차장 · 3시간 무료",
+          "value": "건물 뒤편 주차장 · 3시간 무료",
           "quote": "주차 & 편의: 건물 뒤편 주차장 3시간 무료 지원 / 예약, 단체 이용, 포장 가능",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/hawbi-/224510331236",
@@ -7418,7 +7340,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "남녀 구분",
+          "value": "남녀 구분 · 휠체어 이용 가능",
           "quote": "편의 : 예약, 단체 이용 가능, 포장, 무선 인터넷, 남/녀 화장실 구분, 배달, 유아의자, 출입구 휠체어 이용가능, 화장실 휠체어 이용가능, 좌석휠체어 이용가능, 장애인 주차구역",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/chaeum_beautyplus/224512802588",
@@ -7536,7 +7458,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 10:30 ~ 21:30",
+          "value": "매일 10:30~21:30",
           "quote": "영업시간 매일 10:30 ~ 21:30 (라스트오더 20:30)",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/yynee18/224496988661",
@@ -7682,7 +7604,7 @@
       },
       "facts": {
         "hours": {
-          "value": "10:00-21:50",
+          "value": "10:00~21:50",
           "quote": "영업시간: 10:00-21:50",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/moncherpeach/224500762989",
@@ -7868,7 +7790,7 @@
       },
       "facts": {
         "hours": {
-          "value": "11:00 - 20:30",
+          "value": "11:00~20:30",
           "quote": "영업시간 11:00 - 20:30 (일요일 정기휴무)",
           "post_month": "2026.10",
           "source_url": "https://blog.naver.com/dreamy0uth/224447621379",
@@ -7889,7 +7811,7 @@
           "blog_name": "까니의 하루"
         },
         "parking_spec": {
-          "value": "세종 포레뷰 지하에 하면 되고, 방문 당시 무려 4시간을 지원해주셨습니다",
+          "value": "세종 포레뷰 지하주차장 · 4시간 무료",
           "quote": "주차는 세종 포레뷰 지하에 하면 되고, 방문 당시 무려 4시간을 지원해주셨습니다!",
           "post_month": "2026.10",
           "source_url": "https://blog.naver.com/dreamy0uth/224447621379",
@@ -7996,7 +7918,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 17:00 - 1:00 (일요일 ~24:00)",
+          "value": "매일 17:00~01:00 (일요일 ~24:00)",
           "quote": "영업시간 : 매일 17:00 - 1:00 (일요일 ~24:00)",
           "post_month": "2026.10",
           "source_url": "https://blog.naver.com/foodlista/224444066896",
@@ -8022,7 +7944,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "외부 화장실",
+          "value": "외부 화장실 · 깔끔",
           "quote": "화장실은 외부에 있지만 엄청 청결하고 좋아요!",
           "post_month": "2025.03",
           "source_url": "https://blog.naver.com/maezzi-/223792783782",
@@ -8165,7 +8087,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 09:00~21:30 (안내처별 마감 시간 차이 있음)",
+          "value": "매일 09:00~21:30 (안내처별 마감 차이)",
           "quote": "영업시간: 매일 09:00~21:30 (안내처별 마감 시간 차이 있음)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/overthinkingaeng/224523797525",
@@ -8187,8 +8109,8 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "와이파이랑 화장실 비밀번호 역시",
-          "quote": "와이파이랑 화장실 비밀번호 역시",
+          "value": "비밀번호 매장 안내",
+          "quote": "와이파이랑 화장실 비밀번호 역시 매장에 안내되어 있습니당~~",
           "post_month": "2026.10",
           "source_url": "https://blog.naver.com/ojh9472/224458251633",
           "blog_name": "정데이 밈볼로그"
@@ -8314,7 +8236,7 @@
         "break_time": null,
         "closed_days": null,
         "parking_spec": {
-          "value": "건물을 돌아서 먹자 골목 안으로 들어가야할 듯",
+          "value": "건물 뒤편 먹자골목 안쪽 주차",
           "quote": "주차는 건물을 돌아서 먹자 골목 안으로 들어가야할 듯해요",
           "post_month": "2026.08",
           "source_url": "https://blog.naver.com/sanoom/224384659388",
@@ -8451,7 +8373,7 @@
       },
       "facts": {
         "hours": {
-          "value": "월~토요일 11:30 ~ 01:00",
+          "value": "월~토 11:30~01:00",
           "quote": "영업시간: 월~토요일 11:30 ~ 01:00",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/tnwjd6409/224523671273",
@@ -8647,7 +8569,7 @@
       },
       "facts": {
         "hours": {
-          "value": "스터디존 매일 24시간 영업(키오스크)",
+          "value": "스터디존 매일 24시간 운영 (키오스크)",
           "quote": "영업시간 : 스터디존 매일 24시간 영업(키오스크)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/sugarcake07/224513982669",
@@ -8662,7 +8584,7 @@
           "blog_name": "어서와 ㅇㅅㅇ"
         },
         "parking_spec": {
-          "value": "24시간 무료",
+          "value": "무료 주차",
           "quote": "24시간 운영과 무료주차로 언제든지 편하게 이용할 수 있다는 점이 좋았어요",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/sugarcake07/224513982669",
@@ -8683,7 +8605,7 @@
           "blog_name": "마실.zip | 카페·맛집·공간·여행 기록"
         },
         "restroom": {
-          "value": "외부 화장실",
+          "value": "외부 화장실 · 남녀 구분 · 깔끔",
           "quote": "화장실 : 외부/ 남여 화장실 분리/ 청결함",
           "post_month": "2026.08",
           "source_url": "https://blog.naver.com/forest__won/224378521158",
@@ -8840,7 +8762,7 @@
       },
       "facts": {
         "hours": {
-          "value": "11:00 ~ 23:00로 안내되고",
+          "value": "11:00~23:00",
           "quote": "영업시간: 11:00 ~ 23:00로 안내되고 있어요.",
           "post_month": "2026.09",
           "source_url": "https://blog.naver.com/kojmin0511/224411223738",
@@ -8861,7 +8783,7 @@
           "blog_name": "Nool ♪"
         },
         "parking_spec": {
-          "value": "무료",
+          "value": "건물 주차장 · 무료",
           "quote": "건물내 주차가능하고 무료라 주차걱정도없었구요",
           "post_month": "2026.09",
           "source_url": "https://blog.naver.com/lje_84/224421053995",
@@ -8992,7 +8914,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 10:30 ~ 22:00",
+          "value": "매일 10:30~22:00",
           "quote": "영업시간: 매일 10:30 ~ 22:00",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/dlalwls0327/224478747787",
@@ -9180,7 +9102,7 @@
           "blog_name": "눈이부시게"
         },
         "parking_spec": {
-          "value": "무료",
+          "value": "무료 주차",
           "quote": "주차정보 : 무료 주차",
           "post_month": "2026.09",
           "source_url": "https://blog.naver.com/forever6804/224400159714",
@@ -9197,7 +9119,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "매장 밖",
+          "value": "매장 밖 · 상가 화장실",
           "quote": "화장실 : 매장 밖 상가화장실 이용",
           "post_month": "2025.05",
           "source_url": "https://blog.naver.com/dogilov/223852200754",
@@ -9327,7 +9249,7 @@
       },
       "facts": {
         "hours": {
-          "value": "월, 수~일 11:00-21:00",
+          "value": "월·수~일 11:00~21:00",
           "quote": "영업시간: 월, 수~일 11:00-21:00",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/minfj86/224494670642",
@@ -9342,7 +9264,7 @@
           "blog_name": "0nyou_ log"
         },
         "parking_spec": {
-          "value": "상가 쪽 지하에 주차를 하고 나오면 출입문이 바로",
+          "value": "상가 지하주차장",
           "quote": "상가 쪽 지하에 주차를 하고 나오면 출입문이 바로 있어요.",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/ssy1790/224516135162",
@@ -9473,7 +9395,7 @@
       },
       "facts": {
         "hours": {
-          "value": "11:30 ~ 20:00",
+          "value": "11:30~20:00",
           "quote": "영업시간: 11:30 ~ 20:00",
           "post_month": "2026.07",
           "source_url": "https://blog.naver.com/cenr0702/224355707798",
@@ -9535,13 +9457,12 @@
       "address_road": "세종특별자치시 한누리대로 311",
       "address_detail": "",
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-seupeiseu/",
-      "verified_blogger_count": 10,
-      "verified_post_count": 10,
+      "verified_blogger_count": 9,
+      "verified_post_count": 9,
       "latest_post_date": "20261223",
       "filters": [
         "self",
-        "free",
-        "easy"
+        "free"
       ],
       "tags": [
         {
@@ -9573,17 +9494,9 @@
           "code": "parking.free",
           "label": "무료주차",
           "value": true,
-          "agree": 4,
+          "agree": 3,
           "state": "confirmed",
           "quotes": [
-            {
-              "quote": "주차 정보(무료)",
-              "post_month": "2026.10",
-              "source_url": "https://blog.naver.com/pearlsh35/224440610259",
-              "blog_name": "cherish",
-              "post_id": "ev_616e10e94d16",
-              "confidence": 0.85
-            },
             {
               "quote": "주차 - 지하주차장 무료 이용 가능!",
               "post_month": "2026.02",
@@ -9591,30 +9504,13 @@
               "blog_name": "보통의 남편",
               "post_id": "ev_9f689d3e117f",
               "confidence": 0.85
-            }
-          ]
-        },
-        {
-          "code": "parking.difficulty",
-          "label": "주차 쉬움",
-          "value": "easy",
-          "agree": 2,
-          "state": "confirmed",
-          "quotes": [
-            {
-              "quote": "인천1호선 인천대입구역 바로 근처 송도 롯데캐슬파크 상가에 위치해서 주차장 넓고",
-              "post_month": "2026.10",
-              "source_url": "https://blog.naver.com/pearlsh35/224440610259",
-              "blog_name": "cherish",
-              "post_id": "ev_616e10e94d16",
-              "confidence": 0.85
             },
             {
-              "quote": "대로변에 있어서 찾아가기도 쉽고 건물 지하주차장에 주차도 편리해서 좋았어요!",
-              "post_month": "2026.01",
-              "source_url": "https://blog.naver.com/ooshomu/224144178662",
-              "blog_name": "세상은 요지경",
-              "post_id": "ev_d0327e3774b2",
+              "quote": "주차는 건물 지하주차장 무료로 사용이 가능하고 바리케이트는 자동으로 열려서 그냥 들어가시면 되용!!",
+              "post_month": "2025.09",
+              "source_url": "https://blog.naver.com/pig9951/224006169482",
+              "blog_name": "맹고의 하루",
+              "post_id": "ev_5a1062a19e8b",
               "confidence": 0.85
             }
           ]
@@ -9629,7 +9525,7 @@
       },
       "facts": {
         "hours": {
-          "value": "11:30 ~ 22:00",
+          "value": "11:30~22:00",
           "quote": "영업시간: 11:30 ~ 22:00",
           "post_month": "2026.08",
           "source_url": "https://blog.naver.com/dhddl231/224368387197",
@@ -9663,14 +9559,14 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "약도와 비밀번호는 사진 참고해주세요",
+          "value": "비밀번호 · 약도 사진 참고",
           "quote": "화장실 약도와 비밀번호는 사진 참고해주세요!",
           "post_month": "2026.02",
           "source_url": "https://blog.naver.com/elen0s/224176549189",
           "blog_name": "☻"
         }
       },
-      "parking_summary": "자주식 · 쉬움 · 무료",
+      "parking_summary": "자주식 · 무료",
       "latest_fact_month": "2026.11",
       "lat": 36.49214432438432,
       "lng": 127.2559245443071,
@@ -9781,7 +9677,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 10:30 ~ 21:00",
+          "value": "매일 10:30~21:00",
           "quote": "영업시간: 매일 10:30 ~ 21:00 / 브레이크타임 15:00 ~ 17:00 / 라스트오더 20:10",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/colorontheb/224531566926",
@@ -9959,7 +9855,7 @@
       },
       "facts": {
         "hours": {
-          "value": "화~일 11:30 ~ 20:00",
+          "value": "화~일 11:30~20:00",
           "quote": "영업시간: 화~일 11:30 ~ 20:00",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/wittyjinjin/224527003012",
@@ -9980,7 +9876,7 @@
           "blog_name": "여움네"
         },
         "parking_spec": {
-          "value": "나릿재마을 6단지 상가 지하주차장 · 2시간 무료 · 매장 앞 태블릿 등록",
+          "value": "나릿재마을 6단지 상가 지하주차장 · 2시간 무료 · 매장 앞 태블릿 주차 등록",
           "quote": "주차: 나릿재마을 6단지 상가 지하주차장 2시간 무료 (매장 문 앞 태블릿으로 직접 주차등록)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/wittyjinjin/224527003012",
@@ -10287,7 +10183,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 11:00-22:00",
+          "value": "매일 11:00~22:00",
           "quote": "영업시간: 매일 11:00-22:00",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/ssoya503/224526931541",
@@ -10413,7 +10309,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 11:00 - 22:30",
+          "value": "매일 11:00~22:30",
           "quote": "영업시간 : 매일 11:00 - 22:30",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/chanbabman/224533602907",
@@ -10565,7 +10461,7 @@
       },
       "facts": {
         "hours": {
-          "value": "월~목 17:30 ~ 02:00 / 금~토 17:30 ~ 02:30 / 일 17:30 ~ 01:00",
+          "value": "월~목 17:30~02:00 / 금~토 17:30~02:30 / 일 17:30~01:00",
           "quote": "영업시간 : 월~목 17:30 ~ 02:00 / 금·토 17:30 ~ 02:30 / 일 17:30 ~ 01:00",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/wlsdk6196/224529043004",
@@ -10940,7 +10836,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 17:00~24:00(일요일휴무)",
+          "value": "매일 17:00~24:00 (일요일 휴무)",
           "quote": "영업시간 : 매일 17:00~24:00(일요일휴무)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/kjsguz13/224515509594",
@@ -10961,7 +10857,7 @@
           "blog_name": "Jungsummmx"
         },
         "parking_spec": {
-          "value": "식사 후 직원에게 등록",
+          "value": "식사 후 직원에게 주차 등록",
           "quote": "식사 후 직원분께 주차 등록 요청하기",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/wjsgwls1/224503732621",

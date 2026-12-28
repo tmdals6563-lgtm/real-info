@@ -5,7 +5,7 @@
     "short_name": "도담동",
     "city": "세종특별자치시"
   },
-  "updated_at": "2026-12-28T22:50:00+09:00",
+  "updated_at": "2026-12-28T23:45:00+09:00",
   "count": 22,
   "places": [
     {
@@ -125,7 +125,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 10:00 ~ 21:00",
+          "value": "매일 10:00~21:00",
           "quote": "영업시간: 매일 10:00 ~ 21:00 (라스트오더 20:00 · 연중무휴)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/sejongmom_pick/224530432546",
@@ -140,7 +140,7 @@
           "blog_name": "✨️세종맘픽✨️ | 육아·일상·아이와 나들이"
         },
         "parking_spec": {
-          "value": "건물 주차장",
+          "value": "건물 옆 야외 주차장",
           "quote": "주차장: 건물 옆 야외 전용주차장",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/beomepapa/224468595484",
@@ -322,7 +322,7 @@
       },
       "facts": {
         "hours": {
-          "value": "11:30 - 23:00 / 일요일휴무",
+          "value": "11:30~23:00 / 일요일 휴무",
           "quote": "영업시간 : 11:30 - 23:00 / 일요일휴무",
           "post_month": "2026.10",
           "source_url": "https://blog.naver.com/psseheee/224432307283",
@@ -471,7 +471,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 16:00 ~ 23:00",
+          "value": "매일 16:00~23:00",
           "quote": "영업시간: 매일 16:00 ~ 23:00 (라스트오더 22:20)",
           "post_month": "2026.10",
           "source_url": "https://blog.naver.com/ojm0407/224453904236",
@@ -972,7 +972,7 @@
       },
       "facts": {
         "hours": {
-          "value": "10:00 ~ 20:00",
+          "value": "10:00~20:00",
           "quote": "영업시간 : 10:00 ~ 20:00",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/nightgreen_/224488024006",
@@ -1000,7 +1000,7 @@
           "value": "unknown"
         },
         "restroom": {
-          "value": "키에요",
+          "value": "화장실 키 필요",
           "quote": "화장실 키에요!",
           "post_month": "2026.10",
           "source_url": "https://blog.naver.com/jsa317/224437031197",
@@ -1169,7 +1169,7 @@
       },
       "facts": {
         "hours": {
-          "value": "11:00 - 15:00",
+          "value": "11:00~15:00",
           "quote": "영업시간 : 11:00 - 15:00",
           "post_month": "2026.10",
           "source_url": "https://blog.naver.com/sohb0804/224427690892",
@@ -1379,7 +1379,7 @@
       },
       "facts": {
         "hours": {
-          "value": "금요일 ~ 토요일 11:00 - 15:00",
+          "value": "금~토 11:00~15:00",
           "quote": "영업시간 : 금요일 ~ 토요일 11:00 - 15:00",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/ohihong/224519294727",
@@ -1512,7 +1512,7 @@
       },
       "facts": {
         "hours": {
-          "value": "월~토 16:50 - 21:50",
+          "value": "월~토 16:50~21:50",
           "quote": "영업시간: 월~토 16:50 - 21:50",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/lsy949494/224513323302",
@@ -1527,7 +1527,7 @@
           "blog_name": "소연만사세상만사"
         },
         "parking_spec": {
-          "value": "무료 · 주차 등록 필요",
+          "value": "무료 주차 · 이용 방법 방문 시 확인",
           "quote": "다만 무료 주차 지원 시간 및 주차 등록 방법은 방문 시 확인하는 것을 추천합니다.",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/khn8144/224511408605",
@@ -1714,7 +1714,6 @@
       "latest_post_date": "20261212",
       "filters": [
         "self",
-        "solo_ok",
         "counter"
       ],
       "tags": [
@@ -1760,31 +1759,6 @@
             },
             {
               "quote": "이런 바테이블에 앉기도 가능해서 혼자 온 손님은 안쪽에서 열심히 커피 마시며 작업중",
-              "post_month": "2026.01",
-              "source_url": "https://blog.naver.com/oestrella/224133571988",
-              "blog_name": "매일이 레코드 인생",
-              "post_id": "ev_7f7f35d3075f",
-              "confidence": 0.85
-            }
-          ]
-        },
-        {
-          "code": "solo.solo_ok",
-          "label": "혼밥 가능",
-          "value": true,
-          "agree": 2,
-          "state": "confirmed",
-          "quotes": [
-            {
-              "quote": "어진동 도담동 맛집 혼밥 하기 좋은 치킨버거 전문점 국내산 닭고기를 사용하는 워커스 버거",
-              "post_month": "2026.01",
-              "source_url": "https://blog.naver.com/vidasoso/224144710600",
-              "blog_name": "요모조모 랩",
-              "post_id": "ev_b248ee13e46d",
-              "confidence": 0.85
-            },
-            {
-              "quote": "혼자와도 좋고 둘이 와도 좋고 조용하게 수다떨고 맛있는 커피한잔 하러 오기 좋은 곳 🪺☕️",
               "post_month": "2026.01",
               "source_url": "https://blog.naver.com/oestrella/224133571988",
               "blog_name": "매일이 레코드 인생",
@@ -1856,7 +1830,7 @@
           "blog_name": "일상 한 스푼"
         },
         "parking_spec": {
-          "value": "상가 주차장",
+          "value": "상가 지하주차장",
           "quote": "주차: 지하 상가주차장 이용",
           "post_month": "2026.08",
           "source_url": "https://blog.naver.com/moo2doo2/224375899763",
@@ -1959,7 +1933,7 @@
       },
       "facts": {
         "hours": {
-          "value": "월~금 17:00 - 22:00 / 토 11:30 - 22:00",
+          "value": "월~금 17:00~22:00 / 토 11:30~22:00",
           "quote": "영업시간 : 월~금 17:00 - 22:00/ 토 11:30 - 22:00",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/jjangguuu__/224530770231",
@@ -2104,7 +2078,7 @@
       },
       "facts": {
         "hours": {
-          "value": "월~일 11:00-01:00",
+          "value": "월~일 11:00~01:00",
           "quote": "영업시간: 월~일 / 11:00-01:00",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/yeoni__yl/224530673397",
@@ -2263,7 +2237,7 @@
       },
       "facts": {
         "hours": {
-          "value": "월목, 일요일 11:00~22:00",
+          "value": "월·목·일 11:00~22:00",
           "quote": "영업시간 : 월목, 일요일 11:00~22:00",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/tjsgud8240/224530093108",
@@ -2410,7 +2384,7 @@
       },
       "facts": {
         "hours": {
-          "value": "화~일 11:00 ~ 22:00",
+          "value": "화~일 11:00~22:00",
           "quote": "영업시간 : 화~일 11:00 ~ 22:00",
           "post_month": "2026.08",
           "source_url": "https://blog.naver.com/jinmaggie/224383188747",
@@ -2614,7 +2588,7 @@
       },
       "facts": {
         "hours": {
-          "value": "17:00 ~ 02:00",
+          "value": "17:00~02:00",
           "quote": "영업시간: 17:00 ~ 02:00 (일요일 정기 휴무)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/mzmz99999/224501127641",
@@ -2717,7 +2691,7 @@
       },
       "facts": {
         "hours": {
-          "value": "평일 16:00~23:00, 주말과 공휴일은 16:00~22:00",
+          "value": "평일 16:00~23:00 / 주말·공휴일 16:00~22:00",
           "quote": "영업시간은 평일 16:00~23:00, 주말과 공휴일은 16:00~22:00이고 매주 월요일이 정기휴무입니다.",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/apd_2/224532903517",
@@ -2909,7 +2883,7 @@
       },
       "facts": {
         "hours": {
-          "value": "매일 17:00 ~ 01:00",
+          "value": "매일 17:00~01:00",
           "quote": "영업시간: 매일 17:00 ~ 01:00",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/selly435/224517802745",
@@ -3025,7 +2999,7 @@
           "blog_name": "오늘도 잘 먹고 잘 살기"
         },
         "parking_spec": {
-          "value": "건물 지하주차장 · 2시간 무료 · 직원에게 등록",
+          "value": "건물 지하주차장 · 2시간 무료 · 직원에게 주차 등록",
           "quote": "주차: 건물 지하주차장 2시간 무료 (주차 등록은 직원분께 말씀)",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/thoreau-/224506385904",
@@ -3171,7 +3145,7 @@
       "lead_quote": null,
       "facts": {
         "hours": {
-          "value": "11:00-20:30",
+          "value": "11:00~20:30",
           "quote": "영업시간 ; 11:00-20:30",
           "post_month": "2026.11",
           "source_url": "https://blog.naver.com/z1family/224491379105",
