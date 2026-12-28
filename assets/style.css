@@ -875,8 +875,6 @@ main { padding-top: 8px; padding-bottom: 24px; }
   .card-link { padding: 15px 16px; }
   .spec-grid { grid-template-columns: 1fr; }
   .spec-card { padding: 12px 13px; }
-  .spec-top { flex-wrap: wrap; }
-  .spec-vote { flex: 1 0 100%; margin-left: 0; }
 }
 
 @media (min-width: 768px) {
@@ -1481,6 +1479,11 @@ main { padding-top: 8px; padding-bottom: 24px; }
 .tag-vote.is-voted .thumb-btn[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent-border); }
 .tag-vote.is-voted .thumb-no[aria-pressed="true"] { background: var(--warn-soft); border-color: var(--warn-border); }
 .community-fallback { margin: 10px 0 0; font-size: 12.5px; color: var(--muted); }
+@media (max-width: 640px) {
+  /* M13 모바일: 스펙 카드 인라인 👍/👎 를 카드 하단 우측으로 내린다(위 .spec-vote 기본 규칙 뒤에 와야 적용된다) */
+  .spec-top { flex-wrap: wrap; }
+  .spec-vote { flex: 1 0 100%; margin-left: 0; }
+}
 .changelog { margin-top: 14px; padding: 12px 14px; background: var(--surface-soft); border: 1px solid var(--line); border-radius: var(--radius-md); }
 .changelog-title { margin: 0 0 8px; font-size: 13.5px; font-weight: 750; color: var(--ink-2); }
 .changelog-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
