@@ -1,0 +1,757 @@
+{
+  "area": {
+    "id": "sejong-dodam",
+    "name": "세종 도담동",
+    "short_name": "도담동",
+    "city": "세종특별자치시"
+  },
+  "updated_at": "2026-12-28T13:40:00+09:00",
+  "count": 10,
+  "places": [
+    {
+      "id": "sejong-dodam-cafethecorner",
+      "area_id": "sejong-dodam",
+      "area_name": "세종 도담동",
+      "name": "카페더코너",
+      "category": "cafe",
+      "subcategory": "카페",
+      "address_road": "세종특별자치시 보듬3로 8-20",
+      "address_detail": "세종한신휴시티 상가 1층 140호",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-cafethecorner/",
+      "verified_blogger_count": 8,
+      "verified_post_count": 8,
+      "latest_post_date": "2026-12-23",
+      "filters": [
+        "self",
+        "free"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주차",
+          "value": "self",
+          "agree": 6,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "건물 지하주차장을 이용할 수 있어요.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/eduvia365/224522480721",
+              "blog_name": "대학입시전문 코치",
+              "post_id": "ev_c629b39ffe66",
+              "confidence": 0.93
+            },
+            {
+              "quote": "주차 건물 지하주차장",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/tjsgud8240/224522649135",
+              "blog_name": "놀며 배우는 육아여행",
+              "post_id": "ev_45d92ab2eab4",
+              "confidence": 0.9
+            }
+          ]
+        },
+        {
+          "code": "parking.free_minutes",
+          "label": "4시간 무료",
+          "value": 240,
+          "agree": 5,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "4시간 무료 주차에요.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/eduvia365/224522480721",
+              "blog_name": "대학입시전문 코치",
+              "post_id": "ev_c629b39ffe66",
+              "confidence": 0.93
+            },
+            {
+              "quote": "주차 지원 매장 등록 시 최대 4시간 무료",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/tjsgud8240/224522649135",
+              "blog_name": "놀며 배우는 육아여행",
+              "post_id": "ev_45d92ab2eab4",
+              "confidence": 0.92
+            }
+          ]
+        },
+        {
+          "code": "parking.wide_slot",
+          "label": "주차칸 넓음",
+          "value": true,
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "특히 도담동이 워낙 복잡해서 주차 스트레스 받는 경우가 많은데, 여기는 주차장이 넓어서 초보운전인 사람도 문제없이 편하게 주차할 수 있어서 시작부터 완전 합격이었음!",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/8810020/224528042744",
+              "blog_name": "Mrs.baik",
+              "post_id": "ev_c125e08a0d1c",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차장은 상당히 넓습니다.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/eduvia365/224522480721",
+              "blog_name": "대학입시전문 코치",
+              "post_id": "ev_c629b39ffe66",
+              "confidence": 0.9
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "건물 지하주차장을 이용할 수 있어요.",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/eduvia365/224522480721",
+        "blog_name": "대학입시전문 코치"
+      }
+    },
+    {
+      "id": "sejong-dodam-gogimyeongjak",
+      "area_id": "sejong-dodam",
+      "area_name": "세종 도담동",
+      "name": "고기명작 세종도담점",
+      "category": "restaurant",
+      "subcategory": "고깃집",
+      "address_road": "세종특별자치시 보듬3로 8-29",
+      "address_detail": "해피라움6 107~109호",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-gogimyeongjak/",
+      "verified_blogger_count": 6,
+      "verified_post_count": 6,
+      "latest_post_date": "2026-12-25",
+      "filters": [
+        "self",
+        "free"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주차",
+          "value": "self",
+          "agree": 6,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차 : 건물 주차장 이용 가능",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/tjsgud8240/224530093108",
+              "blog_name": "놀며 배우는 육아여행",
+              "post_id": "ev_58d051656b90",
+              "confidence": 0.88
+            },
+            {
+              "quote": "건물 지하에 주차장이 마련되어 있어서",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/doona224/224525247398",
+              "blog_name": "* 행복바이러스 두나왕 *",
+              "post_id": "ev_6ea3c1e69d30",
+              "confidence": 0.9
+            }
+          ]
+        },
+        {
+          "code": "parking.free_minutes",
+          "label": "4시간 무료",
+          "value": 240,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "지하주차장 4시간 무료",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/superstar1125/224526814511",
+              "blog_name": "육아휴직에서 살아남기",
+              "post_id": "ev_72c41f220784",
+              "confidence": 0.9
+            },
+            {
+              "quote": "고기명작 세종 도담점은 건물 지하주차장에 무려 최대 4시간까지 무료 주차 지원을 해주셔서 주차 걱정이 싹 사라졌답니다!",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/gh_98_-/224445577078",
+              "blog_name": "히야 | 맛집•여행•일상 이야기",
+              "post_id": "ev_e86fc5037af9",
+              "confidence": 0.93
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.difficulty",
+          "title": "주차 난이도",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "easy",
+              "label": "주차 쉬움",
+              "count": 5,
+              "quotes": [
+                {
+                  "quote": "어렵지 않게 주차하고 방문할 수 있었어요.",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/doona224/224525247398",
+                  "blog_name": "* 행복바이러스 두나왕 *",
+                  "post_id": "ev_6ea3c1e69d30",
+                  "confidence": 0.83
+                }
+              ]
+            },
+            {
+              "value": "hard",
+              "label": "주차 어려움",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "저희는 건물 지하 주차장에 주차하려고 했는데, 이미 자리가 꽉 차 있어서 주차하지 못했어요.",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/tjsgud8240/224530093108",
+                  "blog_name": "놀며 배우는 육아여행",
+                  "post_id": "ev_58d051656b90",
+                  "confidence": 0.82
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "주차 : 건물 주차장 이용 가능",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/tjsgud8240/224530093108",
+        "blog_name": "놀며 배우는 육아여행"
+      }
+    },
+    {
+      "id": "sejong-dodam-uridae",
+      "area_id": "sejong-dodam",
+      "area_name": "세종 도담동",
+      "name": "우리대 세종직영점",
+      "category": "restaurant",
+      "subcategory": "칼국수·수제비",
+      "address_road": null,
+      "address_detail": "도담동 먹자골목 초입 (도로명 주소 미확인)",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-uridae/",
+      "verified_blogger_count": 4,
+      "verified_post_count": 4,
+      "latest_post_date": "2026-12-10",
+      "filters": [
+        "self",
+        "solo_ok",
+        "single_table"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주차",
+          "value": "self",
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차 : 건물 주차장 무료",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/jinmaggie/224383188747",
+              "blog_name": "먀꿈's Blog",
+              "post_id": "ev_d1b4e8e8d769",
+              "confidence": 0.9
+            },
+            {
+              "quote": "건물 지하 주차 무료",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/pangyocat55/224358473223",
+              "blog_name": "나아가는 블로그",
+              "post_id": "ev_579acd2900cc",
+              "confidence": 0.9
+            }
+          ]
+        },
+        {
+          "code": "solo.single_table",
+          "label": "1인석",
+          "value": true,
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "혼밥할 수 있는 좌석도 있고",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/asiato821/224511119990",
+              "blog_name": "행복한 먹나들이 !",
+              "post_id": "ev_c58bd077f43b",
+              "confidence": 0.82
+            },
+            {
+              "quote": "이렇게 편히 혼밥 할 수 있는 자리도 있습니다-!",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/9heezzang/224448188527",
+              "blog_name": "나는 짱이 될거야",
+              "post_id": "ev_4edfc1f38dab",
+              "confidence": 0.78
+            }
+          ]
+        },
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "혼밥할 수 있는 좌석도 있고",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/asiato821/224511119990",
+              "blog_name": "행복한 먹나들이 !",
+              "post_id": "ev_c58bd077f43b",
+              "confidence": 0.9
+            },
+            {
+              "quote": "이렇게 편히 혼밥 할 수 있는 자리도 있습니다-!",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/9heezzang/224448188527",
+              "blog_name": "나는 짱이 될거야",
+              "post_id": "ev_4edfc1f38dab",
+              "confidence": 0.88
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "주차 : 건물 주차장 무료",
+        "post_month": "2026.08",
+        "source_url": "https://blog.naver.com/jinmaggie/224383188747",
+        "blog_name": "먀꿈's Blog"
+      }
+    },
+    {
+      "id": "sejong-dodam-izakayaoneul",
+      "area_id": "sejong-dodam",
+      "area_name": "세종 도담동",
+      "name": "이자카야 오늘 (도담동)",
+      "category": "restaurant",
+      "subcategory": "이자카야",
+      "address_road": "세종특별자치시 보듬3로 8-13",
+      "address_detail": "1층 108·109호",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-izakayaoneul/",
+      "verified_blogger_count": 4,
+      "verified_post_count": 4,
+      "latest_post_date": "2026-12-06",
+      "filters": [
+        "self",
+        "counter"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주차",
+          "value": "self",
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차: 건물 지하주차장 무료",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/thoreau-/224506457366",
+              "blog_name": "채리피킹",
+              "post_id": "ev_b38425ece154",
+              "confidence": 0.93
+            },
+            {
+              "quote": "건물 지하 주차장 가능",
+              "post_month": "2026.09",
+              "source_url": "https://blog.naver.com/bang_gok_/224427510318",
+              "blog_name": "전국맛집을 방방곡곡 돌아다니는 방슐랭",
+              "post_id": "ev_a50f8d1ef927",
+              "confidence": 0.88
+            }
+          ]
+        },
+        {
+          "code": "solo.counter_seat",
+          "label": "다찌석",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주방 앞쪽에는 다찌석도 있어서 원하는 분위기에 따라 자리를 선택할 수 있습니다.",
+              "post_month": "2026.09",
+              "source_url": "https://blog.naver.com/bang_gok_/224427510318",
+              "blog_name": "전국맛집을 방방곡곡 돌아다니는 방슐랭",
+              "post_id": "ev_a50f8d1ef927",
+              "confidence": 0.9
+            },
+            {
+              "quote": "그리고 다찌로 구성되어있어요.",
+              "post_month": "2025.04",
+              "source_url": "https://blog.naver.com/heeya80977/223846989523",
+              "blog_name": "슈의 힐링푸드로드",
+              "post_id": "ev_36c17ce4214f",
+              "confidence": 0.9
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.difficulty",
+          "title": "주차 난이도",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "easy",
+              "label": "주차 쉬움",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "지하주차장도 시간제한없는 무료로 이용할수있어서 편리해요.",
+                  "post_month": "2025.04",
+                  "source_url": "https://blog.naver.com/heeya80977/223846989523",
+                  "blog_name": "슈의 힐링푸드로드",
+                  "post_id": "ev_36c17ce4214f",
+                  "confidence": 0.72
+                }
+              ]
+            },
+            {
+              "value": "hard",
+              "label": "주차 어려움",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "주차 : 건물 주차 가능 / 협소한 편",
+                  "post_month": "2026.09",
+                  "source_url": "https://blog.naver.com/healthy_foodist/224409235964",
+                  "blog_name": "헬띠 푸디스트 - 푸드 아카이브",
+                  "post_id": "ev_174985bc7a27",
+                  "confidence": 0.82
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "solo.quiet",
+          "title": "조용함",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": true,
+              "label": "조용",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "조용하고 분위기 좋은 술집으로 최고에요.",
+                  "post_month": "2025.04",
+                  "source_url": "https://blog.naver.com/heeya80977/223846989523",
+                  "blog_name": "슈의 힐링푸드로드",
+                  "post_id": "ev_36c17ce4214f",
+                  "confidence": 0.8
+                }
+              ]
+            },
+            {
+              "value": false,
+              "label": "조용하지 않음",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "들어가는 길에는 좀 가게 안이 좀 시끌시끌했다.",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/thoreau-/224506457366",
+                  "blog_name": "채리피킹",
+                  "post_id": "ev_b38425ece154",
+                  "confidence": 0.72
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "주차: 건물 지하주차장 무료",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/thoreau-/224506457366",
+        "blog_name": "채리피킹"
+      }
+    },
+    {
+      "id": "sejong-dodam-yakdolgoljip",
+      "area_id": "sejong-dodam",
+      "area_name": "세종 도담동",
+      "name": "약돌고집",
+      "category": "restaurant",
+      "subcategory": "고깃집",
+      "address_road": "세종특별자치시 보듬3로 8-11",
+      "address_detail": "JM빌딩 1층 104·105호",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-yakdolgoljip/",
+      "verified_blogger_count": 3,
+      "verified_post_count": 3,
+      "latest_post_date": "2026-12-24",
+      "filters": [
+        "self"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주차",
+          "value": "self",
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "지하주차장에 무료주차 가능합니다.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/jasjas33/224529144005",
+              "blog_name": "내가 좋아하는 모든 것",
+              "post_id": "ev_bd3dfac0823e",
+              "confidence": 0.9
+            },
+            {
+              "quote": "주차 공간 건물 지하주차장 주차 비용 없음, 사전등록 없이 이용",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/yokkomilog/224529881068",
+              "blog_name": "요꼬미로그",
+              "post_id": "ev_0f53778e99f2",
+              "confidence": 0.9
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "지하주차장에 무료주차 가능합니다.",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/jasjas33/224529144005",
+        "blog_name": "내가 좋아하는 모든 것"
+      }
+    },
+    {
+      "id": "sejong-dodam-matchandeul",
+      "area_id": "sejong-dodam",
+      "area_name": "세종 도담동",
+      "name": "맛찬들왕소금구이 세종도담점",
+      "category": "restaurant",
+      "subcategory": "고깃집",
+      "address_road": "세종특별자치시 보듬3로 8-23",
+      "address_detail": "1층",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-matchandeul/",
+      "verified_blogger_count": 3,
+      "verified_post_count": 3,
+      "latest_post_date": "2026-12-15",
+      "filters": [
+        "self"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주차",
+          "value": "self",
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "상가 주차장 이용 후 정산",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/kimge1219/224514741733",
+              "blog_name": "젤리콧의 소소한 하루모음zip",
+              "post_id": "ev_a209692988ec",
+              "confidence": 0.85
+            },
+            {
+              "quote": "건물 내 주차장이 있어서",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/swan_0816/224485248125",
+              "blog_name": "수록공간",
+              "post_id": "ev_c2382483c952",
+              "confidence": 0.88
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "상가 주차장 이용 후 정산",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/kimge1219/224514741733",
+        "blog_name": "젤리콧의 소소한 하루모음zip"
+      }
+    },
+    {
+      "id": "sejong-dodam-honma",
+      "area_id": "sejong-dodam",
+      "area_name": "세종 도담동",
+      "name": "혼마",
+      "category": "restaurant",
+      "subcategory": "이자카야·참치",
+      "address_road": "세종특별자치시 보듬3로 8-12",
+      "address_detail": "라온프라이빗 1차 상가",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-honma/",
+      "verified_blogger_count": 3,
+      "verified_post_count": 3,
+      "latest_post_date": "2026-12-03",
+      "filters": [
+        "self"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주차",
+          "value": "self",
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차: 라온프라이빗1차 지하주차장 이용, 주차 지원",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/happylog26/224502129102",
+              "blog_name": "슬기로운 살림•뷰티로그",
+              "post_id": "ev_9e1366b8ce11",
+              "confidence": 0.88
+            },
+            {
+              "quote": "주차는 건물 내 주차장을 이용하시면 되고, 사장님께서 2시간 무료 주차 지원도 해주신답니다.",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/hawbi-/224457925026",
+              "blog_name": "hawbi-님의 블로그",
+              "post_id": "ev_8fede9902caf",
+              "confidence": 0.93
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "주차: 라온프라이빗1차 지하주차장 이용, 주차 지원",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/happylog26/224502129102",
+        "blog_name": "슬기로운 살림•뷰티로그"
+      }
+    },
+    {
+      "id": "sejong-dodam-onggimukbang",
+      "area_id": "sejong-dodam",
+      "area_name": "세종 도담동",
+      "name": "옹기묵방",
+      "category": "restaurant",
+      "subcategory": "고깃집·흑돼지",
+      "address_road": "세종특별자치시 보듬3로 8-29",
+      "address_detail": "해피라움6 1층 102-2·103호 (고기명작과 같은 건물·다른 상호)",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-onggimukbang/",
+      "verified_blogger_count": 2,
+      "verified_post_count": 2,
+      "latest_post_date": "2026-12-06",
+      "filters": [
+        "self"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주차",
+          "value": "self",
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차: 건물 지하주차장 2시간 무료 (주차 등록은 직원분께 말씀)'",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/thoreau-/224506385904",
+              "blog_name": "채리피킹",
+              "post_id": "ev_3acd7f6b45fc",
+              "confidence": 0.92
+            },
+            {
+              "quote": "주차 : 건물 내 지하주차장 이용 가능",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/s0oo97/224494290611",
+              "blog_name": "비정형 기록 모음",
+              "post_id": "ev_dd67186fb851",
+              "confidence": 0.92
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "주차: 건물 지하주차장 2시간 무료 (주차 등록은 직원분께 말씀)'",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/thoreau-/224506385904",
+        "blog_name": "채리피킹"
+      }
+    },
+    {
+      "id": "sejong-dodam-bareungogi",
+      "area_id": "sejong-dodam",
+      "area_name": "세종 도담동",
+      "name": "바른고기연구소",
+      "category": "restaurant",
+      "subcategory": "고깃집",
+      "address_road": "세종특별자치시 보듬3로 8-27",
+      "address_detail": "새한프라자 1층",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-bareungogi/",
+      "verified_blogger_count": 2,
+      "verified_post_count": 2,
+      "latest_post_date": "2026-11-26",
+      "filters": [
+        "self"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주차",
+          "value": "self",
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "건물 지하주차장 무료 주차 가능",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/strangeplayground/224493770347",
+              "blog_name": "숨만 쉬어도 재밌고 싶다",
+              "post_id": "ev_0b25957e9fe7",
+              "confidence": 0.92
+            },
+            {
+              "quote": "주차장 ⭕️(지하 주차장 등록 필요 2시간 무료)",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/yyunzi/224492109968",
+              "blog_name": "윰윰로그",
+              "post_id": "ev_cfdcb02806a1",
+              "confidence": 0.9
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "건물 지하주차장 무료 주차 가능",
+        "post_month": "2026.11",
+        "source_url": "https://blog.naver.com/strangeplayground/224493770347",
+        "blog_name": "숨만 쉬어도 재밌고 싶다"
+      }
+    },
+    {
+      "id": "sejong-dodam-tteudon",
+      "area_id": "sejong-dodam",
+      "area_name": "세종 도담동",
+      "name": "뜨돈 세종도담점",
+      "category": "restaurant",
+      "subcategory": "돈가스",
+      "address_road": "세종특별자치시 보듬4로 9",
+      "address_detail": "카림에비뉴 상가",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dodam-tteudon/",
+      "verified_blogger_count": 2,
+      "verified_post_count": 2,
+      "latest_post_date": "2026-12-02",
+      "filters": [],
+      "tags": [],
+      "disputed": [],
+      "lead_quote": null
+    }
+  ]
+}

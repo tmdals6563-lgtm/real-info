@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tmdals6563-lgtm.github.io/real-info/sitemap.xml
