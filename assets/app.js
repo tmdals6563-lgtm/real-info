@@ -431,6 +431,12 @@
     var parking = p.parking_summary
       ? '<p class="iw-parking">주차: ' + esc(p.parking_summary) + '</p>'
       : '';
+    var media = [];
+    if (p.youtube) media.push('유튜브 ' + p.youtube.video_count);
+    if (p.gov_spend) media.push('업추비 ' + p.gov_spend.count + '건');
+    var mediaLine = media.length
+      ? '<p class="iw-media">' + esc(media.join(' · ')) + '</p>'
+      : '';
     var tags = (p.tags && p.tags.length)
       ? '<p class="iw-tags">' + p.tags.map(esc).join(' · ') + '</p>'
       : (p.parking_summary ? '' : '<p class="iw-tags iw-muted">교차 확인 중</p>');
@@ -442,6 +448,7 @@
       '<p class="iw-title">' + esc(p.name) + '</p>' +
       status +
       parking +
+      mediaLine +
       tags +
       '<p class="iw-link"><a href="' + esc(base + p.url) + '">주차·혼밥 정보 보기 →</a></p>' +
       '</div>';

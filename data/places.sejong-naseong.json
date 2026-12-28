@@ -24,7 +24,9 @@
       "latest_post_date": "20261227",
       "filters": [
         "self",
-        "free"
+        "free",
+        "youtube",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -148,6 +150,23 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 1,
+        "sponsored_hint_count": 0,
+        "total_views": 2177,
+        "latest_published_ym": "2024.05"
+      },
+      "gov_spend": {
+        "count": 1,
+        "first_ym": "2025.04",
+        "latest_ym": "2025.04",
+        "agencies": [
+          {
+            "name": "세종특별자치시의회",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.49158688539917,
       "lng": 127.25867491001027,
@@ -336,6 +355,8 @@
         "restroom": null
       },
       "parking_summary": "무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.4903184220996,
       "lng": 127.25892180120503,
@@ -358,7 +379,9 @@
       "filters": [
         "self",
         "free",
-        "solo_ok"
+        "solo_ok",
+        "youtube",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -526,6 +549,23 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 1,
+        "sponsored_hint_count": 0,
+        "total_views": 310,
+        "latest_published_ym": "2025.09"
+      },
+      "gov_spend": {
+        "count": 1,
+        "first_ym": "2025.10",
+        "latest_ym": "2025.10",
+        "agencies": [
+          {
+            "name": "세종특별자치시의회",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.4913324605123,
       "lng": 127.260881619848,
@@ -547,7 +587,9 @@
       "latest_post_date": "20261224",
       "filters": [
         "self",
-        "free"
+        "free",
+        "youtube",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -671,6 +713,23 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 1,
+        "sponsored_hint_count": 0,
+        "total_views": 64436,
+        "latest_published_ym": "2025.04"
+      },
+      "gov_spend": {
+        "count": 1,
+        "first_ym": "2026.02",
+        "latest_ym": "2026.02",
+        "agencies": [
+          {
+            "name": "세종특별자치시의회",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.49106699852598,
       "lng": 127.25738749080706,
@@ -693,7 +752,9 @@
       "filters": [
         "self",
         "free",
-        "easy"
+        "easy",
+        "youtube",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -842,6 +903,23 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": {
+        "video_count": 2,
+        "sponsored_hint_count": 0,
+        "total_views": 81481,
+        "latest_published_ym": "2024.05"
+      },
+      "gov_spend": {
+        "count": 1,
+        "first_ym": "2025.01",
+        "latest_ym": "2025.01",
+        "agencies": [
+          {
+            "name": "세종특별자치시의회",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.48985405065006,
       "lng": 127.25696496521884,
@@ -1051,6 +1129,8 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.11",
       "lat": 36.4826011049041,
       "lng": 127.260074542239,
@@ -1203,6 +1283,8 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.4834752368316,
       "lng": 127.263765651298,
@@ -1431,6 +1513,8 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.491369979303755,
       "lng": 127.2610324130993,
@@ -1452,7 +1536,8 @@
       "latest_post_date": "20261218",
       "filters": [
         "self",
-        "free"
+        "free",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -1551,6 +1636,18 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": {
+        "count": 1,
+        "first_ym": "2026.11",
+        "latest_ym": "2026.11",
+        "agencies": [
+          {
+            "name": "세종특별자치시의회",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.48921695128858,
       "lng": 127.25986898793667,
@@ -1573,7 +1670,8 @@
       "filters": [
         "self",
         "free",
-        "solo_ok"
+        "solo_ok",
+        "youtube"
       ],
       "tags": [
         {
@@ -1741,6 +1839,13 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 2,
+        "sponsored_hint_count": 0,
+        "total_views": 1437,
+        "latest_published_ym": "2026.05"
+      },
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.48891681464692,
       "lng": 127.25989253783592,
@@ -1762,7 +1867,8 @@
       "latest_post_date": "20261216",
       "filters": [
         "self",
-        "free"
+        "free",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -1861,6 +1967,18 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": {
+        "count": 1,
+        "first_ym": "2025.09",
+        "latest_ym": "2025.09",
+        "agencies": [
+          {
+            "name": "세종특별자치시의회",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.4939324100923,
       "lng": 127.255835559461,
@@ -1882,7 +2000,8 @@
       "latest_post_date": "20261213",
       "filters": [
         "free",
-        "easy"
+        "easy",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -2032,6 +2151,22 @@
         "restroom": null
       },
       "parking_summary": "쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": {
+        "count": 3,
+        "first_ym": "2025.01",
+        "latest_ym": "2026.11",
+        "agencies": [
+          {
+            "name": "세종특별자치시청",
+            "count": 2
+          },
+          {
+            "name": "기획예산처",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.4896586531411,
       "lng": 127.258562475588,
@@ -2055,7 +2190,8 @@
         "self",
         "free",
         "easy",
-        "quiet"
+        "quiet",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -2210,6 +2346,34 @@
         }
       },
       "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": {
+        "count": 24,
+        "first_ym": "2024.12",
+        "latest_ym": "2026.09",
+        "agencies": [
+          {
+            "name": "세종특별자치시청",
+            "count": 11
+          },
+          {
+            "name": "기획예산처",
+            "count": 7
+          },
+          {
+            "name": "세종특별자치시의회",
+            "count": 3
+          },
+          {
+            "name": "행정중심복합도시건설청",
+            "count": 2
+          },
+          {
+            "name": "국토교통부",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.4898164255306,
       "lng": 127.258945799207,
@@ -2357,6 +2521,8 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.09",
       "lat": 36.489173168642075,
       "lng": 127.26052394750556,
@@ -2377,7 +2543,8 @@
       "verified_post_count": 14,
       "latest_post_date": "20261202",
       "filters": [
-        "free"
+        "free",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -2514,6 +2681,22 @@
         }
       },
       "parking_summary": "무료",
+      "youtube": null,
+      "gov_spend": {
+        "count": 4,
+        "first_ym": "2024.07",
+        "latest_ym": "2026.08",
+        "agencies": [
+          {
+            "name": "세종특별자치시의회",
+            "count": 2
+          },
+          {
+            "name": "세종특별자치시청",
+            "count": 2
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.4910820548685,
       "lng": 127.258759167276,
@@ -2536,7 +2719,8 @@
       "filters": [
         "self",
         "free",
-        "solo_ok"
+        "solo_ok",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -2666,6 +2850,18 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": {
+        "count": 10,
+        "first_ym": "2026.01",
+        "latest_ym": "2026.03",
+        "agencies": [
+          {
+            "name": "국토교통부",
+            "count": 10
+          }
+        ]
+      },
       "latest_fact_month": "2026.11",
       "lat": 36.49207061673358,
       "lng": 127.25583724872622,
@@ -2690,7 +2886,8 @@
         "free",
         "easy",
         "quiet",
-        "no_break"
+        "no_break",
+        "youtube"
       ],
       "tags": [
         {
@@ -2839,6 +3036,13 @@
         }
       },
       "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": {
+        "video_count": 1,
+        "sponsored_hint_count": 0,
+        "total_views": 348,
+        "latest_published_ym": "2026.01"
+      },
+      "gov_spend": null,
       "latest_fact_month": "2026.11",
       "lat": 36.4872826929041,
       "lng": 127.265362157296,
@@ -2862,7 +3066,8 @@
         "self",
         "free",
         "easy",
-        "quiet"
+        "quiet",
+        "youtube"
       ],
       "tags": [
         {
@@ -3011,6 +3216,13 @@
         }
       },
       "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": {
+        "video_count": 1,
+        "sponsored_hint_count": 0,
+        "total_views": 145,
+        "latest_published_ym": "2026.07"
+      },
+      "gov_spend": null,
       "latest_fact_month": "2026.10",
       "lat": 36.4834743381693,
       "lng": 127.26376453231208,
@@ -3130,6 +3342,8 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.08",
       "lat": 36.48924126187446,
       "lng": 127.26111678453954,
@@ -3269,6 +3483,8 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.4834752368316,
       "lng": 127.263765651298,
@@ -3291,7 +3507,8 @@
       "filters": [
         "self",
         "free",
-        "easy"
+        "easy",
+        "youtube"
       ],
       "tags": [
         {
@@ -3434,6 +3651,13 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": {
+        "video_count": 2,
+        "sponsored_hint_count": 0,
+        "total_views": 6052,
+        "latest_published_ym": "2025.08"
+      },
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.49179382554281,
       "lng": 127.2621275752141,
@@ -3573,6 +3797,8 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.491716216273595,
       "lng": 127.26094429011266,
@@ -3596,7 +3822,9 @@
         "self",
         "free",
         "easy",
-        "no_break"
+        "no_break",
+        "youtube",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -3726,6 +3954,23 @@
         }
       },
       "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": {
+        "video_count": 2,
+        "sponsored_hint_count": 0,
+        "total_views": 1365,
+        "latest_published_ym": "2026.03"
+      },
+      "gov_spend": {
+        "count": 1,
+        "first_ym": "2024.10",
+        "latest_ym": "2024.10",
+        "agencies": [
+          {
+            "name": "세종특별자치시청",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.48560925386154,
       "lng": 127.26209557886068,
@@ -3748,7 +3993,9 @@
       "filters": [
         "self",
         "free",
-        "counter"
+        "counter",
+        "youtube",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -3857,6 +4104,23 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 6,
+        "sponsored_hint_count": 0,
+        "total_views": 214160,
+        "latest_published_ym": "2026.09"
+      },
+      "gov_spend": {
+        "count": 1,
+        "first_ym": "2024.12",
+        "latest_ym": "2024.12",
+        "agencies": [
+          {
+            "name": "세종특별자치시의회",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.4887414678744,
       "lng": 127.267066827042,
@@ -3880,7 +4144,8 @@
         "self",
         "free",
         "quiet",
-        "no_break"
+        "no_break",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -4048,6 +4313,22 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": {
+        "count": 4,
+        "first_ym": "2025.02",
+        "latest_ym": "2026.10",
+        "agencies": [
+          {
+            "name": "세종특별자치시청",
+            "count": 3
+          },
+          {
+            "name": "행정중심복합도시건설청",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.48876350720428,
       "lng": 127.25994336251759,
@@ -4204,6 +4485,8 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.49170832578881,
       "lng": 127.2579420624371,
@@ -4226,7 +4509,9 @@
       "filters": [
         "self",
         "free",
-        "quiet"
+        "quiet",
+        "youtube",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -4350,6 +4635,27 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 1,
+        "sponsored_hint_count": 0,
+        "total_views": 2169,
+        "latest_published_ym": "2026.03"
+      },
+      "gov_spend": {
+        "count": 4,
+        "first_ym": "2026.06",
+        "latest_ym": "2026.08",
+        "agencies": [
+          {
+            "name": "국토교통부",
+            "count": 2
+          },
+          {
+            "name": "세종특별자치시청",
+            "count": 2
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.49035463599294,
       "lng": 127.25717755036288,
@@ -4527,6 +4833,8 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.49102642987755,
       "lng": 127.25739516893071,
@@ -4728,6 +5036,8 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.49133348875474,
       "lng": 127.26123541257499,
@@ -4752,7 +5062,9 @@
         "free",
         "solo_ok",
         "counter",
-        "single_table"
+        "single_table",
+        "youtube",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -4947,6 +5259,27 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 1,
+        "sponsored_hint_count": 0,
+        "total_views": 2945,
+        "latest_published_ym": "2026.08"
+      },
+      "gov_spend": {
+        "count": 2,
+        "first_ym": "2026.09",
+        "latest_ym": "2026.11",
+        "agencies": [
+          {
+            "name": "기획예산처",
+            "count": 1
+          },
+          {
+            "name": "세종특별자치시청",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.488798268257675,
       "lng": 127.25637222037565,
@@ -4969,7 +5302,8 @@
       "filters": [
         "self",
         "free",
-        "solo_ok"
+        "solo_ok",
+        "youtube"
       ],
       "tags": [
         {
@@ -5124,6 +5458,13 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 1,
+        "sponsored_hint_count": 0,
+        "total_views": 33354,
+        "latest_published_ym": "2025.11"
+      },
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.4901863773593,
       "lng": 127.258309772839,
@@ -5147,7 +5488,8 @@
         "self",
         "free",
         "easy",
-        "quiet"
+        "quiet",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -5296,6 +5638,18 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": {
+        "count": 1,
+        "first_ym": "2026.02",
+        "latest_ym": "2026.02",
+        "agencies": [
+          {
+            "name": "기획예산처",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.49059694182829,
       "lng": 127.25806114222172,
@@ -5317,7 +5671,9 @@
       "latest_post_date": "20261204",
       "filters": [
         "self",
-        "free"
+        "free",
+        "youtube",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -5460,6 +5816,23 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 2,
+        "sponsored_hint_count": 0,
+        "total_views": 3374,
+        "latest_published_ym": "2024.11"
+      },
+      "gov_spend": {
+        "count": 2,
+        "first_ym": "2024.11",
+        "latest_ym": "2025.08",
+        "agencies": [
+          {
+            "name": "행정중심복합도시건설청",
+            "count": 2
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.48231289501658,
       "lng": 127.2612386048455,
@@ -5692,6 +6065,8 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.11",
       "lat": 36.4834743874786,
       "lng": 127.263742213644,
@@ -5715,7 +6090,8 @@
         "self",
         "free",
         "easy",
-        "quiet"
+        "quiet",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -5870,6 +6246,18 @@
         }
       },
       "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": {
+        "count": 1,
+        "first_ym": "2026.02",
+        "latest_ym": "2026.02",
+        "agencies": [
+          {
+            "name": "세종특별자치시의회",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.11",
       "lat": 36.4910820355057,
       "lng": 127.258768095619,
@@ -6107,6 +6495,8 @@
         "restroom": null
       },
       "parking_summary": "무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.11",
       "lat": 36.49048623768393,
       "lng": 127.25716236082538,
@@ -6129,7 +6519,8 @@
       "filters": [
         "self",
         "free",
-        "solo_ok"
+        "solo_ok",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -6272,6 +6663,18 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": {
+        "count": 2,
+        "first_ym": "2025.02",
+        "latest_ym": "2026.02",
+        "agencies": [
+          {
+            "name": "세종특별자치시의회",
+            "count": 2
+          }
+        ]
+      },
       "latest_fact_month": "2026.11",
       "lat": 36.4899119881875,
       "lng": 127.2572609056586,
@@ -6294,7 +6697,8 @@
       "filters": [
         "self",
         "free",
-        "solo_ok"
+        "solo_ok",
+        "youtube"
       ],
       "tags": [
         {
@@ -6449,6 +6853,13 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 3,
+        "sponsored_hint_count": 0,
+        "total_views": 93379,
+        "latest_published_ym": "2026.11"
+      },
+      "gov_spend": null,
       "latest_fact_month": "2026.11",
       "lat": 36.4832830585177,
       "lng": 127.259763242577,
@@ -6664,6 +7075,8 @@
         }
       },
       "parking_summary": "무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.10",
       "lat": 36.48782208393418,
       "lng": 127.2610506412394,
@@ -6685,7 +7098,8 @@
       "latest_post_date": "20261227",
       "filters": [
         "self",
-        "free"
+        "free",
+        "youtube"
       ],
       "tags": [
         {
@@ -6784,6 +7198,13 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 4,
+        "sponsored_hint_count": 0,
+        "total_views": 9107,
+        "latest_published_ym": "2025.05"
+      },
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.48833280954865,
       "lng": 127.26726072620869,
@@ -6807,7 +7228,9 @@
         "self",
         "free",
         "easy",
-        "no_break"
+        "no_break",
+        "youtube",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -6962,6 +7385,27 @@
         }
       },
       "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": {
+        "video_count": 1,
+        "sponsored_hint_count": 0,
+        "total_views": 656,
+        "latest_published_ym": "2026.10"
+      },
+      "gov_spend": {
+        "count": 2,
+        "first_ym": "2025.04",
+        "latest_ym": "2025.12",
+        "agencies": [
+          {
+            "name": "세종특별자치시의회",
+            "count": 1
+          },
+          {
+            "name": "세종특별자치시청",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.49107002892879,
       "lng": 127.25807052393107,
@@ -6983,7 +7427,8 @@
       "latest_post_date": "20261216",
       "filters": [
         "self",
-        "free"
+        "free",
+        "youtube"
       ],
       "tags": [
         {
@@ -7082,6 +7527,13 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 4,
+        "sponsored_hint_count": 2,
+        "total_views": 5199,
+        "latest_published_ym": "2026.11"
+      },
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.49099213796552,
       "lng": 127.26073762420977,
@@ -7222,6 +7674,8 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.49026575412782,
       "lng": 127.25618509759468,
@@ -7348,6 +7802,8 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.489782813986984,
       "lng": 127.2561477942214,
@@ -7370,7 +7826,8 @@
       "filters": [
         "self",
         "free",
-        "quiet"
+        "quiet",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -7494,6 +7951,18 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": {
+        "count": 1,
+        "first_ym": "2025.01",
+        "latest_ym": "2025.01",
+        "agencies": [
+          {
+            "name": "세종특별자치시의회",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.48796046765248,
       "lng": 127.26246285327895,
@@ -7516,7 +7985,8 @@
       "filters": [
         "self",
         "free",
-        "easy"
+        "easy",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -7628,6 +8098,18 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": {
+        "count": 2,
+        "first_ym": "2025.04",
+        "latest_ym": "2026.01",
+        "agencies": [
+          {
+            "name": "세종특별자치시의회",
+            "count": 2
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.4903321226828,
       "lng": 127.26090616623,
@@ -7834,6 +8316,8 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.10",
       "lat": 36.4897963120602,
       "lng": 127.256156766923,
@@ -7855,7 +8339,8 @@
       "latest_post_date": "20261020",
       "filters": [
         "self",
-        "counter"
+        "counter",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -7952,6 +8437,18 @@
         }
       },
       "parking_summary": "자주식",
+      "youtube": null,
+      "gov_spend": {
+        "count": 1,
+        "first_ym": "2025.08",
+        "latest_ym": "2025.08",
+        "agencies": [
+          {
+            "name": "세종특별자치시청",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.10",
       "lat": 36.491405414612174,
       "lng": 127.261311545889,
@@ -7974,7 +8471,9 @@
       "filters": [
         "self",
         "free",
-        "quiet"
+        "quiet",
+        "youtube",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -8117,6 +8616,27 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 1,
+        "sponsored_hint_count": 0,
+        "total_views": 203,
+        "latest_published_ym": "2020.09"
+      },
+      "gov_spend": {
+        "count": 6,
+        "first_ym": "2025.10",
+        "latest_ym": "2026.04",
+        "agencies": [
+          {
+            "name": "세종특별자치시의회",
+            "count": 4
+          },
+          {
+            "name": "세종특별자치시청",
+            "count": 2
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.48329747697347,
       "lng": 127.263462629238,
@@ -8139,7 +8659,8 @@
       "filters": [
         "self",
         "free",
-        "easy"
+        "easy",
+        "youtube"
       ],
       "tags": [
         {
@@ -8251,6 +8772,13 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": {
+        "video_count": 2,
+        "sponsored_hint_count": 0,
+        "total_views": 64588,
+        "latest_published_ym": "2025.04"
+      },
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.49012814468029,
       "lng": 127.25689890833203,
@@ -8272,7 +8800,8 @@
       "latest_post_date": "20261220",
       "filters": [
         "self",
-        "easy"
+        "easy",
+        "youtube"
       ],
       "tags": [
         {
@@ -8409,6 +8938,13 @@
         }
       },
       "parking_summary": "자주식 · 쉬움",
+      "youtube": {
+        "video_count": 2,
+        "sponsored_hint_count": 0,
+        "total_views": 1552,
+        "latest_published_ym": "2026.06"
+      },
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.4909980052877,
       "lng": 127.25762163299,
@@ -8613,6 +9149,8 @@
         }
       },
       "parking_summary": "무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.4910883411162,
       "lng": 127.258769232644,
@@ -8636,7 +9174,8 @@
         "self",
         "free",
         "easy",
-        "no_break"
+        "no_break",
+        "youtube"
       ],
       "tags": [
         {
@@ -8804,6 +9343,13 @@
         }
       },
       "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": {
+        "video_count": 6,
+        "sponsored_hint_count": 0,
+        "total_views": 160243,
+        "latest_published_ym": "2026.06"
+      },
+      "gov_spend": null,
       "latest_fact_month": "2026.09",
       "lat": 36.49296251865433,
       "lng": 127.25595067381444,
@@ -8944,6 +9490,8 @@
         "restroom": null
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.11",
       "lat": 36.488161090843356,
       "lng": 127.26748333808794,
@@ -8968,7 +9516,8 @@
         "free",
         "easy",
         "quiet",
-        "counter"
+        "counter",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -9127,6 +9676,18 @@
         }
       },
       "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": {
+        "count": 6,
+        "first_ym": "2025.03",
+        "latest_ym": "2026.03",
+        "agencies": [
+          {
+            "name": "세종특별자치시의회",
+            "count": 6
+          }
+        ]
+      },
       "latest_fact_month": "2026.09",
       "lat": 36.4823820100286,
       "lng": 127.261363820594,
@@ -9148,7 +9709,8 @@
       "latest_post_date": "20261227",
       "filters": [
         "self",
-        "free"
+        "free",
+        "youtube"
       ],
       "tags": [
         {
@@ -9285,6 +9847,13 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 2,
+        "sponsored_hint_count": 0,
+        "total_views": 537,
+        "latest_published_ym": "2026.11"
+      },
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.4907855477137,
       "lng": 127.260840724129,
@@ -9307,7 +9876,8 @@
       "filters": [
         "self",
         "free",
-        "counter"
+        "counter",
+        "youtube"
       ],
       "tags": [
         {
@@ -9441,6 +10011,13 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 2,
+        "sponsored_hint_count": 0,
+        "total_views": 39150,
+        "latest_published_ym": "2026.03"
+      },
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.491725212921914,
       "lng": 127.26136284284003,
@@ -9462,7 +10039,8 @@
       "latest_post_date": "20261223",
       "filters": [
         "self",
-        "free"
+        "free",
+        "youtube"
       ],
       "tags": [
         {
@@ -9567,6 +10145,13 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 1,
+        "sponsored_hint_count": 0,
+        "total_views": 139553,
+        "latest_published_ym": "2024.05"
+      },
+      "gov_spend": null,
       "latest_fact_month": "2026.11",
       "lat": 36.49214432438432,
       "lng": 127.2559245443071,
@@ -9589,7 +10174,8 @@
       "filters": [
         "self",
         "easy",
-        "solo_ok"
+        "solo_ok",
+        "youtube"
       ],
       "tags": [
         {
@@ -9719,6 +10305,13 @@
         }
       },
       "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": {
+        "video_count": 1,
+        "sponsored_hint_count": 1,
+        "total_views": 816,
+        "latest_published_ym": "2026.09"
+      },
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.4834752368316,
       "lng": 127.263765651298,
@@ -9742,7 +10335,8 @@
         "self",
         "free",
         "solo_ok",
-        "counter"
+        "counter",
+        "youtube"
       ],
       "tags": [
         {
@@ -9901,6 +10495,13 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 2,
+        "sponsored_hint_count": 0,
+        "total_views": 92830,
+        "latest_published_ym": "2026.09"
+      },
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.49172089780334,
       "lng": 127.26127577565589,
@@ -9921,7 +10522,9 @@
       "verified_post_count": 4,
       "latest_post_date": "2026-12-25",
       "filters": [
-        "self"
+        "self",
+        "youtube",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -9995,6 +10598,23 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 4,
+        "sponsored_hint_count": 0,
+        "total_views": 1515,
+        "latest_published_ym": "2026.12"
+      },
+      "gov_spend": {
+        "count": 3,
+        "first_ym": "2023.12",
+        "latest_ym": "2025.10",
+        "agencies": [
+          {
+            "name": "세종특별자치시청",
+            "count": 3
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.490230238998535,
       "lng": 127.26093037738832,
@@ -10017,7 +10637,8 @@
       "filters": [
         "self",
         "counter",
-        "single_table"
+        "single_table",
+        "youtube"
       ],
       "tags": [
         {
@@ -10124,6 +10745,13 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 2,
+        "sponsored_hint_count": 2,
+        "total_views": 833,
+        "latest_published_ym": "2025.07"
+      },
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.4913056163064,
       "lng": 127.260794477603,
@@ -10145,7 +10773,9 @@
       "latest_post_date": "2026-12-25",
       "filters": [
         "self",
-        "no_break"
+        "no_break",
+        "youtube",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -10225,6 +10855,23 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": {
+        "video_count": 1,
+        "sponsored_hint_count": 0,
+        "total_views": 307,
+        "latest_published_ym": "2025.01"
+      },
+      "gov_spend": {
+        "count": 1,
+        "first_ym": "2025.07",
+        "latest_ym": "2025.07",
+        "agencies": [
+          {
+            "name": "세종특별자치시의회",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.4905004376356,
       "lng": 127.257681367599,
@@ -10351,6 +10998,8 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.48885375595389,
       "lng": 127.25988228301256,
@@ -10373,7 +11022,9 @@
       "filters": [
         "self",
         "solo_ok",
-        "counter"
+        "counter",
+        "youtube",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -10495,6 +11146,23 @@
         }
       },
       "parking_summary": "자주식",
+      "youtube": {
+        "video_count": 1,
+        "sponsored_hint_count": 1,
+        "total_views": 210,
+        "latest_published_ym": "2025.08"
+      },
+      "gov_spend": {
+        "count": 1,
+        "first_ym": "2026.06",
+        "latest_ym": "2026.06",
+        "agencies": [
+          {
+            "name": "행정중심복합도시건설청",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.4900929439966,
       "lng": 127.257760372507,
@@ -10600,6 +11268,8 @@
         }
       },
       "parking_summary": "자주식",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.4878866737265,
       "lng": 127.26118477856596,
@@ -10623,7 +11293,9 @@
         "self",
         "easy",
         "counter",
-        "no_break"
+        "no_break",
+        "youtube",
+        "gov_spend"
       ],
       "tags": [
         {
@@ -10751,6 +11423,23 @@
         }
       },
       "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": {
+        "video_count": 1,
+        "sponsored_hint_count": 0,
+        "total_views": 441,
+        "latest_published_ym": "2025.09"
+      },
+      "gov_spend": {
+        "count": 1,
+        "first_ym": "2024.12",
+        "latest_ym": "2024.12",
+        "agencies": [
+          {
+            "name": "세종특별자치시청",
+            "count": 1
+          }
+        ]
+      },
       "latest_fact_month": "2026.12",
       "lat": 36.49159821795765,
       "lng": 127.25885128491713,
@@ -10878,6 +11567,8 @@
         }
       },
       "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
       "latest_fact_month": "2026.12",
       "lat": 36.49051485604501,
       "lng": 127.25768141535723,
