@@ -294,7 +294,13 @@
       listCards.sort(function (a, b) {
         return defaultOrder[a.getAttribute('data-place-id')] - defaultOrder[b.getAttribute('data-place-id')];
       });
-      listCards.forEach(function (card) { list.appendChild(card); });
+      var needsReorder = listCards.length !== list.children.length;
+      if (!needsReorder) {
+        for (var i = 0; i < listCards.length; i++) {
+          if (list.children[i] !== listCards[i]) { needsReorder = true; break; }
+        }
+      }
+      if (needsReorder) listCards.forEach(function (card) { list.appendChild(card); });
     });
   }
 
@@ -881,6 +887,7 @@
       btn.classList.toggle('is-active', isSel);
       btn.setAttribute('aria-pressed', isSel ? 'true' : 'false');
       btn.disabled = !isSel && count === 0;
+      if (id !== 'all') btn.hidden = !isSel && count === 0;
     });
 
     if (detailCountEl) {
