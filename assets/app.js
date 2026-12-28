@@ -215,9 +215,12 @@
   }
 
   function infoHtml(p) {
+    var parking = p.parking_summary
+      ? '<p class="iw-parking">주차: ' + esc(p.parking_summary) + '</p>'
+      : '';
     var tags = (p.tags && p.tags.length)
       ? '<p class="iw-tags">' + p.tags.map(esc).join(' · ') + '</p>'
-      : '<p class="iw-tags iw-muted">교차 확인 중</p>';
+      : (p.parking_summary ? '' : '<p class="iw-tags iw-muted">교차 확인 중</p>');
     var slot = statusSlots[p.id];
     var status = slot && slot.textContent
       ? '<p class="iw-status" data-status="' + esc(slot.getAttribute('data-status') || '') + '">' + esc(slot.textContent) + '</p>'
@@ -225,6 +228,7 @@
     return '<div class="iw">' +
       '<p class="iw-title">' + esc(p.name) + '</p>' +
       status +
+      parking +
       tags +
       '<p class="iw-link"><a href="' + esc(base + p.url) + '">주차·혼밥 정보 보기 →</a></p>' +
       '</div>';

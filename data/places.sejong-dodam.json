@@ -146,6 +146,7 @@
           "blog_name": "요리조리 휘우네 일상"
         }
       },
+      "parking_summary": "자주식 · 무료",
       "latest_fact_month": "2026.12",
       "lat": 36.51426052319902,
       "lng": 127.2584098504907,
@@ -302,6 +303,7 @@
           "blog_name": "꼬요아카이브"
         }
       },
+      "parking_summary": "자주식 · 무료",
       "latest_fact_month": "2026.12",
       "lat": 36.51500775280653,
       "lng": 127.25791330645434,
@@ -455,6 +457,7 @@
         },
         "restroom": null
       },
+      "parking_summary": "자주식 · 무료",
       "latest_fact_month": "2026.10",
       "lat": 36.512853571831,
       "lng": 127.25894102759,
@@ -657,6 +660,7 @@
           "blog_name": "채리피킹"
         }
       },
+      "parking_summary": "자주식 · 무료",
       "latest_fact_month": "2026.12",
       "lat": 36.51346989377982,
       "lng": 127.25814040903363,
@@ -754,6 +758,7 @@
           "blog_name": "요꼬미로그"
         }
       },
+      "parking_summary": "자주식 · 무료",
       "latest_fact_month": "2026.12",
       "lat": 36.51320113689999,
       "lng": 127.2582388732865,
@@ -846,6 +851,7 @@
           "blog_name": "잘 먹고 잘 노는 단란한 일상"
         }
       },
+      "parking_summary": "자주식 · 무료",
       "latest_fact_month": "2026.12",
       "lat": 36.5143660951707,
       "lng": 127.257930155831,
@@ -938,6 +944,7 @@
           "blog_name": "yullkoo"
         }
       },
+      "parking_summary": "자주식 · 무료",
       "latest_fact_month": "2026.12",
       "lat": 36.5134266970215,
       "lng": 127.258778830199,
@@ -1036,6 +1043,7 @@
           "blog_name": "오디러니 루트 | Ordinary Route"
         }
       },
+      "parking_summary": "자주식 · 무료",
       "latest_fact_month": "2026.12",
       "lat": 36.5151197242542,
       "lng": 127.257807620383,
@@ -1134,6 +1142,7 @@
           "blog_name": "위버로그 (WeberLog)"
         }
       },
+      "parking_summary": "자주식",
       "latest_fact_month": "2026.12",
       "lat": 36.5146239374779,
       "lng": 127.257836453324,
@@ -1193,6 +1202,7 @@
         },
         "restroom": null
       },
+      "parking_summary": "무료",
       "latest_fact_month": "2026.12",
       "lat": 36.514271859636594,
       "lng": 127.25941463363951,
