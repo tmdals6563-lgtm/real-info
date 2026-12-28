@@ -50,7 +50,13 @@
   var bookmarkOnly = false;
 
   var browse = document.getElementById('browse');
-  var viewBtns = Array.prototype.slice.call(document.querySelectorAll('.view-btn[data-view]'));
+  var viewToggle = document.getElementById('view-toggle');
+  var categoryButtons = Array.prototype.slice.call(document.querySelectorAll('.cchip[data-category]'));
+  var quickOpenBtn = document.getElementById('quick-open');
+  var quickParkingBtn = document.getElementById('quick-parking');
+  var quickSoloBtn = document.getElementById('quick-solo');
+  var quickLowBtn = document.getElementById('quick-low-exclude');
+  var lowCountEl = document.getElementById('low-count');
 
   var mapPanel = document.getElementById('map-panel');
   var mapEl = document.getElementById('places-map');
@@ -85,6 +91,10 @@
 
   var selected = [];
   var query = '';
+  var category = 'all'; /* all | restaurant | cafe */
+  var quickParking = false;
+  var quickSolo = false;
+  var excludeLow = false;
   var visitMode = 'all'; /* all | now | +1h | +2h | +3h | custom */
   var visitCustom = null; /* {weekday, minute, week:null, date:null, dayKo, hhmm} */
   var placeStatus = {};
@@ -121,6 +131,8 @@
         searchInput.value = q;
         if (searchClear) searchClear.hidden = false;
       }
+      var cat = params.get('category');
+      if (cat === 'restaurant' || cat === 'cafe') category = cat;
       var v = params.get('visit');
       if (v) {
         if (v === 'now' || v === '+1h' || v === '+2h' || v === '+3h') {
@@ -147,6 +159,7 @@
     } catch (e) { /* noop */ }
     syncVisitButtons();
     syncIndustryButtons();
+    syncCategoryButtons();
   }
 
   function visitParam() {
@@ -171,6 +184,8 @@
       var v = visitParam();
       if (v) url.searchParams.set('visit', v);
       else url.searchParams.delete('visit');
+      if (category !== 'all') url.searchParams.set('category', category);
+      else url.searchParams.delete('category');
       window.history.replaceState(null, '', url.toString());
     } catch (e) { /* noop */ }
   }
@@ -189,6 +204,35 @@
       btn.classList.toggle('is-active', on);
       btn.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
+  }
+
+  function syncCategoryButtons() {
+    categoryButtons.forEach(function (btn) {
+      var id = btn.getAttribute('data-category');
+      var on = id === category;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  function syncQuickButtons() {
+    if (quickOpenBtn) {
+      var on = visitMode === 'now';
+      quickOpenBtn.classList.toggle('is-active', on);
+      quickOpenBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+    if (quickParkingBtn) {
+      quickParkingBtn.classList.toggle('is-active', quickParking);
+      quickParkingBtn.setAttribute('aria-pressed', quickParking ? 'true' : 'false');
+    }
+    if (quickSoloBtn) {
+      quickSoloBtn.classList.toggle('is-active', quickSolo);
+      quickSoloBtn.setAttribute('aria-pressed', quickSolo ? 'true' : 'false');
+    }
+    if (quickLowBtn) {
+      quickLowBtn.classList.toggle('is-active', excludeLow);
+      quickLowBtn.setAttribute('aria-pressed', excludeLow ? 'true' : 'false');
+    }
   }
 
   function refreshBookmarks() {
@@ -613,24 +657,26 @@
   function setView(view) {
     var isMap = view === 'map';
     if (browse) browse.classList.toggle('show-map', isMap);
-    viewBtns.forEach(function (b) {
-      var on = b.getAttribute('data-view') === view;
-      b.classList.toggle('is-active', on);
-      b.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
+    if (viewToggle) {
+      viewToggle.setAttribute('aria-expanded', isMap ? 'true' : 'false');
+      viewToggle.textContent = isMap ? '목록 보기' : '지도 보기';
+      viewToggle.setAttribute('aria-label', isMap ? '목록 보기' : '지도 보기');
+    }
     if (isMap) {
-      relayoutMap();
+      if (!mapApi) initMap();
+      else relayoutMap();
       if (mapPanel) {
         try { mapPanel.scrollIntoView({ block: 'nearest' }); } catch (e) { /* noop */ }
       }
     }
   }
 
-  viewBtns.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      setView(btn.getAttribute('data-view'));
+  if (viewToggle) {
+    viewToggle.addEventListener('click', function () {
+      var open = !(browse && browse.classList.contains('show-map'));
+      setView(open ? 'map' : 'list');
     });
-  });
+  }
 
   /* ---------------- 스마트 검색 (불용어·조사·동의어·동네 축약·AND 토큰) ---------------- */
 
@@ -820,7 +866,17 @@
     var visitActive = visitMode !== 'all';
     var cur = currentContext();
     var industryActive = industry !== 'all';
-    var anyPredicate = selected.length > 0 || searchActive || visitActive || industryActive || bookmarkOnly;
+    var categoryActive = category !== 'all';
+    var anyPredicate = selected.length > 0 || searchActive || visitActive || industryActive || bookmarkOnly ||
+      categoryActive || quickParking || quickSolo || excludeLow;
+
+    function passesQuick(p) {
+      if (categoryActive && p.category !== category) return false;
+      if (quickParking && p.filters.indexOf('parking_ok') === -1) return false;
+      if (quickSolo && p.filters.indexOf('solo_avail') === -1) return false;
+      if (excludeLow && p.confidence === 'low') return false;
+      return true;
+    }
 
     /* 1) 모든 장소의 상태 배지 갱신 (선택 시각 또는 지금 기준) */
     places.forEach(function (p) {
@@ -842,9 +898,10 @@
     cards.forEach(function (card) {
       var place = placeById[card.getAttribute('data-place-id')];
       if (!place) return;
-      var isConfirmed = card.getAttribute('data-confirmed') === 'true';
+      var isLow = card.getAttribute('data-confidence') === 'low';
       var show = true;
       if (industryActive && place.industry !== industry) show = false;
+      if (show && !passesQuick(place)) show = false;
       if (show && bookmarkOnly && !isBookmarked(place.id)) show = false;
       if (show && selected.length) show = matches(place, byGroup, null);
       if (show && searchActive) show = searchMatches(place, searchPlan);
@@ -852,7 +909,7 @@
       if (show) {
         visible[place.id] = true;
         visibleCount += 1;
-        if (!isConfirmed) visibleUnconfirmed += 1;
+        if (isLow) visibleUnconfirmed += 1;
       }
       card.hidden = !show;
     });
@@ -867,6 +924,7 @@
         count = places.filter(function (p) {
           if (!p.confirmed || p.filters.indexOf(id) === -1) return false;
           if (industryActive && p.industry !== industry) return false;
+          if (!passesQuick(p)) return false;
           if (bookmarkOnly && !isBookmarked(p.id)) return false;
           if (!matches(p, byGroup, grp)) return false;
           if (searchActive && !searchMatches(p, searchPlan)) return false;
@@ -886,6 +944,7 @@
       var isSel = id === industry;
       var count = places.filter(function (p) {
         if (id !== 'all' && p.industry !== id) return false;
+        if (!passesQuick(p)) return false;
         if (!matches(p, byGroup, null)) return false;
         if (searchActive && !searchMatches(p, searchPlan)) return false;
         if (visitActive && !(RH && RH.isOpenState(placeStatus[p.id]))) return false;
@@ -900,14 +959,39 @@
       if (id !== 'all') btn.hidden = !isSel && count === 0;
     });
 
+    /* 3c) 분야 칩 건수 (전체/맛집/카페) */
+    categoryButtons.forEach(function (btn) {
+      var id = btn.getAttribute('data-category');
+      var isSel = id === category;
+      var count = places.filter(function (p) {
+        if (id !== 'all' && p.category !== id) return false;
+        if (industryActive && p.industry !== industry) return false;
+        if (quickParking && p.filters.indexOf('parking_ok') === -1) return false;
+        if (quickSolo && p.filters.indexOf('solo_avail') === -1) return false;
+        if (excludeLow && p.confidence === 'low') return false;
+        if (bookmarkOnly && !isBookmarked(p.id)) return false;
+        if (!matches(p, byGroup, null)) return false;
+        if (searchActive && !searchMatches(p, searchPlan)) return false;
+        if (visitActive && !(RH && RH.isOpenState(placeStatus[p.id]))) return false;
+        return true;
+      }).length;
+      var countEl = btn.querySelector('.chip-count');
+      if (countEl) countEl.textContent = String(count);
+      btn.classList.toggle('is-active', isSel);
+      btn.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+      btn.disabled = !isSel && count === 0;
+    });
+
     if (detailCountEl) {
       detailCountEl.textContent = String(selected.length);
       detailCountEl.hidden = selected.length === 0;
     }
 
     if (unconfirmedSection) {
-      unconfirmedSection.hidden = anyPredicate ? (visibleUnconfirmed === 0) : false;
+      unconfirmedSection.hidden = excludeLow ? true : (anyPredicate ? visibleUnconfirmed === 0 : false);
     }
+    if (lowCountEl) lowCountEl.textContent = String(visibleUnconfirmed);
+    syncQuickButtons();
 
     if (resultCount) {
       if (!anyPredicate) {
@@ -958,6 +1042,41 @@
     });
   });
 
+  categoryButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (btn.disabled) return;
+      category = btn.getAttribute('data-category') || 'all';
+      syncCategoryButtons();
+      apply();
+      writeToUrl();
+    });
+  });
+
+  if (quickOpenBtn) {
+    quickOpenBtn.addEventListener('click', function () {
+      if (visitMode === 'now') setVisit('all', null);
+      else setVisit('now', null);
+    });
+  }
+  if (quickParkingBtn) {
+    quickParkingBtn.addEventListener('click', function () {
+      quickParking = !quickParking;
+      apply();
+    });
+  }
+  if (quickSoloBtn) {
+    quickSoloBtn.addEventListener('click', function () {
+      quickSolo = !quickSolo;
+      apply();
+    });
+  }
+  if (quickLowBtn) {
+    quickLowBtn.addEventListener('click', function () {
+      excludeLow = !excludeLow;
+      apply();
+    });
+  }
+
   if (savedFilterBtn) {
     savedFilterBtn.addEventListener('click', function () {
       if (savedFilterBtn.disabled) return;
@@ -999,6 +1118,10 @@
     resetBtn.addEventListener('click', function () {
       selected = [];
       industry = 'all';
+      category = 'all';
+      quickParking = false;
+      quickSolo = false;
+      excludeLow = false;
       bookmarkOnly = false;
       query = '';
       if (searchInput) searchInput.value = '';
@@ -1008,6 +1131,8 @@
       setDetailOpen(false);
       syncVisitButtons();
       syncIndustryButtons();
+      syncCategoryButtons();
+      syncQuickButtons();
       syncBookmarkUi();
       apply();
       writeToUrl();
@@ -1108,7 +1233,8 @@
   refreshBookmarks();
   readFromUrl();
   syncBookmarkUi();
+  syncCategoryButtons();
   setDetailOpen(selected.length > 0);
   apply();
-  initMap();
+  /* M16: 지도는 '지도 보기' 버튼을 처음 눌렀을 때 초기화한다(목록 우선 기본 보기). */
 })();

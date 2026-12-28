@@ -539,7 +539,7 @@
     ev.preventDefault();
     var username = usernameInput ? String(usernameInput.value || '').trim() : '';
     var password = passwordInput ? String(passwordInput.value || '') : '';
-    if (!username || !password) {
+    if (!username || password.trim() === '') {
       showLoginError('아이디와 비밀번호를 입력해 주세요.');
       if (!username && usernameInput) usernameInput.focus();
       else if (passwordInput) passwordInput.focus();
