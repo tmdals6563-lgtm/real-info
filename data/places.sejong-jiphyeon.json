@@ -3,13 +3,17 @@
     "id": "sejong-jiphyeon",
     "name": "세종 집현동",
     "short_name": "집현동",
-    "city": "세종특별자치시"
+    "city": "세종특별자치시",
+    "city_id": "sejong",
+    "city_name": "세종"
   },
   "updated_at": "2026-12-29T20:15:00+09:00",
   "count": 14,
   "places": [
     {
       "id": "sejong-jiphyeon-untan",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jiphyeon",
       "area_name": "세종 집현동",
       "area_short": "집현동",
@@ -245,6 +249,8 @@
     },
     {
       "id": "sejong-jiphyeon-seoriseorimyeolchiguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jiphyeon",
       "area_name": "세종 집현동",
       "area_short": "집현동",
@@ -380,6 +386,8 @@
     },
     {
       "id": "sejong-jiphyeon-inbeiji",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jiphyeon",
       "area_name": "세종 집현동",
       "area_short": "집현동",
@@ -591,6 +599,8 @@
     },
     {
       "id": "sejong-jiphyeon-peuromdeohui",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jiphyeon",
       "area_name": "세종 집현동",
       "area_short": "집현동",
@@ -725,6 +735,8 @@
     },
     {
       "id": "sejong-jiphyeon-heungdosikdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jiphyeon",
       "area_name": "세종 집현동",
       "area_short": "집현동",
@@ -1021,6 +1033,8 @@
     },
     {
       "id": "sejong-jiphyeon-samdongsoba",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jiphyeon",
       "area_name": "세종 집현동",
       "area_short": "집현동",
@@ -1182,6 +1196,8 @@
     },
     {
       "id": "sejong-jiphyeon-heungdosyabeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jiphyeon",
       "area_name": "세종 집현동",
       "area_short": "집현동",
@@ -1412,6 +1428,8 @@
     },
     {
       "id": "sejong-jiphyeon-dijion",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jiphyeon",
       "area_name": "세종 집현동",
       "area_short": "집현동",
@@ -1560,6 +1578,8 @@
     },
     {
       "id": "sejong-jiphyeon-mitaeri",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jiphyeon",
       "area_name": "세종 집현동",
       "area_short": "집현동",
@@ -1719,6 +1739,8 @@
     },
     {
       "id": "sejong-jiphyeon-kapeharin",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jiphyeon",
       "area_name": "세종 집현동",
       "area_short": "집현동",
@@ -1847,6 +1869,8 @@
     },
     {
       "id": "sejong-jiphyeon-gilrimseong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jiphyeon",
       "area_name": "세종 집현동",
       "area_short": "집현동",
@@ -2039,6 +2063,8 @@
     },
     {
       "id": "sejong-jiphyeon-jjajangnara",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jiphyeon",
       "area_name": "세종 집현동",
       "area_short": "집현동",
@@ -2161,6 +2187,8 @@
     },
     {
       "id": "sejong-jiphyeon-beulrupoteu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jiphyeon",
       "area_name": "세종 집현동",
       "area_short": "집현동",
@@ -2315,6 +2343,8 @@
     },
     {
       "id": "sejong-jiphyeon-sejonghansikdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jiphyeon",
       "area_name": "세종 집현동",
       "area_short": "집현동",

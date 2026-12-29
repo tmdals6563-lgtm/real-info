@@ -94,5 +94,27 @@
       render();
     });
   }
+
+  /* M24: 홈 도시 탭(전체 · 세종 · 서울) — 고른 도시의 지역 칩 묶음만 보여 준다 */
+  var cityTabs = document.querySelectorAll ? Array.prototype.slice.call(document.querySelectorAll('.city-tab[data-home-city]')) : [];
+  var cityGroups = document.querySelectorAll ? Array.prototype.slice.call(document.querySelectorAll('.home-area-group[data-home-city-group]')) : [];
+  function applyHomeCity(city) {
+    cityTabs.forEach(function (tab) {
+      var on = tab.getAttribute('data-home-city') === city;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    cityGroups.forEach(function (group) {
+      var gid = group.getAttribute('data-home-city-group');
+      group.hidden = city !== 'all' && gid !== city;
+    });
+  }
+  cityTabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      applyHomeCity(tab.getAttribute('data-home-city') || 'all');
+    });
+  });
+  applyHomeCity('all');
+
   render();
 })();

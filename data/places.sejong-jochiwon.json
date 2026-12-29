@@ -3,13 +3,17 @@
     "id": "sejong-jochiwon",
     "name": "세종 조치원읍",
     "short_name": "조치원읍",
-    "city": "세종특별자치시"
+    "city": "세종특별자치시",
+    "city_id": "sejong",
+    "city_name": "세종"
   },
   "updated_at": "2026-12-29T20:15:00+09:00",
   "count": 131,
   "places": [
     {
       "id": "sejong-jochiwon-kuroten",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -332,6 +336,8 @@
     },
     {
       "id": "sejong-jochiwon-yangpyeongkalguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -557,6 +563,8 @@
     },
     {
       "id": "sejong-jochiwon-sangri89",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -743,6 +751,8 @@
     },
     {
       "id": "sejong-jochiwon-katijipija",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -951,6 +961,8 @@
     },
     {
       "id": "sejong-jochiwon-donseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -1232,6 +1244,8 @@
     },
     {
       "id": "sejong-jochiwon-ihwasujeontongyukgaejang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -1463,6 +1477,8 @@
     },
     {
       "id": "sejong-jochiwon-pongdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -1655,6 +1671,8 @@
     },
     {
       "id": "sejong-jochiwon-mosiul",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -1876,6 +1894,8 @@
     },
     {
       "id": "sejong-jochiwon-seusiaeyong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -2293,6 +2313,8 @@
     },
     {
       "id": "sejong-jochiwon-seopsaengjeongsik",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -2516,6 +2538,8 @@
     },
     {
       "id": "sejong-jochiwon-bakhyegyeongyedamchueomyeongga",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -2650,6 +2674,8 @@
     },
     {
       "id": "sejong-jochiwon-suguregukbap",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -2921,6 +2947,8 @@
     },
     {
       "id": "sejong-jochiwon-2005jindongaseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -3156,6 +3184,8 @@
     },
     {
       "id": "sejong-jochiwon-sanibangatgan",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -3353,6 +3383,8 @@
     },
     {
       "id": "sejong-jochiwon-geudaerangdalkgalbi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -3493,6 +3525,8 @@
     },
     {
       "id": "sejong-jochiwon-bugangjinseongminsokchon",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -3699,6 +3733,8 @@
     },
     {
       "id": "sejong-jochiwon-gwacheonsikdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -3876,6 +3912,8 @@
     },
     {
       "id": "sejong-jochiwon-silbibanjeom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -4106,6 +4144,8 @@
     },
     {
       "id": "sejong-jochiwon-gwangjinjjajang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -4427,6 +4467,8 @@
     },
     {
       "id": "sejong-jochiwon-jejuolraegogiguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -4611,6 +4653,8 @@
     },
     {
       "id": "sejong-jochiwon-kapeseopgol",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -4846,6 +4890,8 @@
     },
     {
       "id": "sejong-jochiwon-sejonghanutaun",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -5000,6 +5046,8 @@
     },
     {
       "id": "sejong-jochiwon-geobujang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -5226,6 +5274,8 @@
     },
     {
       "id": "sejong-jochiwon-deokyundang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -5512,6 +5562,8 @@
     },
     {
       "id": "sejong-jochiwon-sinbimyeonok",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -5743,6 +5795,8 @@
     },
     {
       "id": "sejong-jochiwon-jangwongapkalguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -5921,6 +5975,8 @@
     },
     {
       "id": "sejong-jochiwon-badahyang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -6093,6 +6149,8 @@
     },
     {
       "id": "sejong-jochiwon-haengbokgil19",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -6276,6 +6334,8 @@
     },
     {
       "id": "sejong-jochiwon-hwanggeumkodari",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -6454,6 +6514,8 @@
     },
     {
       "id": "sejong-jochiwon-sotda",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -6714,6 +6776,8 @@
     },
     {
       "id": "sejong-jochiwon-songseonsaenguisundubugojip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -6925,6 +6989,8 @@
     },
     {
       "id": "sejong-jochiwon-eobanraunji",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -7168,6 +7234,8 @@
     },
     {
       "id": "sejong-jochiwon-chodamgol",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -7334,6 +7402,8 @@
     },
     {
       "id": "sejong-jochiwon-1972songeunjeongboribap",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -7585,6 +7655,8 @@
     },
     {
       "id": "sejong-jochiwon-ppasyoaepsaep",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -7773,6 +7845,8 @@
     },
     {
       "id": "sejong-jochiwon-modiseuteuimpaekteu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -8008,6 +8082,8 @@
     },
     {
       "id": "sejong-jochiwon-myeongpumsundubu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -8256,6 +8332,8 @@
     },
     {
       "id": "sejong-jochiwon-buttumak",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -8447,6 +8525,8 @@
     },
     {
       "id": "sejong-jochiwon-gohyangsundae",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -8673,6 +8753,8 @@
     },
     {
       "id": "sejong-jochiwon-sejonggamjatang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -8826,6 +8908,8 @@
     },
     {
       "id": "sejong-jochiwon-myeongjangbokjip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -8998,6 +9082,8 @@
     },
     {
       "id": "sejong-jochiwon-uboseolreongtang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -9125,6 +9211,8 @@
     },
     {
       "id": "sejong-jochiwon-ibadom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -9361,6 +9449,8 @@
     },
     {
       "id": "sejong-jochiwon-mubongritojongsundaeguk",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -9528,6 +9618,8 @@
     },
     {
       "id": "sejong-jochiwon-sejongtapmakguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -9747,6 +9839,8 @@
     },
     {
       "id": "sejong-jochiwon-seongssinewelbingboribap",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -9888,6 +9982,8 @@
     },
     {
       "id": "sejong-jochiwon-roheuttu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -10093,6 +10189,8 @@
     },
     {
       "id": "sejong-jochiwon-sariwonmyeonok",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -10323,6 +10421,8 @@
     },
     {
       "id": "sejong-jochiwon-keonekteuwit-jochiwonjeongsujang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -10531,6 +10631,8 @@
     },
     {
       "id": "sejong-jochiwon-meokgeorisikdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -10685,6 +10787,8 @@
     },
     {
       "id": "sejong-jochiwon-geosongsikdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -10895,6 +10999,8 @@
     },
     {
       "id": "sejong-jochiwon-urimkalguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -11074,6 +11180,8 @@
     },
     {
       "id": "sejong-jochiwon-sombeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -11272,6 +11380,8 @@
     },
     {
       "id": "sejong-jochiwon-boknurungjisamgyetang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -11457,6 +11567,8 @@
     },
     {
       "id": "sejong-jochiwon-cheongchunbangatgan",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -11622,6 +11734,8 @@
     },
     {
       "id": "sejong-jochiwon-yongbanjeom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -11755,6 +11869,8 @@
     },
     {
       "id": "sejong-jochiwon-insaengagujjim",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -11954,6 +12070,8 @@
     },
     {
       "id": "sejong-jochiwon-chobapbaljeonso12g",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -12230,6 +12348,8 @@
     },
     {
       "id": "sejong-jochiwon-goginaengmyeoneulhwaok",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -12409,6 +12529,8 @@
     },
     {
       "id": "sejong-jochiwon-seokgijeongbudaejjigae",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -12651,6 +12773,8 @@
     },
     {
       "id": "sejong-jochiwon-mininemukeunjijjim",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -12812,6 +12936,8 @@
     },
     {
       "id": "sejong-jochiwon-answepeugogihaemuljjamppong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -12945,6 +13071,8 @@
     },
     {
       "id": "sejong-jochiwon-chakhannakji",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -13123,6 +13251,8 @@
     },
     {
       "id": "sejong-jochiwon-hwangbausutbulgalbi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -13289,6 +13419,8 @@
     },
     {
       "id": "sejong-jochiwon-eondeorou",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -13489,6 +13621,8 @@
     },
     {
       "id": "sejong-jochiwon-kapehwigehodudang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -13661,6 +13795,8 @@
     },
     {
       "id": "sejong-jochiwon-cheongjubongasomunnanwanggalbitang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -13789,6 +13925,8 @@
     },
     {
       "id": "sejong-jochiwon-jagaldondon",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -13910,6 +14048,8 @@
     },
     {
       "id": "sejong-jochiwon-mogwanamugol-makguksuiyagi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -14150,6 +14290,8 @@
     },
     {
       "id": "sejong-jochiwon-jangchungdongwangjokbal",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -14323,6 +14465,8 @@
     },
     {
       "id": "sejong-jochiwon-gittongchanguijip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -14495,6 +14639,8 @@
     },
     {
       "id": "sejong-jochiwon-polbana",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -14688,6 +14834,8 @@
     },
     {
       "id": "sejong-jochiwon-someokbang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -14847,6 +14995,8 @@
     },
     {
       "id": "sejong-jochiwon-hanmaeumjeongyuksikdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -14969,6 +15119,8 @@
     },
     {
       "id": "sejong-jochiwon-pulrisyeoseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -15108,6 +15260,8 @@
     },
     {
       "id": "sejong-jochiwon-dodohanamtwaeji",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -15278,6 +15432,8 @@
     },
     {
       "id": "sejong-jochiwon-anteobanjeom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -15466,6 +15622,8 @@
     },
     {
       "id": "sejong-jochiwon-deodeoksotttukkeongsamgyeopsal",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -15650,6 +15808,8 @@
     },
     {
       "id": "sejong-jochiwon-atojeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -15849,6 +16009,8 @@
     },
     {
       "id": "sejong-jochiwon-beikeoriaen",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -15958,6 +16120,8 @@
     },
     {
       "id": "sejong-jochiwon-onpat",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -16067,6 +16231,8 @@
     },
     {
       "id": "sejong-jochiwon-haengbokmujigae",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -16171,6 +16337,8 @@
     },
     {
       "id": "sejong-jochiwon-matsaemsikdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -16310,6 +16478,8 @@
     },
     {
       "id": "sejong-jochiwon-yuram-keopiroseuteoseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -16505,6 +16675,8 @@
     },
     {
       "id": "sejong-jochiwon-donggeuramijeukseoktteokboki",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -16647,6 +16819,8 @@
     },
     {
       "id": "sejong-jochiwon-bongajangsuchon",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -16801,6 +16975,8 @@
     },
     {
       "id": "sejong-jochiwon-sinangolbunsik",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -16991,6 +17167,8 @@
     },
     {
       "id": "sejong-jochiwon-mongmareutteu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -17210,6 +17388,8 @@
     },
     {
       "id": "sejong-jochiwon-hwayangyeonhwa",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -17422,6 +17602,8 @@
     },
     {
       "id": "sejong-jochiwon-yuminegopchang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -17561,6 +17743,8 @@
     },
     {
       "id": "sejong-jochiwon-gyodongjjamppong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -17708,6 +17892,8 @@
     },
     {
       "id": "sejong-jochiwon-guliyagi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -17855,6 +18041,8 @@
     },
     {
       "id": "sejong-jochiwon-kapebeoltong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -17996,6 +18184,8 @@
     },
     {
       "id": "sejong-jochiwon-sineolkeunippyeohaejanggukgamjatang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -18137,6 +18327,8 @@
     },
     {
       "id": "sejong-jochiwon-onukeikeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -18292,6 +18484,8 @@
     },
     {
       "id": "sejong-jochiwon-yeontangil",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -18387,6 +18581,8 @@
     },
     {
       "id": "sejong-jochiwon-daeheunggopchang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -18565,6 +18761,8 @@
     },
     {
       "id": "sejong-jochiwon-sebeunseuteuriteu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -18722,6 +18920,8 @@
     },
     {
       "id": "sejong-jochiwon-dankong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -18862,6 +19062,8 @@
     },
     {
       "id": "sejong-jochiwon-jochiwonjjamppong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -19052,6 +19254,8 @@
     },
     {
       "id": "sejong-jochiwon-anteobanjeom-byeolgwan",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -19251,6 +19455,8 @@
     },
     {
       "id": "sejong-jochiwon-soreutessalbeikeusyap",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -19429,6 +19635,8 @@
     },
     {
       "id": "sejong-jochiwon-sosohanhanumaeul",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -19622,6 +19830,8 @@
     },
     {
       "id": "sejong-jochiwon-beonambanjeom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -19805,6 +20015,8 @@
     },
     {
       "id": "sejong-jochiwon-yeongdongjip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -19945,6 +20157,8 @@
     },
     {
       "id": "sejong-jochiwon-melromakarongseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -20046,6 +20260,8 @@
     },
     {
       "id": "sejong-jochiwon-neomeo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -20186,6 +20402,8 @@
     },
     {
       "id": "sejong-jochiwon-taeyeongsaengmakchang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -20295,6 +20513,8 @@
     },
     {
       "id": "sejong-jochiwon-jukrimyukryubaekhwajeomsikdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -20450,6 +20670,8 @@
     },
     {
       "id": "sejong-jochiwon-binseumeonseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -20599,6 +20821,8 @@
     },
     {
       "id": "sejong-jochiwon-bonjuk",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -20702,6 +20926,8 @@
     },
     {
       "id": "sejong-jochiwon-hongkape",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -20798,6 +21024,8 @@
     },
     {
       "id": "sejong-jochiwon-dominopija",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -20902,6 +21130,8 @@
     },
     {
       "id": "sejong-jochiwon-rani",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -21055,6 +21285,8 @@
     },
     {
       "id": "sejong-jochiwon-damoirak",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -21168,6 +21400,8 @@
     },
     {
       "id": "sejong-jochiwon-haetaejip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -21257,6 +21491,8 @@
     },
     {
       "id": "sejong-jochiwon-kkangtongjumeokgui",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -21434,6 +21670,8 @@
     },
     {
       "id": "sejong-jochiwon-junkkoyangkkochi-hwogwo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -21537,6 +21775,8 @@
     },
     {
       "id": "sejong-jochiwon-sindongatteokboki",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -21682,6 +21922,8 @@
     },
     {
       "id": "sejong-jochiwon-sseobeuwei",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -21853,6 +22095,8 @@
     },
     {
       "id": "sejong-jochiwon-hongdaegamsutbulgalbi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -21962,6 +22206,8 @@
     },
     {
       "id": "sejong-jochiwon-mokgumeong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -22071,6 +22317,8 @@
     },
     {
       "id": "sejong-jochiwon-igane-namwonchueotang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -22168,6 +22416,8 @@
     },
     {
       "id": "sejong-jochiwon-onjeonghansikbupe",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -22278,6 +22528,8 @@
     },
     {
       "id": "sejong-jochiwon-jukmagou",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -22373,6 +22625,8 @@
     },
     {
       "id": "sejong-jochiwon-siminsutbulgalbimuhanripil",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -22470,6 +22724,8 @@
     },
     {
       "id": "sejong-jochiwon-enjerineoseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -22633,6 +22889,8 @@
     },
     {
       "id": "sejong-jochiwon-saemaeuljeonjip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -22793,6 +23051,8 @@
     },
     {
       "id": "sejong-jochiwon-donkkaseujjang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -22890,6 +23150,8 @@
     },
     {
       "id": "sejong-jochiwon-kkogiikneunjip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",
@@ -23006,6 +23268,8 @@
     },
     {
       "id": "sejong-jochiwon-yukhoebareunyeoneo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jochiwon",
       "area_name": "세종 조치원읍",
       "area_short": "조치원읍",

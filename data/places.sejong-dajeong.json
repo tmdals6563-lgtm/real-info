@@ -3,13 +3,17 @@
     "id": "sejong-dajeong",
     "name": "세종 다정동",
     "short_name": "다정동",
-    "city": "세종특별자치시"
+    "city": "세종특별자치시",
+    "city_id": "sejong",
+    "city_name": "세종"
   },
   "updated_at": "2026-12-29T20:15:00+09:00",
   "count": 33,
   "places": [
     {
       "id": "sejong-dajeong-kongkape",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -198,6 +202,8 @@
     },
     {
       "id": "sejong-dajeong-eiemmomeonteu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -384,6 +390,8 @@
     },
     {
       "id": "sejong-dajeong-teibeulrei",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -601,6 +609,8 @@
     },
     {
       "id": "sejong-dajeong-gwangsanjip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -767,6 +777,8 @@
     },
     {
       "id": "sejong-dajeong-kkomaguksi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -913,6 +925,8 @@
     },
     {
       "id": "sejong-dajeong-tturejyureu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -1047,6 +1061,8 @@
     },
     {
       "id": "sejong-dajeong-odonoribulgogi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -1181,6 +1197,8 @@
     },
     {
       "id": "sejong-dajeong-jangeojeong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -1348,6 +1366,8 @@
     },
     {
       "id": "sejong-dajeong-hanmaeumjeongyuksikdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -1539,6 +1559,8 @@
     },
     {
       "id": "sejong-dajeong-myeongpumhanutaun",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -1668,6 +1690,8 @@
     },
     {
       "id": "sejong-dajeong-kkanjjone",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -1872,6 +1896,8 @@
     },
     {
       "id": "sejong-dajeong-kojihauseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -2075,6 +2101,8 @@
     },
     {
       "id": "sejong-dajeong-jinjjabanjeom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -2355,6 +2383,8 @@
     },
     {
       "id": "sejong-dajeong-deungchonsyabeukalguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -2570,6 +2600,8 @@
     },
     {
       "id": "sejong-dajeong-baeksojeong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -2789,6 +2821,8 @@
     },
     {
       "id": "sejong-dajeong-kapegaonro8",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -2905,6 +2939,8 @@
     },
     {
       "id": "sejong-dajeong-bonnichiwa",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -3124,6 +3160,8 @@
     },
     {
       "id": "sejong-dajeong-jjamppongjijon",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -3252,6 +3290,8 @@
     },
     {
       "id": "sejong-dajeong-iucheolhanbangnurungjisamgyetang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -3460,6 +3500,8 @@
     },
     {
       "id": "sejong-dajeong-reokkibei",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -3627,6 +3669,8 @@
     },
     {
       "id": "sejong-dajeong-uju",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -3836,6 +3880,8 @@
     },
     {
       "id": "sejong-dajeong-yumikacheu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -3971,6 +4017,8 @@
     },
     {
       "id": "sejong-dajeong-guksujeong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -4165,6 +4213,8 @@
     },
     {
       "id": "sejong-dajeong-taenginebingsujip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -4293,6 +4343,8 @@
     },
     {
       "id": "sejong-dajeong-seochogimbap",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -4416,6 +4468,8 @@
     },
     {
       "id": "sejong-dajeong-bareunchobap",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -4525,6 +4579,8 @@
     },
     {
       "id": "sejong-dajeong-hyojadongboribap-sotttukkeong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -4640,6 +4696,8 @@
     },
     {
       "id": "sejong-dajeong-jeipokeuchuksanmyeongpumdaepae",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -4750,6 +4808,8 @@
     },
     {
       "id": "sejong-dajeong-kapehata",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -4859,6 +4919,8 @@
     },
     {
       "id": "sejong-dajeong-nogunkkochi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -4956,6 +5018,8 @@
     },
     {
       "id": "sejong-dajeong-sinchamtteokboki",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -5053,6 +5117,8 @@
     },
     {
       "id": "sejong-dajeong-keoseuteomkeopi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",
@@ -5156,6 +5222,8 @@
     },
     {
       "id": "sejong-dajeong-nomoeopija",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-dajeong",
       "area_name": "세종 다정동",
       "area_short": "다정동",

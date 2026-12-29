@@ -3,13 +3,17 @@
     "id": "sejong-sodam",
     "name": "세종 소담동",
     "short_name": "소담동",
-    "city": "세종특별자치시"
+    "city": "세종특별자치시",
+    "city_id": "sejong",
+    "city_name": "세종"
   },
   "updated_at": "2026-12-29T20:15:00+09:00",
   "count": 41,
   "places": [
     {
       "id": "sejong-sodam-bulmeonggogitgan",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -144,6 +148,8 @@
     },
     {
       "id": "sejong-sodam-hwayaseusi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -368,6 +374,8 @@
     },
     {
       "id": "sejong-sodam-syabeuoldei",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -540,6 +548,8 @@
     },
     {
       "id": "sejong-sodam-seusireseuto",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -891,6 +901,8 @@
     },
     {
       "id": "sejong-sodam-gaetbeoluijogae",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -1069,6 +1081,8 @@
     },
     {
       "id": "sejong-sodam-tteurattoria-il-penomenon",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -1266,6 +1280,8 @@
     },
     {
       "id": "sejong-sodam-kkotsamgyeop1967",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -1426,6 +1442,8 @@
     },
     {
       "id": "sejong-sodam-sinjongrobindaetteok",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -1597,6 +1615,8 @@
     },
     {
       "id": "sejong-sodam-ililyubu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -1720,6 +1740,8 @@
     },
     {
       "id": "sejong-sodam-koalrajeukseoktteokboki",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -1961,6 +1983,8 @@
     },
     {
       "id": "sejong-sodam-pisyeosaendeuwichi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -2141,6 +2165,8 @@
     },
     {
       "id": "sejong-sodam-taeneunggamjatang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -2340,6 +2366,8 @@
     },
     {
       "id": "sejong-sodam-ttungboajeossisujedongaseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -2493,6 +2521,8 @@
     },
     {
       "id": "sejong-sodam-sobokbanjeom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -2679,6 +2709,8 @@
     },
     {
       "id": "sejong-sodam-tonmoro",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -2957,6 +2989,8 @@
     },
     {
       "id": "sejong-sodam-kapebaibeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -3136,6 +3170,8 @@
     },
     {
       "id": "sejong-sodam-jejueunhuinehaejangguk",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -3315,6 +3351,8 @@
     },
     {
       "id": "sejong-sodam-yeogigagogine",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -3474,6 +3512,8 @@
     },
     {
       "id": "sejong-sodam-baineorikeopi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -3646,6 +3686,8 @@
     },
     {
       "id": "sejong-sodam-chiijeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -3891,6 +3933,8 @@
     },
     {
       "id": "sejong-sodam-nunkkotsyabeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -4148,6 +4192,8 @@
     },
     {
       "id": "sejong-sodam-doseumaseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -4290,6 +4336,8 @@
     },
     {
       "id": "sejong-sodam-heukdaepae",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -4443,6 +4491,8 @@
     },
     {
       "id": "sejong-sodam-isupe",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -4662,6 +4712,8 @@
     },
     {
       "id": "sejong-sodam-dalkomjejakso",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -4796,6 +4848,8 @@
     },
     {
       "id": "sejong-sodam-sodambonga",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -4968,6 +5022,8 @@
     },
     {
       "id": "sejong-sodam-hyeongjemakchang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -5102,6 +5158,8 @@
     },
     {
       "id": "sejong-sodam-peuraengkeubeogeo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -5334,6 +5392,8 @@
     },
     {
       "id": "sejong-sodam-beuredeumama",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -5437,6 +5497,8 @@
     },
     {
       "id": "sejong-sodam-jeongtongchuncheondalkgalbi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -5546,6 +5608,8 @@
     },
     {
       "id": "sejong-sodam-daejeonsarada",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -5643,6 +5707,8 @@
     },
     {
       "id": "sejong-sodam-joksegwon",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -5758,6 +5824,8 @@
     },
     {
       "id": "sejong-sodam-wonjobuanjip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -5899,6 +5967,8 @@
     },
     {
       "id": "sejong-sodam-beulrumingkeikeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -6008,6 +6078,8 @@
     },
     {
       "id": "sejong-sodam-janghodeoksonmandu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -6123,6 +6195,8 @@
     },
     {
       "id": "sejong-sodam-hoereuldamda",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -6238,6 +6312,8 @@
     },
     {
       "id": "sejong-sodam-raideudeokeopi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -6379,6 +6455,8 @@
     },
     {
       "id": "sejong-sodam-gilgayeopenurungjisamgyetang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -6482,6 +6560,8 @@
     },
     {
       "id": "sejong-sodam-seuteurit1988",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -6579,6 +6659,8 @@
     },
     {
       "id": "sejong-sodam-gimgwanghuisondubu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",
@@ -6694,6 +6776,8 @@
     },
     {
       "id": "sejong-sodam-jmtmara",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-sodam",
       "area_name": "세종 소담동",
       "area_short": "소담동",

@@ -3,13 +3,17 @@
     "id": "sejong-goun",
     "name": "세종 고운동",
     "short_name": "고운동",
-    "city": "세종특별자치시"
+    "city": "세종특별자치시",
+    "city_id": "sejong",
+    "city_name": "세종"
   },
   "updated_at": "2026-12-29T20:15:00+09:00",
   "count": 67,
   "places": [
     {
       "id": "sejong-goun-kapehata",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -138,6 +142,8 @@
     },
     {
       "id": "sejong-goun-mannamil",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -336,6 +342,8 @@
     },
     {
       "id": "sejong-goun-kkeomeokjimyeongtaejorim",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -588,6 +596,8 @@
     },
     {
       "id": "sejong-goun-daineo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -853,6 +863,8 @@
     },
     {
       "id": "sejong-goun-hyeongnimgukbap",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -1099,6 +1111,8 @@
     },
     {
       "id": "sejong-goun-masijjukalguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -1266,6 +1280,8 @@
     },
     {
       "id": "sejong-goun-hohogwajajeom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -1400,6 +1416,8 @@
     },
     {
       "id": "sejong-goun-neungdune",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -1578,6 +1596,8 @@
     },
     {
       "id": "sejong-goun-palseonsaeng",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -1819,6 +1839,8 @@
     },
     {
       "id": "sejong-goun-pikolropaseuta",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -1980,6 +2002,8 @@
     },
     {
       "id": "sejong-goun-neoreundam",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -2134,6 +2158,8 @@
     },
     {
       "id": "sejong-goun-seuwichikeopi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -2349,6 +2375,8 @@
     },
     {
       "id": "sejong-goun-diabeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -2515,6 +2543,8 @@
     },
     {
       "id": "sejong-goun-eonaeon",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -2649,6 +2679,8 @@
     },
     {
       "id": "sejong-goun-molteunbeoteo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -2835,6 +2867,8 @@
     },
     {
       "id": "sejong-goun-keontinyukeopi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -3055,6 +3089,8 @@
     },
     {
       "id": "sejong-goun-180dossi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -3266,6 +3302,8 @@
     },
     {
       "id": "sejong-goun-mikadoseusi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -3563,6 +3601,8 @@
     },
     {
       "id": "sejong-goun-ppanggupneungoyangi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -3691,6 +3731,8 @@
     },
     {
       "id": "sejong-goun-heimeul",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -3895,6 +3937,8 @@
     },
     {
       "id": "sejong-goun-dongdongkalguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -4082,6 +4126,8 @@
     },
     {
       "id": "sejong-goun-wasyokucheuki",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -4296,6 +4342,8 @@
     },
     {
       "id": "sejong-goun-yeonnamsotbap",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -4526,6 +4574,8 @@
     },
     {
       "id": "sejong-goun-bojaegisondubu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -4744,6 +4794,8 @@
     },
     {
       "id": "sejong-goun-deodeoksotttukkeongsamgyeopsal",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -4909,6 +4961,8 @@
     },
     {
       "id": "sejong-goun-baekduhoesusan",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -5069,6 +5123,8 @@
     },
     {
       "id": "sejong-goun-todamhaejangguk",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -5314,6 +5370,8 @@
     },
     {
       "id": "sejong-goun-haetan",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -5481,6 +5539,8 @@
     },
     {
       "id": "sejong-goun-jinjjabanjeom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -5687,6 +5747,8 @@
     },
     {
       "id": "sejong-goun-dadakacheu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -5923,6 +5985,8 @@
     },
     {
       "id": "sejong-goun-ihanppangjip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -6132,6 +6196,8 @@
     },
     {
       "id": "sejong-goun-tongjjaerogalmaegi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -6291,6 +6357,8 @@
     },
     {
       "id": "sejong-goun-galbiman",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -6540,6 +6608,8 @@
     },
     {
       "id": "sejong-goun-dabun",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -6668,6 +6738,8 @@
     },
     {
       "id": "sejong-goun-kapebuchon",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -6914,6 +6986,8 @@
     },
     {
       "id": "sejong-goun-gangyeonudongtaejjigae",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -7055,6 +7129,8 @@
     },
     {
       "id": "sejong-goun-haibetsusan",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -7183,6 +7259,8 @@
     },
     {
       "id": "sejong-goun-jeongjinwonuikeopibokneunjip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -7337,6 +7415,8 @@
     },
     {
       "id": "sejong-goun-cheonghakdongnaengmyeon",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -7496,6 +7576,8 @@
     },
     {
       "id": "sejong-goun-bongawangppyeogamjatang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -7626,6 +7708,8 @@
     },
     {
       "id": "sejong-goun-bolppalganagujjim",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -7812,6 +7896,8 @@
     },
     {
       "id": "sejong-goun-donsandeomidaepae",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -8009,6 +8095,8 @@
     },
     {
       "id": "sejong-goun-yangcheolbuk",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -8112,6 +8200,8 @@
     },
     {
       "id": "sejong-goun-hwanggeumuju-sansamsutbulkkomjangeo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -8296,6 +8386,8 @@
     },
     {
       "id": "sejong-goun-rahongbangmaratang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -8393,6 +8485,8 @@
     },
     {
       "id": "sejong-goun-eolkeundang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -8503,6 +8597,8 @@
     },
     {
       "id": "sejong-goun-horaijeun-keopi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -8651,6 +8747,8 @@
     },
     {
       "id": "sejong-goun-kapegoyom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -8792,6 +8890,8 @@
     },
     {
       "id": "sejong-goun-gajangmatitneunjokbal",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -8908,6 +9008,8 @@
     },
     {
       "id": "sejong-goun-utsohwarogui",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -9005,6 +9107,8 @@
     },
     {
       "id": "sejong-goun-dumanga",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -9114,6 +9218,8 @@
     },
     {
       "id": "sejong-goun-hangaribossam",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -9260,6 +9366,8 @@
     },
     {
       "id": "sejong-goun-deodeurimjokbal",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -9363,6 +9471,8 @@
     },
     {
       "id": "sejong-goun-sigolgil",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -9546,6 +9656,8 @@
     },
     {
       "id": "sejong-goun-hongikdonkkaseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -9699,6 +9811,8 @@
     },
     {
       "id": "sejong-goun-syabeumania",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -9883,6 +9997,8 @@
     },
     {
       "id": "sejong-goun-buksaetong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -9986,6 +10102,8 @@
     },
     {
       "id": "sejong-goun-omnuseukeopiroseuteoseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -10082,6 +10200,8 @@
     },
     {
       "id": "sejong-goun-tareuteuel",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -10185,6 +10305,8 @@
     },
     {
       "id": "sejong-goun-rorokeikeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -10294,6 +10416,8 @@
     },
     {
       "id": "sejong-goun-gongjukalguksu-jjukkumigui",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -10447,6 +10571,8 @@
     },
     {
       "id": "sejong-goun-seoriseori",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -10544,6 +10670,8 @@
     },
     {
       "id": "sejong-goun-peuraengkeubeogeo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -10641,6 +10769,8 @@
     },
     {
       "id": "sejong-goun-peulraenbikeopiroseuteojeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -10782,6 +10912,8 @@
     },
     {
       "id": "sejong-goun-hwangtaegoeul",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -10891,6 +11023,8 @@
     },
     {
       "id": "sejong-goun-damo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",
@@ -11032,6 +11166,8 @@
     },
     {
       "id": "sejong-goun-raikeuobeun",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-goun",
       "area_name": "세종 고운동",
       "area_short": "고운동",

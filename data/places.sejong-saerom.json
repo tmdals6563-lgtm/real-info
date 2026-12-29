@@ -3,13 +3,17 @@
     "id": "sejong-saerom",
     "name": "세종 새롬동",
     "short_name": "새롬동",
-    "city": "세종특별자치시"
+    "city": "세종특별자치시",
+    "city_id": "sejong",
+    "city_name": "세종"
   },
   "updated_at": "2026-12-29T20:15:00+09:00",
   "count": 22,
   "places": [
     {
       "id": "sejong-saerom-matchandeulwangsogeumgui",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -202,6 +206,8 @@
     },
     {
       "id": "sejong-saerom-atbingsu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -381,6 +387,8 @@
     },
     {
       "id": "sejong-saerom-pikbeikeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -572,6 +580,8 @@
     },
     {
       "id": "sejong-saerom-gongcha",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -712,6 +722,8 @@
     },
     {
       "id": "sejong-saerom-donkkaseu1980",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -974,6 +986,8 @@
     },
     {
       "id": "sejong-saerom-hityueoteong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -1232,6 +1246,8 @@
     },
     {
       "id": "sejong-saerom-mibundang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -1555,6 +1571,8 @@
     },
     {
       "id": "sejong-saerom-sagwadang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -1715,6 +1733,8 @@
     },
     {
       "id": "sejong-saerom-assangteu-beikeori",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -1933,6 +1953,8 @@
     },
     {
       "id": "sejong-saerom-seoriseorimyeolchiguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -2143,6 +2165,8 @@
     },
     {
       "id": "sejong-saerom-hwaiteurie",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -2352,6 +2376,8 @@
     },
     {
       "id": "sejong-saerom-sasilbing",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -2550,6 +2576,8 @@
     },
     {
       "id": "sejong-saerom-pijeria-del-ssol",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -2780,6 +2808,8 @@
     },
     {
       "id": "sejong-saerom-jinsunine-kkongdangboribap",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -2992,6 +3022,8 @@
     },
     {
       "id": "sejong-saerom-goraesikdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -3127,6 +3159,8 @@
     },
     {
       "id": "sejong-saerom-gyeotehangeuru",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -3362,6 +3396,8 @@
     },
     {
       "id": "sejong-saerom-pyeonbaekyeonga",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -3579,6 +3615,8 @@
     },
     {
       "id": "sejong-saerom-kapehata",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -3682,6 +3720,8 @@
     },
     {
       "id": "sejong-saerom-seolbing",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -3779,6 +3819,8 @@
     },
     {
       "id": "sejong-saerom-kekirum",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -3882,6 +3924,8 @@
     },
     {
       "id": "sejong-saerom-kapejandi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",
@@ -4023,6 +4067,8 @@
     },
     {
       "id": "sejong-saerom-saendeurum",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-saerom",
       "area_name": "세종 새롬동",
       "area_short": "새롬동",

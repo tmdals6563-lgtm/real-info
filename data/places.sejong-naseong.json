@@ -3,13 +3,17 @@
     "id": "sejong-naseong",
     "name": "세종 나성동",
     "short_name": "나성동",
-    "city": "세종특별자치시"
+    "city": "세종특별자치시",
+    "city_id": "sejong",
+    "city_name": "세종"
   },
   "updated_at": "2026-12-29T20:15:00+09:00",
   "count": 126,
   "places": [
     {
       "id": "sejong-naseong-insaenggamjatang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -201,6 +205,8 @@
     },
     {
       "id": "sejong-naseong-kapepareupe",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -374,6 +380,8 @@
     },
     {
       "id": "sejong-naseong-haenyeowaeobu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -527,6 +535,8 @@
     },
     {
       "id": "sejong-naseong-chaiking-bukgyeongori",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -725,6 +735,8 @@
     },
     {
       "id": "sejong-naseong-cheongmigwan",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -902,6 +914,8 @@
     },
     {
       "id": "sejong-naseong-pugo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -1104,6 +1118,8 @@
     },
     {
       "id": "sejong-naseong-kape45",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -1290,6 +1306,8 @@
     },
     {
       "id": "sejong-naseong-diaelriseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -1431,6 +1449,8 @@
     },
     {
       "id": "sejong-naseong-ongi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -1610,6 +1630,8 @@
     },
     {
       "id": "sejong-naseong-mamibunsik",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -1771,6 +1793,8 @@
     },
     {
       "id": "sejong-naseong-myubeikeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -1924,6 +1948,8 @@
     },
     {
       "id": "sejong-naseong-beikolroji-ppanghakgaeron",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -2109,6 +2135,8 @@
     },
     {
       "id": "sejong-naseong-peulrejyeo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -2273,6 +2301,8 @@
     },
     {
       "id": "sejong-naseong-beulrubeulri",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -2496,6 +2526,8 @@
     },
     {
       "id": "sejong-naseong-bongjyureupeurang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -2687,6 +2719,8 @@
     },
     {
       "id": "sejong-naseong-osori-paikeulreop",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -2864,6 +2898,8 @@
     },
     {
       "id": "sejong-naseong-sseommeokeopiraunji",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -2992,6 +3028,8 @@
     },
     {
       "id": "sejong-naseong-papyeongok",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -3133,6 +3171,8 @@
     },
     {
       "id": "sejong-naseong-jeongsukseong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -3305,6 +3345,8 @@
     },
     {
       "id": "sejong-naseong-aueobeikeori",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -3506,6 +3548,8 @@
     },
     {
       "id": "sejong-naseong-nyokkiontteolseudei",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -3684,6 +3728,8 @@
     },
     {
       "id": "sejong-naseong-sejongjangeodaega",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -3818,6 +3864,8 @@
     },
     {
       "id": "sejong-naseong-seupeiseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -3965,6 +4013,8 @@
     },
     {
       "id": "sejong-naseong-mannattuk",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -4139,6 +4189,8 @@
     },
     {
       "id": "sejong-naseong-mongpeul",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -4359,6 +4411,8 @@
     },
     {
       "id": "sejong-naseong-choegodangdongaseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -4540,6 +4594,8 @@
     },
     {
       "id": "sejong-naseong-fondcurry",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -4744,6 +4800,8 @@
     },
     {
       "id": "sejong-naseong-suttori",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -4895,6 +4953,8 @@
     },
     {
       "id": "sejong-naseong-sora",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -5066,6 +5126,8 @@
     },
     {
       "id": "sejong-naseong-deundeunbulbaek",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -5226,6 +5288,8 @@
     },
     {
       "id": "sejong-naseong-toriaez",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -5403,6 +5467,8 @@
     },
     {
       "id": "sejong-naseong-bugangjinseongminsokchon",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -5686,6 +5752,8 @@
     },
     {
       "id": "sejong-naseong-mikadoseusi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -5966,6 +6034,8 @@
     },
     {
       "id": "sejong-naseong-eiteu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -6169,6 +6239,8 @@
     },
     {
       "id": "sejong-naseong-udonguijinsu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -6393,6 +6465,8 @@
     },
     {
       "id": "sejong-naseong-cheuki",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -6559,6 +6633,8 @@
     },
     {
       "id": "sejong-naseong-daeeoga",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -6741,6 +6817,8 @@
     },
     {
       "id": "sejong-naseong-yangmaniyangkkochi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -6932,6 +7010,8 @@
     },
     {
       "id": "sejong-naseong-jinwonsou",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -7146,6 +7226,8 @@
     },
     {
       "id": "sejong-naseong-peibeobeikeusyop",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -7301,6 +7383,8 @@
     },
     {
       "id": "sejong-naseong-hanseongyangkkochi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -7480,6 +7564,8 @@
     },
     {
       "id": "sejong-naseong-hiseupi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -7634,6 +7720,8 @@
     },
     {
       "id": "sejong-naseong-myure",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -7877,6 +7965,8 @@
     },
     {
       "id": "sejong-naseong-seinteudoneot",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -8022,6 +8112,8 @@
     },
     {
       "id": "sejong-naseong-yeonwajong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -8234,6 +8326,8 @@
     },
     {
       "id": "sejong-naseong-yuraunji",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -8453,6 +8547,8 @@
     },
     {
       "id": "sejong-naseong-gutsijeun",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -8668,6 +8764,8 @@
     },
     {
       "id": "sejong-naseong-sangmuchobap",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -8924,6 +9022,8 @@
     },
     {
       "id": "sejong-naseong-frankfinbar",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -9108,6 +9208,8 @@
     },
     {
       "id": "sejong-naseong-baeksamjip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -9253,6 +9355,8 @@
     },
     {
       "id": "sejong-naseong-daejangyuk",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -9394,6 +9498,8 @@
     },
     {
       "id": "sejong-naseong-pongdangshabu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -9535,6 +9641,8 @@
     },
     {
       "id": "sejong-naseong-paseutakota",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -9739,6 +9847,8 @@
     },
     {
       "id": "sejong-naseong-kapewolsi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -9925,6 +10035,8 @@
     },
     {
       "id": "sejong-naseong-dongdongkalguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -10079,6 +10191,8 @@
     },
     {
       "id": "sejong-naseong-yukmijedang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -10291,6 +10405,8 @@
     },
     {
       "id": "sejong-naseong-kkotipdaepae",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -10491,6 +10607,8 @@
     },
     {
       "id": "sejong-naseong-gwansanseonghanu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -10710,6 +10828,8 @@
     },
     {
       "id": "sejong-naseong-cheongwadaebanjeom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -10909,6 +11029,8 @@
     },
     {
       "id": "sejong-naseong-akwijin",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -11049,6 +11171,8 @@
     },
     {
       "id": "sejong-naseong-bien",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -11220,6 +11344,8 @@
     },
     {
       "id": "sejong-naseong-ossisonkalguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -11439,6 +11565,8 @@
     },
     {
       "id": "sejong-naseong-nangmansogalbi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -11637,6 +11765,8 @@
     },
     {
       "id": "sejong-naseong-daeseonkalguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -11815,6 +11945,8 @@
     },
     {
       "id": "sejong-naseong-taraekwin",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -11976,6 +12108,8 @@
     },
     {
       "id": "sejong-naseong-24sijeonjumyeonggakongnamulgukbap",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -12169,6 +12303,8 @@
     },
     {
       "id": "sejong-naseong-mekongtai",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -12366,6 +12502,8 @@
     },
     {
       "id": "sejong-naseong-gwanghwamunmijin",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -12562,6 +12700,8 @@
     },
     {
       "id": "sejong-naseong-sejongsutbulgalbi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -12690,6 +12830,8 @@
     },
     {
       "id": "sejong-naseong-ttabongsiraegi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -12876,6 +13018,8 @@
     },
     {
       "id": "sejong-naseong-posijeunberi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -13035,6 +13179,8 @@
     },
     {
       "id": "sejong-naseong-iogimbap",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -13213,6 +13359,8 @@
     },
     {
       "id": "sejong-naseong-autobeukeompoteu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -13386,6 +13534,8 @@
     },
     {
       "id": "sejong-naseong-hwaroyanggalbi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -13577,6 +13727,8 @@
     },
     {
       "id": "sejong-naseong-manonguisaem",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -13824,6 +13976,8 @@
     },
     {
       "id": "sejong-naseong-miseseudelri",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -13953,6 +14107,8 @@
     },
     {
       "id": "sejong-naseong-nateurangeoi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -14108,6 +14264,8 @@
     },
     {
       "id": "sejong-naseong-ieukgo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -14311,6 +14469,8 @@
     },
     {
       "id": "sejong-naseong-inon",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -14483,6 +14643,8 @@
     },
     {
       "id": "sejong-naseong-baruksikdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -14674,6 +14836,8 @@
     },
     {
       "id": "sejong-naseong-yunyonghyeonuidokkinongjang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -14866,6 +15030,8 @@
     },
     {
       "id": "sejong-naseong-gomuraesikdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -14999,6 +15165,8 @@
     },
     {
       "id": "sejong-naseong-chungsilok",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -15198,6 +15366,8 @@
     },
     {
       "id": "sejong-naseong-baekrokguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -15428,6 +15598,8 @@
     },
     {
       "id": "sejong-naseong-babarakoko",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -15622,6 +15794,8 @@
     },
     {
       "id": "sejong-naseong-beogeori",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -15757,6 +15931,8 @@
     },
     {
       "id": "sejong-naseong-ichaeunsikdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -15944,6 +16120,8 @@
     },
     {
       "id": "sejong-naseong-areumhanugopchang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -16135,6 +16313,8 @@
     },
     {
       "id": "sejong-naseong-menyasio",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -16331,6 +16511,8 @@
     },
     {
       "id": "sejong-naseong-yusaengchon",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -16524,6 +16706,8 @@
     },
     {
       "id": "sejong-naseong-daieomeikeo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -16668,6 +16852,8 @@
     },
     {
       "id": "sejong-naseong-yuseongbokjip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -16808,6 +16994,8 @@
     },
     {
       "id": "sejong-naseong-bongawangppyeogamjatang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -17014,6 +17202,8 @@
     },
     {
       "id": "sejong-naseong-yewon",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -17223,6 +17413,8 @@
     },
     {
       "id": "sejong-naseong-sasajegwa",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -17351,6 +17543,8 @@
     },
     {
       "id": "sejong-naseong-dalryeorayeolmune",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -17486,6 +17680,8 @@
     },
     {
       "id": "sejong-naseong-banmi362",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -17683,6 +17879,8 @@
     },
     {
       "id": "sejong-naseong-barossambap",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -17852,6 +18050,8 @@
     },
     {
       "id": "sejong-naseong-chowonsamgyetang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -17974,6 +18174,8 @@
     },
     {
       "id": "sejong-naseong-sejongsamboknakji",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -18159,6 +18361,8 @@
     },
     {
       "id": "sejong-naseong-arada",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -18294,6 +18498,8 @@
     },
     {
       "id": "sejong-naseong-beulrusyak",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -18441,6 +18647,8 @@
     },
     {
       "id": "sejong-naseong-byeongcheonsundaemyeongga",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -18653,6 +18861,8 @@
     },
     {
       "id": "sejong-naseong-awohaepidei",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -18845,6 +19055,8 @@
     },
     {
       "id": "sejong-naseong-saimdangtteokboki",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -18975,6 +19187,8 @@
     },
     {
       "id": "sejong-naseong-gomaguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -19098,6 +19312,8 @@
     },
     {
       "id": "sejong-naseong-appappang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -19199,6 +19415,8 @@
     },
     {
       "id": "sejong-naseong-bakmanbae-arirangbossam",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -19290,6 +19508,8 @@
     },
     {
       "id": "sejong-naseong-rejoneonseukeopiraep",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -19399,6 +19619,8 @@
     },
     {
       "id": "sejong-naseong-stayinterview",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -19526,6 +19748,8 @@
     },
     {
       "id": "sejong-naseong-sangsangnakji",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -19660,6 +19884,8 @@
     },
     {
       "id": "sejong-naseong-ilrowajyu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -19814,6 +20040,8 @@
     },
     {
       "id": "sejong-naseong-momiji",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -19949,6 +20177,8 @@
     },
     {
       "id": "sejong-naseong-chamdarangeomakjuneunjip-chamchijeongyukjeom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -20059,6 +20289,8 @@
     },
     {
       "id": "sejong-naseong-pastaio",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -20180,6 +20412,8 @@
     },
     {
       "id": "sejong-naseong-yujeongineguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -20277,6 +20511,8 @@
     },
     {
       "id": "sejong-naseong-huiyeonanggeum",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -20380,6 +20616,8 @@
     },
     {
       "id": "sejong-naseong-geumdosaegi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -20632,6 +20870,8 @@
     },
     {
       "id": "sejong-naseong-somadeuroingkape",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -20728,6 +20968,8 @@
     },
     {
       "id": "sejong-naseong-donkacheumaket",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -20842,6 +21084,8 @@
     },
     {
       "id": "sejong-naseong-250dopaseuta",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -20951,6 +21195,8 @@
     },
     {
       "id": "sejong-naseong-kapeinoseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -21060,6 +21306,8 @@
     },
     {
       "id": "sejong-naseong-sonheulrimkeopi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -21162,6 +21410,8 @@
     },
     {
       "id": "sejong-naseong-eommassambapjip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -21266,6 +21516,8 @@
     },
     {
       "id": "sejong-naseong-peuromjero",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",
@@ -21375,6 +21627,8 @@
     },
     {
       "id": "sejong-naseong-keopikkolrang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-naseong",
       "area_name": "세종 나성동",
       "area_short": "나성동",

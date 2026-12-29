@@ -3,13 +3,17 @@
     "id": "sejong-haemil",
     "name": "세종 해밀동",
     "short_name": "해밀동",
-    "city": "세종특별자치시"
+    "city": "세종특별자치시",
+    "city_id": "sejong",
+    "city_name": "세종"
   },
   "updated_at": "2026-12-29T20:15:00+09:00",
   "count": 22,
   "places": [
     {
       "id": "sejong-haemil-tteul",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -229,6 +233,8 @@
     },
     {
       "id": "sejong-haemil-hanchonseolreongtang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -429,6 +435,8 @@
     },
     {
       "id": "sejong-haemil-syabeumania",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -646,6 +654,8 @@
     },
     {
       "id": "sejong-haemil-sunhanyangkkochi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -799,6 +809,8 @@
     },
     {
       "id": "sejong-haemil-geuroseoriseuteopeu-beikeuhauseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -1018,6 +1030,8 @@
     },
     {
       "id": "sejong-haemil-tedisaendeuwichi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -1152,6 +1166,8 @@
     },
     {
       "id": "sejong-haemil-ppaseutaseu-gadeunpeulreiseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -1366,6 +1382,8 @@
     },
     {
       "id": "sejong-haemil-songjeongyeontan",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -1519,6 +1537,8 @@
     },
     {
       "id": "sejong-haemil-huinbom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -1717,6 +1737,8 @@
     },
     {
       "id": "sejong-haemil-okdoenjang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -1866,6 +1888,8 @@
     },
     {
       "id": "sejong-haemil-peibeoseunaekhauseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -2027,6 +2051,8 @@
     },
     {
       "id": "sejong-haemil-haengunbunsik",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -2224,6 +2250,8 @@
     },
     {
       "id": "sejong-haemil-haemildeungsim",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -2358,6 +2386,8 @@
     },
     {
       "id": "sejong-haemil-yeokbukjip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -2518,6 +2548,8 @@
     },
     {
       "id": "sejong-haemil-keikeulrie",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -2646,6 +2678,8 @@
     },
     {
       "id": "sejong-haemil-peibeo-dijeoteu-saendeuwichi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -2800,6 +2834,8 @@
     },
     {
       "id": "sejong-haemil-mijuguri",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -3066,6 +3102,8 @@
     },
     {
       "id": "sejong-haemil-minanoseusi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -3383,6 +3421,8 @@
     },
     {
       "id": "sejong-haemil-yukhoebareunyeoneo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -3601,6 +3641,8 @@
     },
     {
       "id": "sejong-haemil-maenghosujedonkkaseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -3711,6 +3753,8 @@
     },
     {
       "id": "sejong-haemil-imganeyeontangalbi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",
@@ -3820,6 +3864,8 @@
     },
     {
       "id": "sejong-haemil-jeongjikyubu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-haemil",
       "area_name": "세종 해밀동",
       "area_short": "해밀동",

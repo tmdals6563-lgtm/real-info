@@ -50,6 +50,11 @@
   var bookmarkOnly = false;
 
   var categoryButtons = Array.prototype.slice.call(document.querySelectorAll('.cchip[data-category]'));
+  /* M24: 도시 필터(전체 · 세종 · 서울) — 최상위 목록에서만 있다 */
+  var cityButtons = Array.prototype.slice.call(document.querySelectorAll('.ctychip[data-city]'));
+  var cityIds = [];
+  cityButtons.forEach(function (b) { cityIds.push(b.getAttribute('data-city')); });
+  var regionChips = Array.prototype.slice.call(document.querySelectorAll('.rlink[data-region-city]'));
   var quickParkingBtn = document.getElementById('quick-parking');
   var quickSoloBtn = document.getElementById('quick-solo');
   var quickLowBtn = document.getElementById('quick-low-exclude');
@@ -94,6 +99,7 @@
   var selected = [];
   var query = '';
   var category = 'all'; /* all | restaurant | cafe */
+  var city = 'all'; /* all | sejong | seoul */
   var quickParking = false;
   var quickSolo = false;
   var excludeLow = false;
@@ -135,6 +141,8 @@
       }
       var cat = params.get('category');
       if (cat === 'restaurant' || cat === 'cafe') category = cat;
+      var ct = params.get('city');
+      if (ct && ct !== 'all' && cityIds.indexOf(ct) !== -1) city = ct;
       var v = params.get('visit');
       if (v) {
         if (v === 'now' || v === '+1h' || v === '+2h' || v === '+3h') {
@@ -162,6 +170,7 @@
     syncVisitButtons();
     syncIndustryButtons();
     syncCategoryButtons();
+    syncCityButtons();
   }
 
   function visitParam() {
@@ -188,6 +197,8 @@
       else url.searchParams.delete('visit');
       if (category !== 'all') url.searchParams.set('category', category);
       else url.searchParams.delete('category');
+      if (city !== 'all') url.searchParams.set('city', city);
+      else url.searchParams.delete('city');
       window.history.replaceState(null, '', url.toString());
     } catch (e) { /* noop */ }
   }
@@ -214,6 +225,23 @@
       var on = id === category;
       btn.classList.toggle('is-active', on);
       btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  function syncCityButtons() {
+    cityButtons.forEach(function (btn) {
+      var id = btn.getAttribute('data-city');
+      var on = id === city;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  /* 도시를 고르면 그 도시의 지역 칩만 보여 준다(전체면 모두 표시) */
+  function syncRegionChips() {
+    regionChips.forEach(function (a) {
+      var rc = a.getAttribute('data-region-city') || 'all';
+      a.hidden = city !== 'all' && rc !== city;
     });
   }
 
@@ -930,10 +958,12 @@
     var cur = currentContext();
     var industryActive = industry !== 'all';
     var categoryActive = category !== 'all';
+    var cityActive = city !== 'all';
     var anyPredicate = selected.length > 0 || searchActive || visitActive || industryActive || bookmarkOnly ||
-      categoryActive || quickParking || quickSolo || excludeLow;
+      categoryActive || cityActive || quickParking || quickSolo || excludeLow;
 
     function passesQuick(p) {
+      if (cityActive && p.city !== city) return false;
       if (categoryActive && p.category !== category) return false;
       if (quickParking && p.filters.indexOf('parking_ok') === -1) return false;
       if (quickSolo && p.filters.indexOf('solo_ok') === -1) return false;
@@ -986,6 +1016,7 @@
       if (!isSel) {
         count = places.filter(function (p) {
           if (!p.confirmed || p.filters.indexOf(id) === -1) return false;
+          if (cityActive && p.city !== city) return false;
           if (industryActive && p.industry !== industry) return false;
           if (!passesQuick(p)) return false;
           if (bookmarkOnly && !isBookmarked(p.id)) return false;
@@ -1028,6 +1059,31 @@
       var isSel = id === category;
       var count = places.filter(function (p) {
         if (id !== 'all' && p.category !== id) return false;
+        if (cityActive && p.city !== city) return false;
+        if (industryActive && p.industry !== industry) return false;
+        if (quickParking && p.filters.indexOf('parking_ok') === -1) return false;
+        if (quickSolo && p.filters.indexOf('solo_ok') === -1) return false;
+        if (excludeLow && p.confidence === 'low') return false;
+        if (bookmarkOnly && !isBookmarked(p.id)) return false;
+        if (!matches(p, byGroup, null)) return false;
+        if (searchActive && !searchMatches(p, searchPlan)) return false;
+        if (visitActive && !(RH && RH.isOpenState(placeStatus[p.id]))) return false;
+        return true;
+      }).length;
+      var countEl = btn.querySelector('.chip-count');
+      if (countEl) countEl.textContent = String(count);
+      btn.classList.toggle('is-active', isSel);
+      btn.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+      btn.disabled = !isSel && count === 0;
+    });
+
+    /* 3d) 도시 칩 건수 (전체/세종/서울) — 다른 모든 조건과 AND */
+    cityButtons.forEach(function (btn) {
+      var id = btn.getAttribute('data-city');
+      var isSel = id === city;
+      var count = places.filter(function (p) {
+        if (id !== 'all' && p.city !== id) return false;
+        if (categoryActive && p.category !== category) return false;
         if (industryActive && p.industry !== industry) return false;
         if (quickParking && p.filters.indexOf('parking_ok') === -1) return false;
         if (quickSolo && p.filters.indexOf('solo_ok') === -1) return false;
@@ -1082,6 +1138,7 @@
 
     lastVisible = visible;
     syncMap(visible);
+    syncRegionChips();
     updateChipScrollers();
   }
 
@@ -1111,6 +1168,16 @@
       if (btn.disabled) return;
       category = btn.getAttribute('data-category') || 'all';
       syncCategoryButtons();
+      apply();
+      writeToUrl();
+    });
+  });
+
+  cityButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (btn.disabled) return;
+      city = btn.getAttribute('data-city') || 'all';
+      syncCityButtons();
       apply();
       writeToUrl();
     });
@@ -1177,6 +1244,7 @@
       selected = [];
       industry = 'all';
       category = 'all';
+      city = 'all';
       quickParking = false;
       quickSolo = false;
       excludeLow = false;
@@ -1190,6 +1258,7 @@
       syncVisitButtons();
       syncIndustryButtons();
       syncCategoryButtons();
+      syncCityButtons();
       syncQuickButtons();
       syncBookmarkUi();
       apply();
@@ -1292,6 +1361,7 @@
   readFromUrl();
   syncBookmarkUi();
   syncCategoryButtons();
+  syncCityButtons();
   setDetailOpen(selected.length > 0);
   syncMapControls();
   apply();

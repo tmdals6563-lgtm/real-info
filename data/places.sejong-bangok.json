@@ -3,13 +3,17 @@
     "id": "sejong-bangok",
     "name": "세종 반곡동",
     "short_name": "반곡동",
-    "city": "세종특별자치시"
+    "city": "세종특별자치시",
+    "city_id": "sejong",
+    "city_name": "세종"
   },
   "updated_at": "2026-12-29T20:15:00+09:00",
   "count": 47,
   "places": [
     {
       "id": "sejong-bangok-mito",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -206,6 +210,8 @@
     },
     {
       "id": "sejong-bangok-kontai",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -451,6 +457,8 @@
     },
     {
       "id": "sejong-bangok-seutyudioalruminyum",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -649,6 +657,8 @@
     },
     {
       "id": "sejong-bangok-daeryeongsuksuchueotang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -854,6 +864,8 @@
     },
     {
       "id": "sejong-bangok-33keopiikseupeureseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -976,6 +988,8 @@
     },
     {
       "id": "sejong-bangok-manjeongok",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -1194,6 +1208,8 @@
     },
     {
       "id": "sejong-bangok-ijenguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -1429,6 +1445,8 @@
     },
     {
       "id": "sejong-bangok-ppangindaining",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -1589,6 +1607,8 @@
     },
     {
       "id": "sejong-bangok-naksamseutori",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -1717,6 +1737,8 @@
     },
     {
       "id": "sejong-bangok-cheongdam",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -1877,6 +1899,8 @@
     },
     {
       "id": "sejong-bangok-dipeuldi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -2017,6 +2041,8 @@
     },
     {
       "id": "sejong-bangok-isamryehalmeonigamjatang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -2255,6 +2281,8 @@
     },
     {
       "id": "sejong-bangok-rolaengim",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -2422,6 +2450,8 @@
     },
     {
       "id": "sejong-bangok-reuppeuppa",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -2619,6 +2649,8 @@
     },
     {
       "id": "sejong-bangok-ahojeong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -2849,6 +2881,8 @@
     },
     {
       "id": "sejong-bangok-orenjichil",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -3021,6 +3055,8 @@
     },
     {
       "id": "sejong-bangok-onsen",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -3276,6 +3312,8 @@
     },
     {
       "id": "sejong-bangok-taiseun-eseupeureso",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -3436,6 +3474,8 @@
     },
     {
       "id": "sejong-bangok-surubaedaebanjeom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -3667,6 +3707,8 @@
     },
     {
       "id": "sejong-bangok-peibeodijeoteuhauseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -3827,6 +3869,8 @@
     },
     {
       "id": "sejong-bangok-pocheukeopi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -3981,6 +4025,8 @@
     },
     {
       "id": "sejong-bangok-bodolmiyeok",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -4115,6 +4161,8 @@
     },
     {
       "id": "sejong-bangok-sseobeuwei",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -4300,6 +4348,8 @@
     },
     {
       "id": "sejong-bangok-riaseukeopi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -4480,6 +4530,8 @@
     },
     {
       "id": "sejong-bangok-paranmanjan",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -4614,6 +4666,8 @@
     },
     {
       "id": "sejong-bangok-mirak",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -4784,6 +4838,8 @@
     },
     {
       "id": "sejong-bangok-menkitaru",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -4976,6 +5032,8 @@
     },
     {
       "id": "sejong-bangok-jokbalyasijang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -5141,6 +5199,8 @@
     },
     {
       "id": "sejong-bangok-painteu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -5275,6 +5335,8 @@
     },
     {
       "id": "sejong-bangok-ihwasujeontongyukgaejang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -5384,6 +5446,8 @@
     },
     {
       "id": "sejong-bangok-eongkeulbudaejjigae",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -5499,6 +5563,8 @@
     },
     {
       "id": "sejong-bangok-beoteorou",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -5608,6 +5674,8 @@
     },
     {
       "id": "sejong-bangok-haengboksonkalguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -5705,6 +5773,8 @@
     },
     {
       "id": "sejong-bangok-papelkeopi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -5808,6 +5878,8 @@
     },
     {
       "id": "sejong-bangok-sinramong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -5899,6 +5971,8 @@
     },
     {
       "id": "sejong-bangok-baksunjaaunaesundae",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -6044,6 +6118,8 @@
     },
     {
       "id": "sejong-bangok-beulrusyak",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -6153,6 +6229,8 @@
     },
     {
       "id": "sejong-bangok-myeongpumdaepae",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -6256,6 +6334,8 @@
     },
     {
       "id": "sejong-bangok-seolbing",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -6353,6 +6433,8 @@
     },
     {
       "id": "sejong-bangok-keomhom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -6456,6 +6538,8 @@
     },
     {
       "id": "sejong-bangok-ebadongacheu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -6559,6 +6643,8 @@
     },
     {
       "id": "sejong-bangok-keikeo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -6662,6 +6748,8 @@
     },
     {
       "id": "sejong-bangok-yeonnammulgalbi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -6771,6 +6859,8 @@
     },
     {
       "id": "sejong-bangok-haepipoki",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -6874,6 +6964,8 @@
     },
     {
       "id": "sejong-bangok-jirisan-sanrimjeong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -6977,6 +7069,8 @@
     },
     {
       "id": "sejong-bangok-homseuwiteuhom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",
@@ -7081,6 +7175,8 @@
     },
     {
       "id": "sejong-bangok-seusiyeon",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-bangok",
       "area_name": "세종 반곡동",
       "area_short": "반곡동",

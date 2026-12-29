@@ -3,13 +3,17 @@
     "id": "sejong-boram",
     "name": "세종 보람동",
     "short_name": "보람동",
-    "city": "세종특별자치시"
+    "city": "세종특별자치시",
+    "city_id": "sejong",
+    "city_name": "세종"
   },
   "updated_at": "2026-12-29T20:15:00+09:00",
   "count": 81,
   "places": [
     {
       "id": "sejong-boram-beikeu229",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -175,6 +179,8 @@
     },
     {
       "id": "sejong-boram-syabeumania",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -410,6 +416,8 @@
     },
     {
       "id": "sejong-boram-gunggwol",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -575,6 +583,8 @@
     },
     {
       "id": "sejong-boram-yuksangalbi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -778,6 +788,8 @@
     },
     {
       "id": "sejong-boram-songtansikdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -1009,6 +1021,8 @@
     },
     {
       "id": "sejong-boram-sipppanggongjang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -1230,6 +1244,8 @@
     },
     {
       "id": "sejong-boram-beulropi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -1365,6 +1381,8 @@
     },
     {
       "id": "sejong-boram-yeonnamsotbap",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -1681,6 +1699,8 @@
     },
     {
       "id": "sejong-boram-nyuoldeukeopi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -1890,6 +1910,8 @@
     },
     {
       "id": "sejong-boram-joheunachimpeseuchyuri",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -2113,6 +2135,8 @@
     },
     {
       "id": "sejong-boram-naetowangkodari-hwadeoksaengseongui",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -2304,6 +2328,8 @@
     },
     {
       "id": "sejong-boram-reubipeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -2513,6 +2539,8 @@
     },
     {
       "id": "sejong-boram-soenseusi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -2779,6 +2807,8 @@
     },
     {
       "id": "sejong-boram-sawoleboribapgwajjukkumi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -2946,6 +2976,8 @@
     },
     {
       "id": "sejong-boram-pongdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -3112,6 +3144,8 @@
     },
     {
       "id": "sejong-boram-jinweiseong-jinhyang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -3396,6 +3430,8 @@
     },
     {
       "id": "sejong-boram-jeorimsukseonggeuril",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -3648,6 +3684,8 @@
     },
     {
       "id": "sejong-boram-unagikan",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -3904,6 +3942,8 @@
     },
     {
       "id": "sejong-boram-tteokdanu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -4070,6 +4110,8 @@
     },
     {
       "id": "sejong-boram-88yangkkochi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -4273,6 +4315,8 @@
     },
     {
       "id": "sejong-boram-daineo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -4494,6 +4538,8 @@
     },
     {
       "id": "sejong-boram-heosattojjukkumi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -4623,6 +4669,8 @@
     },
     {
       "id": "sejong-boram-saki",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -4874,6 +4922,8 @@
     },
     {
       "id": "sejong-boram-olribuseu-kkompanyo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -5103,6 +5153,8 @@
     },
     {
       "id": "sejong-boram-sinmijeongchuncheondalkgalbi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -5275,6 +5327,8 @@
     },
     {
       "id": "sejong-boram-eosseomchobap",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -5491,6 +5545,8 @@
     },
     {
       "id": "sejong-boram-haeiituhil",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -5694,6 +5750,8 @@
     },
     {
       "id": "sejong-boram-banggeurekeopi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -5897,6 +5955,8 @@
     },
     {
       "id": "sejong-boram-gyeongyangsikdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -6037,6 +6097,8 @@
     },
     {
       "id": "sejong-boram-milpangbeikeori",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -6203,6 +6265,8 @@
     },
     {
       "id": "sejong-boram-dwaejiman",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -6407,6 +6471,8 @@
     },
     {
       "id": "sejong-boram-pijeria-jialro",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -6642,6 +6708,8 @@
     },
     {
       "id": "sejong-boram-sejongjonggawangppyeogamjatang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -6765,6 +6833,8 @@
     },
     {
       "id": "sejong-boram-palguok",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -6893,6 +6963,8 @@
     },
     {
       "id": "sejong-boram-sejongjogaechanggo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -7078,6 +7150,8 @@
     },
     {
       "id": "sejong-boram-hanmaeumjeongyuksikdang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -7257,6 +7331,8 @@
     },
     {
       "id": "sejong-boram-busanmyeonga",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -7430,6 +7506,8 @@
     },
     {
       "id": "sejong-boram-bongguseubapbeogeo",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -7618,6 +7696,8 @@
     },
     {
       "id": "sejong-boram-seutelraonkeopi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -7834,6 +7914,8 @@
     },
     {
       "id": "sejong-boram-bareungalbitang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -7969,6 +8051,8 @@
     },
     {
       "id": "sejong-boram-sejongcheongsa-yongpomatjip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -8186,6 +8270,8 @@
     },
     {
       "id": "sejong-boram-haupeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -8326,6 +8412,8 @@
     },
     {
       "id": "sejong-boram-kape213bienna",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -8574,6 +8662,8 @@
     },
     {
       "id": "sejong-boram-hanyanggogitjip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -8753,6 +8843,8 @@
     },
     {
       "id": "sejong-boram-milmaruboribap",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -8963,6 +9055,8 @@
     },
     {
       "id": "sejong-boram-peulrorangseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -9182,6 +9276,8 @@
     },
     {
       "id": "sejong-boram-reubiet",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -9397,6 +9493,8 @@
     },
     {
       "id": "sejong-boram-yangeunine",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -9637,6 +9735,8 @@
     },
     {
       "id": "sejong-boram-hiseupi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -9835,6 +9935,8 @@
     },
     {
       "id": "sejong-boram-otibikeopi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -9988,6 +10090,8 @@
     },
     {
       "id": "sejong-boram-bongawangppyeogamjatang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -10123,6 +10227,8 @@
     },
     {
       "id": "sejong-boram-jeongswepeutangsuyuk",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -10263,6 +10369,8 @@
     },
     {
       "id": "sejong-boram-hamheungmyeonok",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -10460,6 +10568,8 @@
     },
     {
       "id": "sejong-boram-sejonghanugomtang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -10707,6 +10817,8 @@
     },
     {
       "id": "sejong-boram-yangwadang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -10932,6 +11044,8 @@
     },
     {
       "id": "sejong-boram-eupcheonri382",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -11185,6 +11299,8 @@
     },
     {
       "id": "sejong-boram-hapeukeopiikseupeureseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -11307,6 +11423,8 @@
     },
     {
       "id": "sejong-boram-huieorin",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -11473,6 +11591,8 @@
     },
     {
       "id": "sejong-boram-keoseuteomkeopi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -11601,6 +11721,8 @@
     },
     {
       "id": "sejong-boram-bogangjip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -11742,6 +11864,8 @@
     },
     {
       "id": "sejong-boram-urihongkongdimseom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -11954,6 +12078,8 @@
     },
     {
       "id": "sejong-boram-botanikakuakape",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -12139,6 +12265,8 @@
     },
     {
       "id": "sejong-boram-nakjichon",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -12266,6 +12394,8 @@
     },
     {
       "id": "sejong-boram-1984geusuyukjipkalguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -12424,6 +12554,8 @@
     },
     {
       "id": "sejong-boram-ttagyu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -12577,6 +12709,8 @@
     },
     {
       "id": "sejong-boram-reobeuraipeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -12725,6 +12859,8 @@
     },
     {
       "id": "sejong-boram-dominopija",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -12828,6 +12964,8 @@
     },
     {
       "id": "sejong-boram-sodam",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -12943,6 +13081,8 @@
     },
     {
       "id": "sejong-boram-dalgwang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -13133,6 +13273,8 @@
     },
     {
       "id": "sejong-boram-beogeori",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -13274,6 +13416,8 @@
     },
     {
       "id": "sejong-boram-sejongmilmyeonkongguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -13415,6 +13559,8 @@
     },
     {
       "id": "sejong-boram-owakeikeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -13571,6 +13717,8 @@
     },
     {
       "id": "sejong-boram-roteunainkeopiaenko",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -13711,6 +13859,8 @@
     },
     {
       "id": "sejong-boram-kapeapere",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -13846,6 +13996,8 @@
     },
     {
       "id": "sejong-boram-pikeunikbaek",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -13981,6 +14133,8 @@
     },
     {
       "id": "sejong-boram-sunnamsiraegi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -14096,6 +14250,8 @@
     },
     {
       "id": "sejong-boram-dutum",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -14211,6 +14367,8 @@
     },
     {
       "id": "sejong-boram-sonuison",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -14395,6 +14553,8 @@
     },
     {
       "id": "sejong-boram-ujikeopi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -14492,6 +14652,8 @@
     },
     {
       "id": "sejong-boram-woneochamchi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",
@@ -14595,6 +14757,8 @@
     },
     {
       "id": "sejong-boram-chungsilok",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-boram",
       "area_name": "세종 보람동",
       "area_short": "보람동",

@@ -3,13 +3,17 @@
     "id": "sejong-hansol",
     "name": "세종 한솔동",
     "short_name": "한솔동",
-    "city": "세종특별자치시"
+    "city": "세종특별자치시",
+    "city_id": "sejong",
+    "city_name": "세종"
   },
   "updated_at": "2026-12-29T20:15:00+09:00",
   "count": 24,
   "places": [
     {
       "id": "sejong-hansol-kineobautkeopi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -243,6 +247,8 @@
     },
     {
       "id": "sejong-hansol-hyanghamgage",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -371,6 +377,8 @@
     },
     {
       "id": "sejong-hansol-haemil",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -536,6 +544,8 @@
     },
     {
       "id": "sejong-hansol-pangsyogwajajeom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -748,6 +758,8 @@
     },
     {
       "id": "sejong-hansol-haepimissalguksu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -979,6 +991,8 @@
     },
     {
       "id": "sejong-hansol-keunjipppyeodaeitneunjjamppong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -1221,6 +1235,8 @@
     },
     {
       "id": "sejong-hansol-bipeuria",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -1406,6 +1422,8 @@
     },
     {
       "id": "sejong-hansol-ssadagimbap",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -1566,6 +1584,8 @@
     },
     {
       "id": "sejong-hansol-yukwaehansang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -1744,6 +1764,8 @@
     },
     {
       "id": "sejong-hansol-ttobagigomtang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -1883,6 +1905,8 @@
     },
     {
       "id": "sejong-hansol-syogunchamchi-chobapjeonmunjeom",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -2102,6 +2126,8 @@
     },
     {
       "id": "sejong-hansol-imunsugeomeunkonggamjatang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -2358,6 +2384,8 @@
     },
     {
       "id": "sejong-hansol-kapehansol",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -2518,6 +2546,8 @@
     },
     {
       "id": "sejong-hansol-sarangchae",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -2684,6 +2714,8 @@
     },
     {
       "id": "sejong-hansol-jeongseusi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -2869,6 +2901,8 @@
     },
     {
       "id": "sejong-hansol-songtanjuwonbudaejjigae",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -3094,6 +3128,8 @@
     },
     {
       "id": "sejong-hansol-dugeundwaejigimchijjim",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -3275,6 +3311,8 @@
     },
     {
       "id": "sejong-hansol-yeonumidam",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -3408,6 +3446,8 @@
     },
     {
       "id": "sejong-hansol-isyuyangkkochimaeul",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -3592,6 +3632,8 @@
     },
     {
       "id": "sejong-hansol-ungseusongtanjjokgalbi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -3701,6 +3743,8 @@
     },
     {
       "id": "sejong-hansol-sejongmemilkkotpilmuryeop",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -3860,6 +3904,8 @@
     },
     {
       "id": "sejong-hansol-badahanjeopsi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -3963,6 +4009,8 @@
     },
     {
       "id": "sejong-hansol-singanemaeuntteokboki",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",
@@ -4078,6 +4126,8 @@
     },
     {
       "id": "sejong-hansol-sejongmyeonga",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-hansol",
       "area_name": "세종 한솔동",
       "area_short": "한솔동",

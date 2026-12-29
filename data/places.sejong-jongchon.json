@@ -3,13 +3,17 @@
     "id": "sejong-jongchon",
     "name": "세종 종촌동",
     "short_name": "종촌동",
-    "city": "세종특별자치시"
+    "city": "세종특별자치시",
+    "city_id": "sejong",
+    "city_name": "세종"
   },
   "updated_at": "2026-12-29T20:15:00+09:00",
   "count": 22,
   "places": [
     {
       "id": "sejong-jongchon-jungbususan",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -232,6 +236,8 @@
     },
     {
       "id": "sejong-jongchon-syabeuyeonriji",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -461,6 +467,8 @@
     },
     {
       "id": "sejong-jongchon-ropeuaenreopeubeikeusyop",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -686,6 +694,8 @@
     },
     {
       "id": "sejong-jongchon-taejeong",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -909,6 +919,8 @@
     },
     {
       "id": "sejong-jongchon-wongiok",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -1082,6 +1094,8 @@
     },
     {
       "id": "sejong-jongchon-sunjeongjokbal",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -1259,6 +1273,8 @@
     },
     {
       "id": "sejong-jongchon-amelrinhil",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -1381,6 +1397,8 @@
     },
     {
       "id": "sejong-jongchon-beuraundonkkaseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -1584,6 +1602,8 @@
     },
     {
       "id": "sejong-jongchon-bongchujjimdalk",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -1719,6 +1739,8 @@
     },
     {
       "id": "sejong-jongchon-pyeongyangnaengmyeon-migamyeonok",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -1911,6 +1933,8 @@
     },
     {
       "id": "sejong-jongchon-syabeuholri-jjokgalbi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -2147,6 +2171,8 @@
     },
     {
       "id": "sejong-jongchon-kapehata",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -2249,6 +2275,8 @@
     },
     {
       "id": "sejong-jongchon-jeirijeu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -2346,6 +2374,8 @@
     },
     {
       "id": "sejong-jongchon-pangjyureu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -2487,6 +2517,8 @@
     },
     {
       "id": "sejong-jongchon-tteokhanuitteokbang",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -2584,6 +2616,8 @@
     },
     {
       "id": "sejong-jongchon-joheunachimpeiseuteuri",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -2681,6 +2715,8 @@
     },
     {
       "id": "sejong-jongchon-jjasai",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -2784,6 +2820,8 @@
     },
     {
       "id": "sejong-jongchon-gulmaeulnakjichon",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -2897,6 +2935,8 @@
     },
     {
       "id": "sejong-jongchon-ppaseutaseu",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -3059,6 +3099,8 @@
     },
     {
       "id": "sejong-jongchon-gogigogi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -3200,6 +3242,8 @@
     },
     {
       "id": "sejong-jongchon-jeongtongchuncheondalkgalbi",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
@@ -3353,6 +3397,8 @@
     },
     {
       "id": "sejong-jongchon-seongsilbapjip",
+      "city": "sejong",
+      "city_name": "세종",
       "area_id": "sejong-jongchon",
       "area_name": "세종 종촌동",
       "area_short": "종촌동",
