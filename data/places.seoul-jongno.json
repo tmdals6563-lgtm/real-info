@@ -8,7 +8,7 @@
     "city_name": "서울"
   },
   "updated_at": "2026-12-30T01:30:00+09:00",
-  "count": 133,
+  "count": 164,
   "places": [
     {
       "id": "seoul-jongno-seorinnakji",
@@ -762,6 +762,216 @@
       "lat": 37.5722618958552,
       "lng": 126.98588637389,
       "kakao_place_url": "https://place.map.kakao.com/7997827"
+    },
+    {
+      "id": "seoul-jongno-jonggakbapsang",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "종각밥상",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "한식",
+      "industry": "korean",
+      "address_road": "서울 종로구 종로11길 9-10",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-jonggakbapsang/",
+      "verified_blogger_count": 28,
+      "verified_post_count": 28,
+      "latest_post_date": "2026-12-29",
+      "latest_post_label": "2026.12.29",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 1개 (웨이팅)"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": false,
+      "filters": [
+        "none",
+        "solo_ok",
+        "single_table",
+        "solo_avail"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "주차 불가",
+          "value": "none",
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차 : 전용 주차장 없음",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/jkcbest96/224517645398",
+              "blog_name": "먹찬의 취미생활",
+              "post_id": "ev_1075ac2fb425",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차 불가",
+              "post_month": "2026.09",
+              "source_url": "https://blog.naver.com/gas_yoon/224414570596",
+              "blog_name": "가용아 우리 내일 뭐할까",
+              "post_id": "ev_51407a63f12b",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 7,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "1층은 원목 스타일의 4인용 테이블이 여유 있게 배치되어 있고, 벽면을 따라 바 형태의 좌석도 마련되어 있어 혼밥부터 직장인 회식, 지인 모임까지 두루 소화하기 좋은 구조입니다.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/isop0315/224512145250",
+              "blog_name": "이솝의 신나는하루",
+              "post_id": "ev_cf30058f560e",
+              "confidence": 0.85
+            },
+            {
+              "quote": "갈 때마다 단체로 오셔서 식사하는 손님들도 한 팀씩은 보였고, 혼자 식사하시는 분들도 계셨답니다.",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/wmakeupjr/224455501238",
+              "blog_name": "종로 더블유(W)메이크업",
+              "post_id": "ev_129fc02d2be0",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.old_local",
+          "label": "노포",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "전체적으로 약간 노포 느낌이 나는 한식당인데 내부는 깔끔한 편이에요.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/jkcbest96/224517645398",
+              "blog_name": "먹찬의 취미생활",
+              "post_id": "ev_1075ac2fb425",
+              "confidence": 0.85
+            },
+            {
+              "quote": "노포느낌이었는데, 다시가보니 엥?",
+              "post_month": "2026.03",
+              "source_url": "https://blog.naver.com/hannas9768/224216632619",
+              "blog_name": "도도한 난이",
+              "post_id": "ev_9dcd9a53c371",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "solo.low_wait",
+          "title": "웨이팅",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": false,
+              "label": "웨이팅 있음",
+              "count": 6,
+              "quotes": [
+                {
+                  "quote": "점심에는 웨이팅 있는 종각역 점심 맛집이고",
+                  "post_month": "2026.11",
+                  "source_url": "https://blog.naver.com/yeseuldp/224461038670",
+                  "blog_name": "출근만큼여행 - yeseul time",
+                  "post_id": "ev_6f5be0d48c00",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": true,
+              "label": "웨이팅 적음",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "점심시간에 웨이팅이 생길 때도 있지만 1층과 2층 모두 좌석이 많고, 이번 방문에서는 별도의 웨이팅 없이 식사할 수 있었습니다.",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/jkcbest96/224517645398",
+                  "blog_name": "먹찬의 취미생활",
+                  "post_id": "ev_1075ac2fb425",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "주차 : 전용 주차장 없음",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/jkcbest96/224517645398",
+        "blog_name": "먹찬의 취미생활"
+      },
+      "facts": {
+        "hours": {
+          "value": "11:00~22:00",
+          "quote": "영업시간 : 11:00 ~ 22:00",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/jkcbest96/224517645398",
+          "blog_name": "먹찬의 취미생활"
+        },
+        "break_time": {
+          "value": "14:30~17:00",
+          "quote": "브레이크타임 : 14:30 ~ 17:00",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/jkcbest96/224517645398",
+          "blog_name": "먹찬의 취미생활"
+        },
+        "closed_days": {
+          "value": "매주 일요일",
+          "quote": "정기휴무 : 매주 일요일",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/jkcbest96/224517645398",
+          "blog_name": "먹찬의 취미생활"
+        },
+        "parking_spec": {
+          "value": "차량을 가져올 경우 주차공간은 없으며 주변 유료 주차장을 이용하셔야",
+          "quote": "차량을 가져올 경우 주차공간은 없으며 주변 유료 주차장을 이용하셔야 합니다.",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/isop0315/224512145250",
+          "blog_name": "이솝의 신나는하루"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "yes",
+          "quote": "1인석도 있어서 혼밥도 가능하답니다.",
+          "post_month": "2026.09",
+          "source_url": "https://blog.naver.com/22017204_a/224427609004",
+          "blog_name": "효로롱 뾰로롱.｡*⋰˚☆"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "특이사항 1·2층 사용 / 단체 예약 가능 / 포장·배달 가능 / 반찬 셀프 코너 / 태블릿 주문 / 무선 인터넷 / 남녀 화장실 구분",
+          "post_month": "2026.09",
+          "source_url": "https://blog.naver.com/gas_yoon/224414570596",
+          "blog_name": "가용아 우리 내일 뭐할까"
+        }
+      },
+      "parking_summary": "주차 불가",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.5709607768455,
+      "lng": 126.985216494195,
+      "kakao_place_url": "https://place.map.kakao.com/529153795"
     },
     {
       "id": "seoul-jongno-pungsimdang",
@@ -1842,6 +2052,204 @@
       "lat": 37.572229076136274,
       "lng": 126.99121917309347,
       "kakao_place_url": "https://place.map.kakao.com/1342580789"
+    },
+    {
+      "id": "seoul-jongno-simgyeonghuirararaendeu-gwanghwamun",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "심경희라라랜드 광화문",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "갈비",
+      "industry": "meat",
+      "address_road": "서울 종로구 삼봉로 95",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-simgyeonghuirararaendeu-gwanghwamun/",
+      "verified_blogger_count": 25,
+      "verified_post_count": 25,
+      "latest_post_date": "2026-12-29",
+      "latest_post_label": "2026.12.29",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 1개 (주차 유형)"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "free",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.free_minutes",
+          "label": "90분 무료",
+          "value": 90,
+          "agree": 10,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차 : 종로대성스카이렉스 주차장 지하 2,3층, (1시간 30분 무료",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/heinz35/224535195302",
+              "blog_name": "임금님의 블로그",
+              "post_id": "ev_6bc2f975d3da",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차가능 (1시간30분 무료)",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/darkbrownsugar/224529428432",
+              "blog_name": "까만콩일상로그 ❛ε ❛♪",
+              "post_id": "ev_3fdc599920ae",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 7,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차가능 (1시간30분 무료)",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/darkbrownsugar/224529428432",
+              "blog_name": "까만콩일상로그 ❛ε ❛♪",
+              "post_id": "ev_3fdc599920ae",
+              "confidence": 0.85
+            },
+            {
+              "quote": "차는 종로대성스카이렉스 지하 2~3층에 주차하면 90분 무료예요.",
+              "post_month": "2026.06",
+              "source_url": "https://blog.naver.com/ggugam/224295052160",
+              "blog_name": "꾸운감자의 유쾌한 하루",
+              "post_id": "ev_9823f9e7f86f",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.low_wait",
+          "label": "웨이팅 있음",
+          "value": false,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "좀만 더 빨리올걸 이미 웨이팅이 있었다ㅠㅠ",
+              "post_month": "2026.02",
+              "source_url": "https://blog.naver.com/yeoreumaaa/224173161667",
+              "blog_name": "m e m o",
+              "post_id": "ev_4693bb87e1c6",
+              "confidence": 0.85
+            },
+            {
+              "quote": "그 때도 줄서는 맛집이라고 들었는데.....",
+              "post_month": "2025.10",
+              "source_url": "https://blog.naver.com/izzyoh/224053225756",
+              "blog_name": "뽕스키친",
+              "post_id": "ev_327412b1e6e6",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 11,
+              "quotes": [
+                {
+                  "quote": "주차가능 (1시간30분 무료)",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/darkbrownsugar/224529428432",
+                  "blog_name": "까만콩일상로그 ❛ε ❛♪",
+                  "post_id": "ev_3fdc599920ae",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "none",
+              "label": "주차 불가",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "종각, 광화문 쪽 맛집은 아무래도 피맛골 골목 사이에 있는 경우가 많아서 🫠 주차가 어려운 곳이 많은 편이라...",
+                  "post_month": "2025.10",
+                  "source_url": "https://blog.naver.com/shuah-/224035038761",
+                  "blog_name": "김갖의 여행 아카이빙 ✈️",
+                  "post_id": "ev_2a57ff7cfef0",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "주차 : 종로대성스카이렉스 주차장 지하 2,3층, (1시간 30분 무료",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/heinz35/224535195302",
+        "blog_name": "임금님의 블로그"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 11:00~22:30",
+          "quote": "영업시간 : 매일 11:00~22:30",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/heinz35/224535195302",
+          "blog_name": "임금님의 블로그"
+        },
+        "break_time": {
+          "value": "14:30~17:00",
+          "quote": "14:30~17:00 브레이크타임",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/heinz35/224535195302",
+          "blog_name": "임금님의 블로그"
+        },
+        "closed_days": null,
+        "parking_spec": {
+          "value": "1시간 30분 무료",
+          "quote": "주차 : 종로대성스카이렉스 주차장 지하 2,3층, (1시간 30분 무료",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/heinz35/224535195302",
+          "blog_name": "임금님의 블로그"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "기타: 단체 이용 가능, 포장, 예약, 무선 인터넷, 유아의자, 남/녀 화장실 구분, 간편결제, 주차",
+          "post_month": "2026.01",
+          "source_url": "https://blog.naver.com/25nb_wud/224144305613",
+          "blog_name": "뉴뉴블 일상"
+        }
+      },
+      "parking_summary": "무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.57260021278092,
+      "lng": 126.98247448287081,
+      "kakao_place_url": "https://place.map.kakao.com/779352240"
     },
     {
       "id": "seoul-jongno-gaeseongmandu-gung",
@@ -4046,6 +4454,453 @@
       "kakao_place_url": "https://place.map.kakao.com/783839483"
     },
     {
+      "id": "seoul-jongno-insadongsujebi",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "인사동수제비",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "한식",
+      "industry": "korean",
+      "address_road": "서울 종로구 인사동8길 14-1",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-insadongsujebi/",
+      "verified_blogger_count": 23,
+      "verified_post_count": 23,
+      "latest_post_date": "2026-12-28",
+      "latest_post_label": "2026.12.28",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 1개 (웨이팅)"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": false,
+      "filters": [
+        "none",
+        "solo_ok",
+        "solo_avail"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "주차 불가",
+          "value": "none",
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차 정보 : 주차장 없음",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/gosunnaee/224498813295",
+              "blog_name": "순내의 여행 기록",
+              "post_id": "ev_2a8668eaec00",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차: 주차가 어려운 편이라 대중교통 이용 추천",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/todoreview/224460411165",
+              "blog_name": "토도의 휘파람",
+              "post_id": "ev_0566cd170abe",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.difficulty",
+          "label": "주차 어려움",
+          "value": "hard",
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차: 주차가 어려운 편이라 대중교통 이용 추천",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/todoreview/224460411165",
+              "blog_name": "토도의 휘파람",
+              "post_id": "ev_0566cd170abe",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차가 어려워서 별하나 뺐어요, 하지만 맛은 최고!",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/eunoia0706/224380354657",
+              "blog_name": "유노이아(Eunoia)의 보통의 하루",
+              "post_id": "ev_7436ae199ddd",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "혼자 방문하는 분은 오후 1시 이후에",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/todoreview/224460411165",
+              "blog_name": "토도의 휘파람",
+              "post_id": "ev_0566cd170abe",
+              "confidence": 0.85
+            },
+            {
+              "quote": "점심 피크 혼밥은 13시 이후부터 가능합니다.",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/jjuba424/224457864266",
+              "blog_name": "갱쭈바",
+              "post_id": "ev_e0ee1a9880c9",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.old_local",
+          "label": "노포",
+          "value": true,
+          "agree": 7,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "오랜만에 인사동 쌈지길 근처 나들이 갔다가, 마음까지 몽글몽글해지는 따뜻한 한옥 노포 맛집 '인사동수제비'에 다녀왔어요.",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/muk_n_play/224468948210",
+              "blog_name": "muk_n_play",
+              "post_id": "ev_6a949aad3942",
+              "confidence": 0.85
+            },
+            {
+              "quote": "인사동 특유의 고즈넉한 골목길 정취와 함께 뜨끈하고 진한 국물 한 그릇이 생각날 때마다 찾게 되는 종로의 대표 노포 맛집, ‘인사동수제비’에 다녀왔습니다.",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/jjuba424/224457864266",
+              "blog_name": "갱쭈바",
+              "post_id": "ev_e0ee1a9880c9",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "solo.low_wait",
+          "title": "웨이팅",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": true,
+              "label": "웨이팅 적음",
+              "count": 5,
+              "quotes": [
+                {
+                  "quote": "저흰 낮 12시에 방문했구요, 대기없이",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/berry_mom_/224533293333",
+                  "blog_name": "딸기맘의 하루...",
+                  "post_id": "ev_df89362b4a0c",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": false,
+              "label": "웨이팅 있음",
+              "count": 4,
+              "quotes": [
+                {
+                  "quote": "여기서 가다보면 마늘보쌈집에도 줄서있긴한데, 끝까지 좀더 들어가야 수제비집이 나온다.",
+                  "post_month": "2026.11",
+                  "source_url": "https://blog.naver.com/delightcafe810/224483514684",
+                  "blog_name": "엘리네",
+                  "post_id": "ev_806023e98b28",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "주차 정보 : 주차장 없음",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/gosunnaee/224498813295",
+        "blog_name": "순내의 여행 기록"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 11:30~20:40 (14;50~17:00브레이크타임, 19:50라스트오더)",
+          "quote": "영업시간: 매일 11:30~20:40 (14;50~17:00브레이크타임, 19:50라스트오더)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/bpattaya/224508993016",
+          "blog_name": "행복미방's Viva la Vida!"
+        },
+        "break_time": {
+          "value": "14:50~17:00",
+          "quote": "브레이크 타임: 14:50- 17:00",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/ju2back/224512427343",
+          "blog_name": "쥬주의 하루· ₊ ˚✿"
+        },
+        "closed_days": {
+          "value": "연중무휴",
+          "quote": "휴무일 : 연중무휴",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/gosunnaee/224498813295",
+          "blog_name": "순내의 여행 기록"
+        },
+        "parking_spec": {
+          "value": "바로 앞에 주차장이 있지만 10분에 1500원",
+          "quote": "바로 앞에 주차장이 있지만 10분에 1500원..",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/berry_mom_/224533293333",
+          "blog_name": "딸기맘의 하루..."
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "화장실여부 : 남/녀 화장실 구분",
+          "post_month": "2026.07",
+          "source_url": "https://blog.naver.com/djdy1616/224350151253",
+          "blog_name": "도란찌의 일상생활"
+        }
+      },
+      "parking_summary": "주차 불가",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.5741431931209,
+      "lng": 126.986053557287,
+      "kakao_place_url": "https://place.map.kakao.com/11162975"
+    },
+    {
+      "id": "seoul-jongno-jangsusamgyetang",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "장수삼계탕 낙원점",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "고깃집",
+      "industry": "meat",
+      "address_road": "서울 종로구 종로17길 52",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-jangsusamgyetang/",
+      "verified_blogger_count": 22,
+      "verified_post_count": 22,
+      "latest_post_date": "2026-12-28",
+      "latest_post_label": "2026.12.28",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 2개 (주차 유형, 웨이팅)"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": false,
+      "filters": [
+        "solo_ok",
+        "no_break",
+        "solo_avail"
+      ],
+      "tags": [
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "복날(중복) 기준, 오후 5시 15분에 도착했는데 앞에 2팀과 1인 손님 두 분이 있었고 약 10분 대기 후 자리에 앉았습니다!",
+              "post_month": "2026.07",
+              "source_url": "https://blog.naver.com/be_mean/224361086535",
+              "blog_name": "Log: RoA",
+              "post_id": "ev_2acbb48e1ddc",
+              "confidence": 0.85
+            },
+            {
+              "quote": "저는 여기 혼밥 하러도 자주 가는데요?",
+              "post_month": "2026.03",
+              "source_url": "https://blog.naver.com/luv_s_/224211439648",
+              "blog_name": "Happiness collector",
+              "post_id": "ev_e8f0df67e360",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.old_local",
+          "label": "노포",
+          "value": true,
+          "agree": 6,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "종로3가 찐 찐 노포 맛집을 소개할게요!",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/love4633530/224528316441",
+              "blog_name": "rimikong daily",
+              "post_id": "ev_dcc2e9ab72f4",
+              "confidence": 0.85
+            },
+            {
+              "quote": "35년 노포 원조 장수삼계탕에서 남녀노소 어른 아이 모두가 좋아할 한 그릇을 꼭 한번 먹어 보세요.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/hwanyeon_/224523710184",
+              "blog_name": "맛집열차 | 맛있는 트렌드 정거장",
+              "post_id": "ev_b868c414acba",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "none",
+              "label": "주차 불가",
+              "count": 5,
+              "quotes": [
+                {
+                  "quote": "주차 : 주차불가",
+                  "post_month": "2026.07",
+                  "source_url": "https://blog.naver.com/change_02/224347270674",
+                  "blog_name": "체인지 라이프",
+                  "post_id": "ev_7c2975479561",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "전용 주차장 이용 어려움",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/love4633530/224528316441",
+                  "blog_name": "rimikong daily",
+                  "post_id": "ev_dcc2e9ab72f4",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "solo.low_wait",
+          "title": "웨이팅",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": false,
+              "label": "웨이팅 있음",
+              "count": 3,
+              "quotes": [
+                {
+                  "quote": "오픈 시간 20분 전부터 도착해서 기다렸는데도 벌써 줄이 길게 늘어서 있더라고요.",
+                  "post_month": "2026.09",
+                  "source_url": "https://blog.naver.com/goody08/224420111297",
+                  "blog_name": "구디 여행 Story",
+                  "post_id": "ev_1fc70a9ceffc",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": true,
+              "label": "웨이팅 적음",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "이른 저녁 시간에 방문해서 그런지 다행히 대기 없이 바로 자리에 앉을 수 있었습니다.",
+                  "post_month": "2026.05",
+                  "source_url": "https://blog.naver.com/bbgg0415/224298477732",
+                  "blog_name": "기록 하나 기록 둘, 그리고",
+                  "post_id": "ev_078d97a7f3b6",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "복날(중복) 기준, 오후 5시 15분에 도착했는데 앞에 2팀과 1인 손님 두 분이 있었고 약 10분 대기 후 자리에 앉았습니다!",
+        "post_month": "2026.07",
+        "source_url": "https://blog.naver.com/be_mean/224361086535",
+        "blog_name": "Log: RoA"
+      },
+      "facts": {
+        "hours": {
+          "value": "월~토 11:00~21:00",
+          "quote": "영업시간 : 월 ~ 토 11:00~21:00 (라스트오더 20:30)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/ilovefood_91/224502318686",
+          "blog_name": "☻ 즐기며 운동하는 삶 ☻"
+        },
+        "break_time": {
+          "value": "없음",
+          "quote": "라스트 오더는 20:30까지 가능하고, 따로 브레이크 타임이 없어서 애매한 시간대에도 방문하기 괜찮겠더라고요.",
+          "post_month": "2026.05",
+          "source_url": "https://blog.naver.com/bbgg0415/224298477732",
+          "blog_name": "기록 하나 기록 둘, 그리고"
+        },
+        "closed_days": {
+          "value": "매주 일요일",
+          "quote": "매주 일요일 휴무*",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/skfkdkwk/224533525102",
+          "blog_name": "혼자놀기 Level.997"
+        },
+        "parking_spec": {
+          "value": "인근 공영주차장",
+          "quote": "인근 낙원상가 공영주차장 이용 추천",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/love4633530/224528316441",
+          "blog_name": "rimikong daily"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "바로 밖에 화장실이 있긴 한데",
+          "quote": "바로 밖에 화장실이 있긴 한데",
+          "post_month": "2026.04",
+          "source_url": "https://blog.naver.com/als6464/224237330735",
+          "blog_name": "두찌네"
+        }
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.57241625306984,
+      "lng": 126.98853633407656,
+      "kakao_place_url": "https://place.map.kakao.com/9416881"
+    },
+    {
       "id": "seoul-jongno-ichigyu",
       "city": "seoul",
       "city_name": "서울",
@@ -4761,6 +5616,212 @@
       "lat": 37.57169474117417,
       "lng": 126.98266713154278,
       "kakao_place_url": "https://place.map.kakao.com/7999718"
+    },
+    {
+      "id": "seoul-jongno-hanarohoegwan",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "하나로회관",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "한식",
+      "industry": "korean",
+      "address_road": "서울 종로구 인사동5길 25",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-hanarohoegwan/",
+      "verified_blogger_count": 25,
+      "verified_post_count": 26,
+      "latest_post_date": "2026-12-27",
+      "latest_post_label": "2026.12.27",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 1개 (무료 주차 시간)"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "free",
+        "quiet",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 8,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차: 하나로빌딩 내 주차장 이용 가능",
+              "post_month": "2026.06",
+              "source_url": "https://blog.naver.com/sunlitdays/224320661526",
+              "blog_name": "✨인생은 썬릿처럼",
+              "post_id": "ev_9ee5a236612a",
+              "confidence": 0.85
+            },
+            {
+              "quote": "무료주차가능🙆‍♀️",
+              "post_month": "2026.04",
+              "source_url": "https://blog.naver.com/melodyline-/224256188293",
+              "blog_name": "멜로디의 신혼일상",
+              "post_id": "ev_0052182c8000",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "무료주차가능🙆‍♀️",
+              "post_month": "2026.04",
+              "source_url": "https://blog.naver.com/melodyline-/224256188293",
+              "blog_name": "멜로디의 신혼일상",
+              "post_id": "ev_0052182c8000",
+              "confidence": 0.85
+            },
+            {
+              "quote": "저녁 2시간, 점심 1시간 무료 주차 가능",
+              "post_month": "2026.03",
+              "source_url": "https://blog.naver.com/happiness_1010_/224220510429",
+              "blog_name": "오늘의 한 입 한 컷",
+              "post_id": "ev_fcde7a361243",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.quiet",
+          "label": "조용",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "얼마 전에 엄마랑 조용하게 식사할 곳",
+              "post_month": "2026.05",
+              "source_url": "https://blog.naver.com/innauui/224286817113",
+              "blog_name": "이요이 낭만따라닷다 ღ",
+              "post_id": "ev_3c743e5a2d39",
+              "confidence": 0.85
+            },
+            {
+              "quote": "조용한 종로 한정식 모임 장소 찾는 분들이",
+              "post_month": "2026.03",
+              "source_url": "https://blog.naver.com/phl000/224215096924",
+              "blog_name": "메텔의 세상",
+              "post_id": "ev_98fd02b770b1",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.free_minutes",
+          "title": "무료 주차 시간",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": 60,
+              "label": "1시간 무료",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "저녁 2시간, 점심 1시간 무료 주차 가능",
+                  "post_month": "2026.03",
+                  "source_url": "https://blog.naver.com/happiness_1010_/224220510429",
+                  "blog_name": "오늘의 한 입 한 컷",
+                  "post_id": "ev_fcde7a361243",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": 120,
+              "label": "2시간 무료",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "주차 가능 : 저녁 2시간 무료 / 점심 1시간 무료",
+                  "post_month": "2026.01",
+                  "source_url": "https://blog.naver.com/poongdong/224138833042",
+                  "blog_name": "열심히 살아가는 평범한 사람",
+                  "post_id": "ev_69476882bf10",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "주차: 하나로빌딩 내 주차장 이용 가능",
+        "post_month": "2026.06",
+        "source_url": "https://blog.naver.com/sunlitdays/224320661526",
+        "blog_name": "✨인생은 썬릿처럼"
+      },
+      "facts": {
+        "hours": {
+          "value": "11:30~21:00",
+          "quote": "영업시간은 11시30분 ~ 21시",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/berry_mom_/224478584344",
+          "blog_name": "딸기맘의 하루..."
+        },
+        "break_time": {
+          "value": "15:00~17:00",
+          "quote": "브레이크타임 15:00 - 17:00",
+          "post_month": "2026.06",
+          "source_url": "https://blog.naver.com/sxming/224313194172",
+          "blog_name": "ෆ송송ෆ"
+        },
+        "closed_days": {
+          "value": "토요일",
+          "quote": "일요일: 하나로회관은 일요일이 휴무라 주말 모임은 토요일로 잡아야 합니다.",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/srysryrhapsry/224504828468",
+          "blog_name": "오늘의 궁금한 장면"
+        },
+        "parking_spec": {
+          "value": "건물 주차장",
+          "quote": "주차는 하나로빌딩 건물에 가능합니다.",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/berry_mom_/224478584344",
+          "blog_name": "딸기맘의 하루..."
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "건물 내부 화장실",
+          "quote": "건물 내 화장실",
+          "post_month": "2025.03",
+          "source_url": "https://blog.naver.com/on_bin/223787079334",
+          "blog_name": "온빈이네"
+        }
+      },
+      "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.57204470048603,
+      "lng": 126.98542909306397,
+      "kakao_place_url": "https://place.map.kakao.com/8641005"
     },
     {
       "id": "seoul-jongno-seonbiok",
@@ -7369,6 +8430,241 @@
       "kakao_place_url": "https://place.map.kakao.com/119873086"
     },
     {
+      "id": "seoul-jongno-jongroseusiya",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "종로스시야",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "일식",
+      "industry": "japanese",
+      "address_road": "서울 종로구 수표로20길 43",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-jongroseusiya/",
+      "verified_blogger_count": 26,
+      "verified_post_count": 26,
+      "latest_post_date": "2026-12-25",
+      "latest_post_label": "2026.12.25",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 1개 (주차 유형)"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": false,
+      "filters": [
+        "solo_ok",
+        "counter",
+        "quiet",
+        "solo_avail"
+      ],
+      "tags": [
+        {
+          "code": "solo.counter_seat",
+          "label": "다찌석",
+          "value": true,
+          "agree": 10,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "들어가면 바로 보이는 바 테이블입니다.",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/bbabi-/224467758056",
+              "blog_name": "힐링에 목숨 거는 사람",
+              "post_id": "ev_565b1eae98a9",
+              "confidence": 0.85
+            },
+            {
+              "quote": "다찌석까지 준비되어 있었어요.",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/suklove8314/224458458303",
+              "blog_name": "행복하게 성장하는 우리 이야기",
+              "post_id": "ev_920046ae4c1a",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "점심에 간단하게 초밥 먹으러 오거나 혼밥 등 소규모로 왔을 때 좋은 자리였고요!",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/bbabi-/224467758056",
+              "blog_name": "힐링에 목숨 거는 사람",
+              "post_id": "ev_565b1eae98a9",
+              "confidence": 0.85
+            },
+            {
+              "quote": "그러니까 혼자 가서 다찌에 앉아도 되고",
+              "post_month": "2026.09",
+              "source_url": "https://blog.naver.com/thanksecret747/224408054532",
+              "blog_name": "발길로그",
+              "post_id": "ev_e132953cd406",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.quiet",
+          "label": "조용",
+          "value": true,
+          "agree": 7,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "조용하게 회 먹을 수 있는 곳을 찾다가 다녀오게 되었는데, 생각 이상으로 세월이 느껴지는 가게였다.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/yosoy_coreana/224340028024",
+              "blog_name": "예원의 나이테",
+              "post_id": "ev_139f6f147c4a",
+              "confidence": 0.85
+            },
+            {
+              "quote": "가족 식사나 소규모 모임, 조용한 종로3가 회식장소를 찾는 분들에게도 잘 맞을 것 같아요.",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/houkiboshi_/224464345576",
+              "blog_name": "취향 기록장",
+              "post_id": "ev_e402f3bd0156",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.old_local",
+          "label": "노포",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "오래된 노포의 위력을 느꼈던",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/hohaho1541/224502810640",
+              "blog_name": "맛도리를 찾아서",
+              "post_id": "ev_f2043eb806d2",
+              "confidence": 0.85
+            },
+            {
+              "quote": "종로에는 워낙 오래된 맛집도 많고 고깃집도 많은데",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/suklove8314/224458458303",
+              "blog_name": "행복하게 성장하는 우리 이야기",
+              "post_id": "ev_920046ae4c1a",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "none",
+              "label": "주차 불가",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "주차불가",
+                  "post_month": "2026.10",
+                  "source_url": "https://blog.naver.com/hamsteropo/224429743024",
+                  "blog_name": "습관성 햄스터만짐이",
+                  "post_id": "ev_303af4dcc6d2",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "근처 공영주차장 이용",
+                  "post_month": "2026.09",
+                  "source_url": "https://blog.naver.com/hyegmonb/224413767508",
+                  "blog_name": "융드례지의 고오급진 하루",
+                  "post_id": "ev_7840144a96f8",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "들어가면 바로 보이는 바 테이블입니다.",
+        "post_month": "2026.11",
+        "source_url": "https://blog.naver.com/bbabi-/224467758056",
+        "blog_name": "힐링에 목숨 거는 사람"
+      },
+      "facts": {
+        "hours": {
+          "value": "11:30~22:00",
+          "quote": "주소는 서울 종로구 수표로20길 43이고, 공개된 영업정보 기준 운영시간은 오전 11시 30분부터 오후 10시까지예요.",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/houkiboshi_/224464345576",
+          "blog_name": "취향 기록장"
+        },
+        "break_time": {
+          "value": "15:00~17:00",
+          "quote": "브레이크 타임 15:00~17:00",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/bbabi-/224467758056",
+          "blog_name": "힐링에 목숨 거는 사람"
+        },
+        "closed_days": {
+          "value": "매주 일요일",
+          "quote": "매주 일요일 정기 휴무일",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/bbabi-/224467758056",
+          "blog_name": "힐링에 목숨 거는 사람"
+        },
+        "parking_spec": {
+          "value": "전용 주차장 없음(주차 불가)",
+          "quote": "주차불가",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/hamsteropo/224429743024",
+          "blog_name": "습관성 햄스터만짐이"
+        },
+        "counter_seat": {
+          "value": "yes",
+          "quote": "들어가면 바로 보이는 바 테이블입니다.",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/bbabi-/224467758056",
+          "blog_name": "힐링에 목숨 거는 사람"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "그리고 화장실은 식당 내부에 위치해 있었는데요",
+          "quote": "그리고 화장실은 식당 내부에 위치해 있었는데요.",
+          "post_month": "2026.09",
+          "source_url": "https://blog.naver.com/yuyuyu1027/224422396836",
+          "blog_name": "뚜벅이의 한걸음 여행log"
+        }
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.11",
+      "lat": 37.57003790699773,
+      "lng": 126.9919382213289,
+      "kakao_place_url": "https://place.map.kakao.com/1681905218"
+    },
+    {
       "id": "seoul-jongno-buchonyukhoe",
       "city": "seoul",
       "city_name": "서울",
@@ -9305,6 +10601,142 @@
       "kakao_place_url": "https://place.map.kakao.com/405735391"
     },
     {
+      "id": "seoul-jongno-halmaeguksu",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "할매국수",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "국수·칼국수",
+      "industry": "korean",
+      "address_road": "서울 종로구 돈화문로4길 5",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-halmaeguksu/",
+      "verified_blogger_count": 15,
+      "verified_post_count": 16,
+      "latest_post_date": "2026-12-24",
+      "latest_post_label": "2026.12.24",
+      "confidence": {
+        "key": "confirmed",
+        "label": "확인됨",
+        "reason": "서로 다른 내돈내산 후기 2건 이상 · 엇갈림 없음 · 최근 확인 6개월 이내"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": false,
+      "filters": [
+        "solo_ok",
+        "no_break",
+        "solo_avail"
+      ],
+      "tags": [
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "편의: 노포, 초복메뉴추천, 혼밥, 상세정보, 언급채널, 생활의달인, 결제방식, 제로페이, 장소키워드",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/gwangdduck/224516738198",
+              "blog_name": "덕후네일상",
+              "post_id": "ev_71b25b796a74",
+              "confidence": 0.85
+            },
+            {
+              "quote": "추천 대상** : 혼밥 / 가성비 중시 / 옛날 손맛 좋아하는 분",
+              "post_month": "2026.04",
+              "source_url": "https://blog.naver.com/altocndcompany/224250487083",
+              "blog_name": "알토씨엔디주식회사",
+              "post_id": "ev_799f35b3f076",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.old_local",
+          "label": "노포",
+          "value": true,
+          "agree": 5,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "편의: 노포, 초복메뉴추천, 혼밥, 상세정보, 언급채널, 생활의달인, 결제방식, 제로페이, 장소키워드",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/gwangdduck/224516738198",
+              "blog_name": "덕후네일상",
+              "post_id": "ev_71b25b796a74",
+              "confidence": 0.85
+            },
+            {
+              "quote": "노포 감성 가득 .",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/onuiie/224436964520",
+              "blog_name": "오물조물 ࿉∥",
+              "post_id": "ev_010cc6d546ac",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "편의: 노포, 초복메뉴추천, 혼밥, 상세정보, 언급채널, 생활의달인, 결제방식, 제로페이, 장소키워드",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/gwangdduck/224516738198",
+        "blog_name": "덕후네일상"
+      },
+      "facts": {
+        "hours": {
+          "value": "10:30~18:00",
+          "quote": "영업시간: 10:30 ~ 18:00",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/gwangdduck/224516738198",
+          "blog_name": "덕후네일상"
+        },
+        "break_time": {
+          "value": "없음",
+          "quote": "브레이크타임: 없음",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/gwangdduck/224516738198",
+          "blog_name": "덕후네일상"
+        },
+        "closed_days": {
+          "value": "매주 일요일",
+          "quote": "휴무: 매주 일요일",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/gwangdduck/224516738198",
+          "blog_name": "덕후네일상"
+        },
+        "parking_spec": {
+          "value": "의 주차 공간이 불가하니 가급적 대중교통을 이용해 찾아오시는 것이 훨씬 편",
+          "quote": "골목 안쪽에 자리 잡고 있어 별도의 주차 공간이 불가하니 가급적 대중교통을 이용해 찾아오시는 것이 훨씬 편하답니다.",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/gwangdduck/224516738198",
+          "blog_name": "덕후네일상"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.5701001193972,
+      "lng": 126.992606068227,
+      "kakao_place_url": "https://place.map.kakao.com/15623350"
+    },
+    {
       "id": "seoul-jongno-jonggamandu",
       "city": "seoul",
       "city_name": "서울",
@@ -9487,6 +10919,219 @@
       "lat": 37.56892140113688,
       "lng": 126.98971861238374,
       "kakao_place_url": "https://place.map.kakao.com/1580329739"
+    },
+    {
+      "id": "seoul-jongno-jongrojinnakji",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "종로진낙지 본점",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "해물·생선",
+      "industry": "korean",
+      "address_road": "서울 종로구 수표로 122",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-jongrojinnakji/",
+      "verified_blogger_count": 27,
+      "verified_post_count": 27,
+      "latest_post_date": "2026-12-23",
+      "latest_post_label": "2026.12.23",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 2개 (주차 유형, 웨이팅)"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": false,
+      "filters": [],
+      "tags": [
+        {
+          "code": "solo.quiet",
+          "label": "조용하지 않음",
+          "value": false,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "시끄럽지는 않은 분위기였음!",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/gkdmsgkfn/224527396413",
+              "blog_name": "haru",
+              "post_id": "ev_5d2903578003",
+              "confidence": 0.85
+            },
+            {
+              "quote": "시끌시끌 소주한잔하기에도 좋은",
+              "post_month": "2025.10",
+              "source_url": "https://blog.naver.com/b401b401/224047076036",
+              "blog_name": "적당히 벌고, 아주 잘 살기.",
+              "post_id": "ev_01b1a8f57d78",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.old_local",
+          "label": "노포",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "한줄평 : 안 먹은 술도 해장되는 시원한 연포탕 한 그릇, 30년 전통 종로3가 노포 종로진낙지 솔직 후기!",
+              "post_month": "2026.09",
+              "source_url": "https://blog.naver.com/jzzz_ng/224411057829",
+              "blog_name": "현둥의 일상 아카이브",
+              "post_id": "ev_7dfd1e4cdb5e",
+              "confidence": 0.85
+            },
+            {
+              "quote": "외관부터 딱 오래된 맛집 느낌이 나는 곳!",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/aurora365_/224389856271",
+              "blog_name": "유아이zip_님의 블로그",
+              "post_id": "ev_70c598617cb3",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "none",
+              "label": "주차 불가",
+              "count": 7,
+              "quotes": [
+                {
+                  "quote": "주차 불가",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/gkdmsgkfn/224527396413",
+                  "blog_name": "haru",
+                  "post_id": "ev_5d2903578003",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "주차 : 대일빌딩 주차하면 30분 무료주차가능 ⭕️",
+                  "post_month": "2026.05",
+                  "source_url": "https://blog.naver.com/happybible_729/224288939470",
+                  "blog_name": "ⒺⓈⓉⒿ + ⒾⓈⓉⒿ 신혼일기ღ",
+                  "post_id": "ev_2786913c5463",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "solo.low_wait",
+          "title": "웨이팅",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": true,
+              "label": "웨이팅 적음",
+              "count": 8,
+              "quotes": [
+                {
+                  "quote": "2호점에 한 자리가 남아서 다행히 웨이팅없이",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/gkdmsgkfn/224527396413",
+                  "blog_name": "haru",
+                  "post_id": "ev_5d2903578003",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": false,
+              "label": "웨이팅 있음",
+              "count": 5,
+              "quotes": [
+                {
+                  "quote": "웨이팅 있을 시 식사시간 90분 제한",
+                  "post_month": "2026.11",
+                  "source_url": "https://blog.naver.com/yjsm_foodtrip/224461912066",
+                  "blog_name": "YJ=SM / foodtrip",
+                  "post_id": "ev_061833c45a79",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "시끄럽지는 않은 분위기였음!",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/gkdmsgkfn/224527396413",
+        "blog_name": "haru"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 11:00~24:00",
+          "quote": "영업시간 : 매일 11:00 ~ 24:00",
+          "post_month": "2026.09",
+          "source_url": "https://blog.naver.com/jzzz_ng/224411057829",
+          "blog_name": "현둥의 일상 아카이브"
+        },
+        "break_time": {
+          "value": "11:00~22:00",
+          "quote": "영업시간: 11:00~22:00 (라스트오더 21:00, 브레이크타임 확인)",
+          "post_month": "2026.02",
+          "source_url": "https://blog.naver.com/partnercenter/224181731464",
+          "blog_name": "♥슬기로운 삼다수♥"
+        },
+        "closed_days": {
+          "value": "연중무휴",
+          "quote": "연중무휴로 운영되기 때문에 명절이나 휴일에도 걱정 없이 찾아갈 수 있다는 점이 장점이에요.",
+          "post_month": "2026.02",
+          "source_url": "https://blog.naver.com/kamlala84/224181657572",
+          "blog_name": "먹로그❤️"
+        },
+        "parking_spec": {
+          "value": "전용 주차장 없음(주차 불가)",
+          "quote": "주차 불가",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/gkdmsgkfn/224527396413",
+          "blog_name": "haru"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "외부 화장실",
+          "quote": "화장실은 열쇠를 가져가면 외부에 청경하게 유지되어 있어요.",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/sheryl1/224508461012",
+          "blog_name": "HEEHEE HOUSE Daily record"
+        }
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.572116274176494,
+      "lng": 126.98908992109881,
+      "kakao_place_url": "https://place.map.kakao.com/8524280"
     },
     {
       "id": "seoul-jongno-chwiyabeolguksi",
@@ -9936,6 +11581,434 @@
       "kakao_place_url": "https://place.map.kakao.com/1489722933"
     },
     {
+      "id": "seoul-jongno-angukgoda",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "안국고다",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "한식",
+      "industry": "korean",
+      "address_road": "서울 종로구 인사동14길 10",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-angukgoda/",
+      "verified_blogger_count": 28,
+      "verified_post_count": 28,
+      "latest_post_date": "2026-12-22",
+      "latest_post_label": "2026.12.22",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 2개 (주차 유형, 웨이팅)"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": false,
+      "filters": [
+        "solo_ok",
+        "quiet",
+        "no_break",
+        "solo_avail"
+      ],
+      "tags": [
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 5,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "혼자 식사하는 분들도 있었다.",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/yulmuwiki/224391385906",
+              "blog_name": "직접 찾아본 정보를 한눈에, 율무위키",
+              "post_id": "ev_03e7fd01d9a2",
+              "confidence": 0.85
+            },
+            {
+              "quote": "혼자 와도 좋고, 친구랑 와도 좋고",
+              "post_month": "2026.06",
+              "source_url": "https://blog.naver.com/ojoojo7/224308101581",
+              "blog_name": "완주·전북 로컬 큐레이터 너울가지",
+              "post_id": "ev_31a0ff5461f7",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.quiet",
+          "label": "조용",
+          "value": true,
+          "agree": 6,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "한옥 특유의 나무 질감과 차분한 분위기가",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/jnpstay/224395984709",
+              "blog_name": "우리 여기서 추억해♡",
+              "post_id": "ev_b771883568c3",
+              "confidence": 0.85
+            },
+            {
+              "quote": "조용하고 여유롭게 시간을 보낼 수 있었습니다",
+              "post_month": "2026.07",
+              "source_url": "https://blog.naver.com/j_hy0/224362299030",
+              "blog_name": "개발자의 은밀한 취미",
+              "post_id": "ev_e4e1f71a7e3a",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "none",
+              "label": "주차 불가",
+              "count": 3,
+              "quotes": [
+                {
+                  "quote": "주차 불가",
+                  "post_month": "2026.10",
+                  "source_url": "https://blog.naver.com/yjin023/224449917186",
+                  "blog_name": "밋피",
+                  "post_id": "ev_5ffc92579e5e",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "주차: 주변 주차장 이용",
+                  "post_month": "2026.04",
+                  "source_url": "https://blog.naver.com/shj43381/224253187408",
+                  "blog_name": "ENTP 성형외과전문의의 일상, 공부, 낙서",
+                  "post_id": "ev_f89bf29b8978",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "solo.low_wait",
+          "title": "웨이팅",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": false,
+              "label": "웨이팅 있음",
+              "count": 10,
+              "quotes": [
+                {
+                  "quote": "웨이팅 : 평소에 웨이팅이 있다고 해요.",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/heegong__/224517791619",
+                  "blog_name": "-",
+                  "post_id": "ev_85b4d63f2715",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": true,
+              "label": "웨이팅 적음",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "다만 웨이팅이 없더라도 재료 소진 이슈가 있어서 시간 체크는 꼭 하셔야 해요.",
+                  "post_month": "2026.05",
+                  "source_url": "https://blog.naver.com/rara_starting2023/224294686498",
+                  "blog_name": "Rara's Diary",
+                  "post_id": "ev_be2d85d5b445",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "혼자 식사하는 분들도 있었다.",
+        "post_month": "2026.08",
+        "source_url": "https://blog.naver.com/yulmuwiki/224391385906",
+        "blog_name": "직접 찾아본 정보를 한눈에, 율무위키"
+      },
+      "facts": {
+        "hours": {
+          "value": "월~토 11:00~19:00",
+          "quote": "영업시간 : 월~토 11:00~19:00 (일요일 휴무)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/heegong__/224517791619",
+          "blog_name": "-"
+        },
+        "break_time": {
+          "value": "없음",
+          "quote": "안국고다는 브레이크 타임 없이",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/yunan_h2e/224475003049",
+          "blog_name": "유난스럽게 여행하고 싶은 날"
+        },
+        "closed_days": {
+          "value": "일요일",
+          "quote": "영업시간 : 월~토 11:00~19:00 (일요일 휴무)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/heegong__/224517791619",
+          "blog_name": "-"
+        },
+        "parking_spec": {
+          "value": "전용 주차장 없음(주차 불가)",
+          "quote": "주차 불가",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/yjin023/224449917186",
+          "blog_name": "밋피"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "화장실은 남녀 공용이며 이용하는 데 불편함 없을 만큼",
+          "post_month": "2026.02",
+          "source_url": "https://blog.naver.com/rlarudgks2/224169776009",
+          "blog_name": "일상이벤트"
+        }
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.5747340702955,
+      "lng": 126.984640679406,
+      "kakao_place_url": "https://place.map.kakao.com/215641709"
+    },
+    {
+      "id": "seoul-jongno-toetmarujipdoenjangyesul",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "툇마루집된장예술",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "한식",
+      "industry": "korean",
+      "address_road": "서울 종로구 인사동4길 5-26",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-toetmarujipdoenjangyesul/",
+      "verified_blogger_count": 24,
+      "verified_post_count": 25,
+      "latest_post_date": "2026-12-22",
+      "latest_post_label": "2026.12.22",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 2개 (주차 유형, 조용함)"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": false,
+      "filters": [
+        "solo_ok",
+        "solo_avail"
+      ],
+      "tags": [
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "혼자 먹을 때와 여럿이 나눌 때의 주문은 구분해 생각하면 편하다.",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/pcm2827/224473855192",
+              "blog_name": "0.1 디테일 랩 (0.1 Detail Lab)님의 블로그",
+              "post_id": "ev_f15ab1a1b5a2",
+              "confidence": 0.85
+            },
+            {
+              "quote": "예전부터 가보고 싶었는데, 오랜만에 인사동에서 일정을 마치고 혼자 방문했습니다.",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/okchelinguide/224437549844",
+              "blog_name": "옥슐랭의 맛집저장소",
+              "post_id": "ev_4867dcc64d8f",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.old_local",
+          "label": "노포",
+          "value": true,
+          "agree": 6,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "우연히 들어간 툇마루집 된장예술은 오래된 집 특유의 바이브가 남달랐습니다.",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/alloklife/224495146480",
+              "blog_name": "뭔지 몰라도 all ok 라이프",
+              "post_id": "ev_6e93f715be43",
+              "confidence": 0.85
+            },
+            {
+              "quote": "오래된 맛집인데요",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/farting_eating/224387319898",
+              "blog_name": ".",
+              "post_id": "ev_62530f7a84b5",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "none",
+              "label": "주차 불가",
+              "count": 3,
+              "quotes": [
+                {
+                  "quote": "주차불가",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/wandu_bigsis/224503140380",
+                  "blog_name": "완두 큰누나의 취향기록",
+                  "post_id": "ev_984883055c3b",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "주차는 별도로 준비가 안되어 있으니 근처 유료 주차장 이용하시면 됩니다.",
+                  "post_month": "2026.06",
+                  "source_url": "https://blog.naver.com/kizaki56/224306321171",
+                  "blog_name": "몽몽의 먹어야 사는 블로그",
+                  "post_id": "ev_6ef10c17effe",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "solo.quiet",
+          "title": "조용함",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": false,
+              "label": "조용하지 않음",
+              "count": 3,
+              "quotes": [
+                {
+                  "quote": "이런 나무테이블과 원목의자가 몇개 놓어져있는데 가게는 크지않고 조용하지도 않다",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/jencee/224526771883",
+                  "blog_name": "로또되게 해주세요",
+                  "post_id": "ev_a415c4a02fe5",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": true,
+              "label": "조용",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "저녁거리에서 살짝 벗어나 조용한 골목 안으로 들어가면 만날 수 있는",
+                  "post_month": "2025.11",
+                  "source_url": "https://blog.naver.com/sky8837/224065260597",
+                  "blog_name": "Walking to Heart",
+                  "post_id": "ev_f4ec8b091da5",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "혼자 먹을 때와 여럿이 나눌 때의 주문은 구분해 생각하면 편하다.",
+        "post_month": "2026.11",
+        "source_url": "https://blog.naver.com/pcm2827/224473855192",
+        "blog_name": "0.1 디테일 랩 (0.1 Detail Lab)님의 블로그"
+      },
+      "facts": {
+        "hours": {
+          "value": "월~토 11:30~22:30 / 쉬는 시간은 15:20~16:30",
+          "quote": "영업시간은 월요일부터 토요일까지 11:30~22:30, 쉬는 시간은 15:20~16:30이다.",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/pcm2827/224473855192",
+          "blog_name": "0.1 디테일 랩 (0.1 Detail Lab)님의 블로그"
+        },
+        "break_time": {
+          "value": "15:20~16:30",
+          "quote": "브레이크타임 15:20~16:30",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/wandu_bigsis/224503140380",
+          "blog_name": "완두 큰누나의 취향기록"
+        },
+        "closed_days": {
+          "value": "일요일",
+          "quote": "일요일 휴무",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/wandu_bigsis/224503140380",
+          "blog_name": "완두 큰누나의 취향기록"
+        },
+        "parking_spec": {
+          "value": "전용 주차장 없음(주차 불가)",
+          "quote": "주차불가",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/wandu_bigsis/224503140380",
+          "blog_name": "완두 큰누나의 취향기록"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.573368384498,
+      "lng": 126.986456695457,
+      "kakao_place_url": "https://place.map.kakao.com/20534822"
+    },
+    {
       "id": "seoul-jongno-kapebyu",
       "city": "seoul",
       "city_name": "서울",
@@ -10371,6 +12444,253 @@
       "kakao_place_url": "https://place.map.kakao.com/1106001789"
     },
     {
+      "id": "seoul-jongno-peulreoseu84",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "플러스84",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "동남아음식",
+      "industry": "asian",
+      "address_road": "서울 종로구 인사동16길 6",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-peulreoseu84/",
+      "verified_blogger_count": 30,
+      "verified_post_count": 30,
+      "latest_post_date": "2026-12-21",
+      "latest_post_label": "2026.12.21",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 1개 (주차 유형)"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": false,
+      "filters": [
+        "solo_ok",
+        "counter",
+        "single_table",
+        "quiet",
+        "solo_avail"
+      ],
+      "tags": [
+        {
+          "code": "solo.counter_seat",
+          "label": "다찌석",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "1층은 바테이블이 있고 혼밥석이 있어요.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/saeko_me/224387427228",
+              "blog_name": "달콤한 인생",
+              "post_id": "ev_b1236f1345b1",
+              "confidence": 0.85
+            },
+            {
+              "quote": "그리고 바테이블이 있었어요.",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/twobitelog/224472222411",
+              "blog_name": "둘이서 냠냠 로그",
+              "post_id": "ev_3dd6086ed1d1",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.single_table",
+          "label": "1인석",
+          "value": true,
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "1층은 바테이블이 있고 혼밥석이 있어요.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/saeko_me/224387427228",
+              "blog_name": "달콤한 인생",
+              "post_id": "ev_b1236f1345b1",
+              "confidence": 0.85
+            },
+            {
+              "quote": "1층에도 테이블이 몇개 있었고 창밖을 보는 1인석과",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/dhsw13/224517633608",
+              "blog_name": "인니의 일상과 결혼준비 이야기",
+              "post_id": "ev_f7373fb5bd06",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 8,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "데이트 코스나 혼밥, 가볍게 식사로도 추천해요 !",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/dhsw13/224517633608",
+              "blog_name": "인니의 일상과 결혼준비 이야기",
+              "post_id": "ev_f7373fb5bd06",
+              "confidence": 0.85
+            },
+            {
+              "quote": "혼밥도 가능하고 점심에 아이와 함께라면 맑은 소고기 쌀국수나 반미를, 어른들은 분짜나 모닝글로리까지 곁들여 먹을 수 있어서 가족 외식 장소로도 좋은 식당이에요.",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/innauui/224482461497",
+              "blog_name": "이요이 낭만따라닷다 ღ",
+              "post_id": "ev_cfdc2cbbf551",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.quiet",
+          "label": "조용",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "사람들과 이야기하며 조용히 밥 먹기 좋은 자리 같더라고요!",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/walnut_mom_/224475628148",
+              "blog_name": "찾으니까 드러나는 꽤 괜찮은 일상",
+              "post_id": "ev_31b69c72e66b",
+              "confidence": 0.85
+            },
+            {
+              "quote": "조용한 인사동 골목길에 있어서 여기도 아는사람만 아는집 같아요 ㅎㅎㅎ",
+              "post_month": "2025.08",
+              "source_url": "https://blog.naver.com/sinun20/223954908402",
+              "blog_name": "시뉸",
+              "post_id": "ev_be9a3b5b92b8",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.low_wait",
+          "label": "웨이팅 있음",
+          "value": false,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "점심시간마다 늘 웨이팅이있는 플러스84 (PLUS84)",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/esgedt5/224464590371",
+              "blog_name": "꽃송이가 그래 그래 피었네",
+              "post_id": "ev_8270585a6062",
+              "confidence": 0.85
+            },
+            {
+              "quote": "살짝 웨이팅 있음",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/wjstmdal_/224435613414",
+              "blog_name": "美",
+              "post_id": "ev_308521369976",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "none",
+              "label": "주차 불가",
+              "count": 9,
+              "quotes": [
+                {
+                  "quote": "주차불가",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/dhsw13/224517633608",
+                  "blog_name": "인니의 일상과 결혼준비 이야기",
+                  "post_id": "ev_f7373fb5bd06",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 3,
+              "quotes": [
+                {
+                  "quote": "인사동쌀국수 플러스84도 주차장은 없고, 인근 안국역 근처에 공영주차장 이용하시면 됩니다.",
+                  "post_month": "2026.11",
+                  "source_url": "https://blog.naver.com/vitamin1150/224473849967",
+                  "blog_name": "HEE DONG E",
+                  "post_id": "ev_643465730102",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "1층은 바테이블이 있고 혼밥석이 있어요.",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/saeko_me/224387427228",
+        "blog_name": "달콤한 인생"
+      },
+      "facts": {
+        "hours": {
+          "value": "11:00~21:30",
+          "quote": "영업시간 : 오전 11시 - 오후 9시 30분",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/tlwkrgksmsqmffhrj/224513540411",
+          "blog_name": "대충 안사는 박대충의 블로그✌"
+        },
+        "break_time": null,
+        "closed_days": null,
+        "parking_spec": {
+          "value": "전용 주차장 없음(주차 불가)",
+          "quote": "주차불가",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/dhsw13/224517633608",
+          "blog_name": "인니의 일상과 결혼준비 이야기"
+        },
+        "counter_seat": {
+          "value": "yes",
+          "quote": "1층은 바테이블이 있고 혼밥석이 있어요.",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/saeko_me/224387427228",
+          "blog_name": "달콤한 인생"
+        },
+        "solo_seat": {
+          "value": "yes",
+          "quote": "1층은 바테이블이 있고 혼밥석이 있어요.",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/saeko_me/224387427228",
+          "blog_name": "달콤한 인생"
+        },
+        "restroom": null
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.5750151281062,
+      "lng": 126.984242147246,
+      "kakao_place_url": "https://place.map.kakao.com/119820827"
+    },
+    {
       "id": "seoul-jongno-cheonnyeondongando-nakwon",
       "city": "seoul",
       "city_name": "서울",
@@ -10803,6 +13123,148 @@
       "lat": 37.57103206070338,
       "lng": 126.97983962567575,
       "kakao_place_url": "https://place.map.kakao.com/1315083198"
+    },
+    {
+      "id": "seoul-jongno-itaeribudaejjigae",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "이태리부대찌개 종각역점",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "한식",
+      "industry": "korean",
+      "address_road": "서울 종로구 종로 77",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-itaeribudaejjigae/",
+      "verified_blogger_count": 17,
+      "verified_post_count": 17,
+      "latest_post_date": "2026-12-21",
+      "latest_post_label": "2026.12.21",
+      "confidence": {
+        "key": "mostly",
+        "label": "대체로 맞음",
+        "reason": "오래된 객관 정보 재확인 필요 (영업시간, 화장실)"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": false,
+      "filters": [
+        "none",
+        "low_wait",
+        "no_break"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "주차 불가",
+          "value": "none",
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차불가",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/esgedt5/224524669871",
+              "blog_name": "꽃송이가 그래 그래 피었네",
+              "post_id": "ev_699943e8d661",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차 : 건물 내 주차장 없음, 인근 공영주차장 이용",
+              "post_month": "2026.09",
+              "source_url": "https://blog.naver.com/csw2145/224419050419",
+              "blog_name": "먹보마케터가 만드는 맛집지도",
+              "post_id": "ev_822504fe398a",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.low_wait",
+          "label": "웨이팅 적음",
+          "value": true,
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "종각역에서 부대찌개 집을 찾고 있으면서 웨이팅이 없는 가게를 원한다면 추천",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/na_guri/224469975551",
+              "blog_name": "나구리",
+              "post_id": "ev_345004baabc1",
+              "confidence": 0.85
+            },
+            {
+              "quote": "웨이팅 : 주말 점심 방문 당시 웨이팅 없이 입장",
+              "post_month": "2026.09",
+              "source_url": "https://blog.naver.com/csw2145/224419050419",
+              "blog_name": "먹보마케터가 만드는 맛집지도",
+              "post_id": "ev_822504fe398a",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "주차불가",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/esgedt5/224524669871",
+        "blog_name": "꽃송이가 그래 그래 피었네"
+      },
+      "facts": {
+        "hours": {
+          "value": "평일 09:00~22:00",
+          "quote": "영업시간 : 평일 09시~22시",
+          "post_month": "2025.12",
+          "source_url": "https://blog.naver.com/tontoneeee/224126742203",
+          "blog_name": "톤톤이와~"
+        },
+        "break_time": {
+          "value": "없음",
+          "quote": "브레이크 타임 : 없음",
+          "post_month": "2026.09",
+          "source_url": "https://blog.naver.com/csw2145/224419050419",
+          "blog_name": "먹보마케터가 만드는 맛집지도"
+        },
+        "closed_days": {
+          "value": "없음",
+          "quote": "휴무일 : 없음",
+          "post_month": "2026.09",
+          "source_url": "https://blog.naver.com/csw2145/224419050419",
+          "blog_name": "먹보마케터가 만드는 맛집지도"
+        },
+        "parking_spec": {
+          "value": "전용 주차장 없음(주차 불가)",
+          "quote": "주차불가",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/esgedt5/224524669871",
+          "blog_name": "꽃송이가 그래 그래 피었네"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "3층 화장실",
+          "quote": "남자 화장실이였고 3층에 여자화장실이 있는거 같았습니다",
+          "post_month": "2025.12",
+          "source_url": "https://blog.naver.com/tontoneeee/224126742203",
+          "blog_name": "톤톤이와~"
+        }
+      },
+      "parking_summary": "주차 불가",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.57039146014354,
+      "lng": 126.9861425497277,
+      "kakao_place_url": "https://place.map.kakao.com/69010464"
     },
     {
       "id": "seoul-jongno-seungunesikdang",
@@ -13699,6 +16161,199 @@
       "kakao_place_url": "https://place.map.kakao.com/16008086"
     },
     {
+      "id": "seoul-jongno-nakjiwangguk",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "낙지왕국 본점",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "해물·생선",
+      "industry": "korean",
+      "address_road": "서울 종로구 돈화문로5가길 31",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-nakjiwangguk/",
+      "verified_blogger_count": 24,
+      "verified_post_count": 24,
+      "latest_post_date": "2026-12-14",
+      "latest_post_label": "2026.12.14",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 1개 (주차 유형)"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": true,
+      "filters": [
+        "solo_ok",
+        "solo_avail",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 6,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "혼밥으로 방문하실 분들은 이 부분 참고하시면 좋을 것 같아요!",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/l_ee4522/224514762158",
+              "blog_name": "얀나의 일상로그 ૮₍´｡･⩊･ ｡`₎ა",
+              "post_id": "ev_9c90abc0b449",
+              "confidence": 0.85
+            },
+            {
+              "quote": "이날은 혼자 식사를 하게 되어 매콤한 음식이 생각났는데요.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/sinb1205-/224511517939",
+              "blog_name": "꿀팁_room",
+              "post_id": "ev_8af06e0a3ac9",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.low_wait",
+          "label": "웨이팅 있음",
+          "value": false,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "정류장을 잘 못 알아 다시 한참 걷다 보니 줄 서는 곳이 나오더라고요.",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/haewon-z/224448250178",
+              "blog_name": "海圓",
+              "post_id": "ev_00094f1b2f18",
+              "confidence": 0.85
+            },
+            {
+              "quote": "점심시간에 가면 웨이팅이 있어서 조금 미리 가는 걸",
+              "post_month": "2026.02",
+              "source_url": "https://blog.naver.com/shorty_/224175248564",
+              "blog_name": "팡예지",
+              "post_id": "ev_f4fd1aec1389",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.old_local",
+          "label": "노포",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "어른들이 늘 말씀하셨지 낙지는 보약이라고 세월의 흔적도 고대로 있는 종로 노포맛집",
+              "post_month": "2026.09",
+              "source_url": "https://blog.naver.com/acac0630/224412332685",
+              "blog_name": "what's more",
+              "post_id": "ev_4092cfd1149b",
+              "confidence": 0.85
+            },
+            {
+              "quote": "언뜻 봐도 오래된 맛집 느낌이 났다",
+              "post_month": "2026.07",
+              "source_url": "https://blog.naver.com/decibelflower/224334523026",
+              "blog_name": "소리소문",
+              "post_id": "ev_2755198ef2a5",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "none",
+              "label": "주차 불가",
+              "count": 3,
+              "quotes": [
+                {
+                  "quote": "주차 불가",
+                  "post_month": "2026.06",
+                  "source_url": "https://blog.naver.com/definitice/224326131384",
+                  "blog_name": "잠만자진말자.",
+                  "post_id": "ev_e08369bec7b3",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 3,
+              "quotes": [
+                {
+                  "quote": "근처 유료 주차장 이용",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/l_ee4522/224514762158",
+                  "blog_name": "얀나의 일상로그 ૮₍´｡･⩊･ ｡`₎ა",
+                  "post_id": "ev_9c90abc0b449",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "혼밥으로 방문하실 분들은 이 부분 참고하시면 좋을 것 같아요!",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/l_ee4522/224514762158",
+        "blog_name": "얀나의 일상로그 ૮₍´｡･⩊･ ｡`₎ა"
+      },
+      "facts": {
+        "hours": {
+          "value": "10:30~21:30",
+          "quote": "영업시간: AM 10:30 ~ PM 09:30 (매주 월요일 정기휴무)",
+          "post_month": "2026.07",
+          "source_url": "https://blog.naver.com/hobyeolha/224359584488",
+          "blog_name": "hobyeolha님의 블로그"
+        },
+        "break_time": null,
+        "closed_days": {
+          "value": "매주 일요일",
+          "quote": "매주 일요일 휴무",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/l_ee4522/224514762158",
+          "blog_name": "얀나의 일상로그 ૮₍´｡･⩊･ ｡`₎ა"
+        },
+        "parking_spec": {
+          "value": "근처 유료 주차장 이용",
+          "quote": "근처 유료 주차장 이용",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/l_ee4522/224514762158",
+          "blog_name": "얀나의 일상로그 ૮₍´｡･⩊･ ｡`₎ა"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": "유료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.5721398817365,
+      "lng": 126.991274650886,
+      "kakao_place_url": "https://place.map.kakao.com/21243172"
+    },
+    {
       "id": "seoul-jongno-jeongmiso",
       "city": "seoul",
       "city_name": "서울",
@@ -14111,6 +16766,698 @@
       "lat": 37.5737680621419,
       "lng": 126.992473260339,
       "kakao_place_url": "https://place.map.kakao.com/1163285034"
+    },
+    {
+      "id": "seoul-jongno-uijeongbubudaejjigae-donkkaseu",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "의정부부대찌개&돈까스",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "한식",
+      "industry": "korean",
+      "address_road": "서울 종로구 우정국로 45-7",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-uijeongbubudaejjigae-donkkaseu/",
+      "verified_blogger_count": 25,
+      "verified_post_count": 26,
+      "latest_post_date": "2026-12-12",
+      "latest_post_label": "2026.12.12",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 1개 (웨이팅)"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": false,
+      "filters": [
+        "none"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "주차 불가",
+          "value": "none",
+          "agree": 8,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "포장 1인분 11,000원(2인 이상) / 주차 불가",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/yoodinn/224513696831",
+              "blog_name": "맛집ㅣ데이트 | 얌유진",
+              "post_id": "ev_f552cace42ca",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차 불가",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/god_nal/224502420583",
+              "blog_name": "되면 한다.",
+              "post_id": "ev_813fb18d2f97",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.old_local",
+          "label": "노포",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "1998년부터 운영해 온 곳이라고 하니 벌써 28년이나 된 종로 노포 맛집이더라고요 !",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/jkcbest96/224508186417",
+              "blog_name": "먹찬의 취미생활",
+              "post_id": "ev_884cbf245399",
+              "confidence": 0.85
+            },
+            {
+              "quote": "오래된 식당이라니 어떤 맛일지 기대됐어요.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/god_nal/224502420583",
+              "blog_name": "되면 한다.",
+              "post_id": "ev_813fb18d2f97",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "solo.low_wait",
+          "title": "웨이팅",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": false,
+              "label": "웨이팅 있음",
+              "count": 7,
+              "quotes": [
+                {
+                  "quote": "만약 대기가 있으면 카운터 앞에서 대기명단을 작성하면 되더라고요.",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/yoodinn/224513696831",
+                  "blog_name": "맛집ㅣ데이트 | 얌유진",
+                  "post_id": "ev_f552cace42ca",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": true,
+              "label": "웨이팅 적음",
+              "count": 3,
+              "quotes": [
+                {
+                  "quote": "사람 많을까봐 11시 10분쯤 나갔는데 다행히 웨이팅 없이 바로 들어갈 수 있었어요!",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/god_nal/224502420583",
+                  "blog_name": "되면 한다.",
+                  "post_id": "ev_813fb18d2f97",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "포장 1인분 11,000원(2인 이상) / 주차 불가",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/yoodinn/224513696831",
+        "blog_name": "맛집ㅣ데이트 | 얌유진"
+      },
+      "facts": {
+        "hours": {
+          "value": "월~금 11:00~21:00",
+          "quote": "영업시간 : 월~금 11:00 - 21:00 (브레이크타임 14:30~17:00 / 매장 안내판 기준 15:00~17:00, 라스트오더 20:00)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/yoodinn/224513696831",
+          "blog_name": "맛집ㅣ데이트 | 얌유진"
+        },
+        "break_time": {
+          "value": "14:30~17:00",
+          "quote": "영업시간 : 월~금 11:00 - 21:00 (브레이크타임 14:30~17:00 / 매장 안내판 기준 15:00~17:00, 라스트오더 20:00)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/yoodinn/224513696831",
+          "blog_name": "맛집ㅣ데이트 | 얌유진"
+        },
+        "closed_days": {
+          "value": "일요일",
+          "quote": "정기휴무 : 매주 토, 일요일",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/yoodinn/224513696831",
+          "blog_name": "맛집ㅣ데이트 | 얌유진"
+        },
+        "parking_spec": {
+          "value": "전용 주차장 없음(주차 불가)",
+          "quote": "포장 1인분 11,000원(2인 이상) / 주차 불가",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/yoodinn/224513696831",
+          "blog_name": "맛집ㅣ데이트 | 얌유진"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "화장실= 가게 화장실 이용(남녀공용)",
+          "post_month": "2025.02",
+          "source_url": "https://blog.naver.com/qkralth486/223753771543",
+          "blog_name": "행복모먼트"
+        }
+      },
+      "parking_summary": "주차 불가",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.572884910672364,
+      "lng": 126.98236348041131,
+      "kakao_place_url": "https://place.map.kakao.com/20944614"
+    },
+    {
+      "id": "seoul-jongno-jongrohalmeonikalguksu",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "종로할머니칼국수 종로본점",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "국수·칼국수",
+      "industry": "korean",
+      "address_road": "서울 종로구 돈화문로11다길 14-2",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-jongrohalmeonikalguksu/",
+      "verified_blogger_count": 23,
+      "verified_post_count": 23,
+      "latest_post_date": "2026-12-12",
+      "latest_post_label": "2026.12.12",
+      "confidence": {
+        "key": "mostly",
+        "label": "대체로 맞음",
+        "reason": "오래된 객관 정보 재확인 필요 (브레이크타임, 화장실)"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": false,
+      "filters": [
+        "solo_ok",
+        "no_break",
+        "solo_avail"
+      ],
+      "tags": [
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "익선동 맛집 종로할머니칼국수, 종로3가 혼밥하기 좋은 노포",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/jinjin1984/224513829337",
+              "blog_name": "한끼 한끼 소중한.",
+              "post_id": "ev_677ad09f23ea",
+              "confidence": 0.85
+            },
+            {
+              "quote": "혼밥 할 경우 점심은 느슨해지는 1시 즈음 먹는 게 제일 마음에 편하다.",
+              "post_month": "2026.05",
+              "source_url": "https://blog.naver.com/daumsir/224301407942",
+              "blog_name": "묵찌빠의 일상 이야기",
+              "post_id": "ev_022641c54337",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.low_wait",
+          "label": "웨이팅 있음",
+          "value": false,
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "저도 실제로 이 앞에 몇 번 지나다니면서 여기에 웨이팅이 있고, 외국인들이 먹고 있고 하는게",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/jinjin1984/224513829337",
+              "blog_name": "한끼 한끼 소중한.",
+              "post_id": "ev_677ad09f23ea",
+              "confidence": 0.85
+            },
+            {
+              "quote": "줄 서있는 것을 보고 마음에 담아두었다",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/akdhdy3/224505101659",
+              "blog_name": "Handy's note",
+              "post_id": "ev_b07bd8864c9c",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.old_local",
+          "label": "노포",
+          "value": true,
+          "agree": 8,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "익선동 맛집 종로할머니칼국수, 종로3가 혼밥하기 좋은 노포",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/jinjin1984/224513829337",
+              "blog_name": "한끼 한끼 소중한.",
+              "post_id": "ev_677ad09f23ea",
+              "confidence": 0.85
+            },
+            {
+              "quote": "노포 느낌의 종로할머니 칼국수",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/dewrang-ee/224496970739",
+              "blog_name": "신나는 세상구경",
+              "post_id": "ev_ae291ecd74a1",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "익선동 맛집 종로할머니칼국수, 종로3가 혼밥하기 좋은 노포",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/jinjin1984/224513829337",
+        "blog_name": "한끼 한끼 소중한."
+      },
+      "facts": {
+        "hours": {
+          "value": "월~토 11:00~21:00 / 일 11:00~19:00",
+          "quote": "영업시간 : 월~토 11:00~21:00 / 일요일 11:00~19:00",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/jinjin1984/224513829337",
+          "blog_name": "한끼 한끼 소중한."
+        },
+        "break_time": {
+          "value": "없음",
+          "quote": "영업시간 11:00~20:00 (브레이크타임 없음)",
+          "post_month": "2025.11",
+          "source_url": "https://blog.naver.com/ojirapi/224068941970",
+          "blog_name": "오지라비 Ojiravi"
+        },
+        "closed_days": {
+          "value": "없음",
+          "quote": "정기휴무 : 없음",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/jinjin1984/224513829337",
+          "blog_name": "한끼 한끼 소중한."
+        },
+        "parking_spec": null,
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "주방 안쪽에 있음",
+          "quote": "화장실 주방 안쪽에 있음.",
+          "post_month": "2026.02",
+          "source_url": "https://blog.naver.com/minaree27/224170295403",
+          "blog_name": "지인들 몰래하는 블로그"
+        }
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.57283901671218,
+      "lng": 126.99078543354089,
+      "kakao_place_url": "https://place.map.kakao.com/8034231"
+    },
+    {
+      "id": "seoul-jongno-hongseongwon",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "홍성원 본점",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "중식",
+      "industry": "asian",
+      "address_road": "서울 종로구 삼봉로 95",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-hongseongwon/",
+      "verified_blogger_count": 25,
+      "verified_post_count": 26,
+      "latest_post_date": "2026-12-11",
+      "latest_post_label": "2026.12.11",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 1개 (웨이팅)"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "free",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 6,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "예약 / 단체 이용 / 주차 가능",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/by_willow/224474901236",
+              "blog_name": "석류 블로그",
+              "post_id": "ev_3093628d38be",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차 가능",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/plum_log/224385262597",
+              "blog_name": "오늘의 앵도르핀",
+              "post_id": "ev_b8a355a7a0c9",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차: 무료주차 가능",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/kunmade/224385548046",
+              "blog_name": "계속 써내려 가는중",
+              "post_id": "ev_9e46eec6aeef",
+              "confidence": 0.85
+            },
+            {
+              "quote": "1시간 무료 주차 된다하니 참고 매장은 홀도 있고 룸도 있어서 꽤 넓은 편인데",
+              "post_month": "2026.06",
+              "source_url": "https://blog.naver.com/yunii91/224312466210",
+              "blog_name": "어서오세유!니!",
+              "post_id": "ev_f28cb17bace3",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "solo.low_wait",
+          "title": "웨이팅",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": false,
+              "label": "웨이팅 있음",
+              "count": 4,
+              "quotes": [
+                {
+                  "quote": "와우 12시전에 갔는데 웨이팅 많이 있었구요",
+                  "post_month": "2026.11",
+                  "source_url": "https://blog.naver.com/love_hachiware/224492005748",
+                  "blog_name": "도나의일상",
+                  "post_id": "ev_e157cc00b01a",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": true,
+              "label": "웨이팅 적음",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "모두 광화문에서 웨이팅 없이 점심 성공하기를..!!!",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/pop_tarts_s2/224512001603",
+                  "blog_name": "Pop tarts Trip",
+                  "post_id": "ev_8386b1036000",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "예약 / 단체 이용 / 주차 가능",
+        "post_month": "2026.11",
+        "source_url": "https://blog.naver.com/by_willow/224474901236",
+        "blog_name": "석류 블로그"
+      },
+      "facts": {
+        "hours": {
+          "value": "월~토 11:00~21:30",
+          "quote": "영업시간: 월~토 11:00~21:30 (라스트오더 20:30)",
+          "post_month": "2026.08",
+          "source_url": "https://blog.naver.com/kunmade/224385548046",
+          "blog_name": "계속 써내려 가는중"
+        },
+        "break_time": {
+          "value": "15:00~17:00",
+          "quote": "브레이크타임: 15:00~17:00",
+          "post_month": "2026.08",
+          "source_url": "https://blog.naver.com/kunmade/224385548046",
+          "blog_name": "계속 써내려 가는중"
+        },
+        "closed_days": {
+          "value": "일요일",
+          "quote": "토요일 11:00~15:00(라스트오더 14:00) [일요일 영업여부·정기휴무일 확인 필요]",
+          "post_month": "2026.08",
+          "source_url": "https://blog.naver.com/plum_log/224385262597",
+          "blog_name": "오늘의 앵도르핀"
+        },
+        "parking_spec": {
+          "value": "무료 주차",
+          "quote": "주차: 무료주차 가능",
+          "post_month": "2026.08",
+          "source_url": "https://blog.naver.com/kunmade/224385548046",
+          "blog_name": "계속 써내려 가는중"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "예약가능, 단체이용가능, 포장가능, 남/녀 화장실 구분, 주차가능",
+          "post_month": "2026.06",
+          "source_url": "https://blog.naver.com/foodking_769/224311183634",
+          "blog_name": "도비의 느낌아니까 맛집 Blog"
+        }
+      },
+      "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.08",
+      "lat": 37.57234791258865,
+      "lng": 126.98232964736609,
+      "kakao_place_url": "https://place.map.kakao.com/26871968"
+    },
+    {
+      "id": "seoul-jongno-namwonchueotang",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "남원추어탕",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "추어탕",
+      "industry": "korean",
+      "address_road": "서울 종로구 돈화문로4길 3",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-namwonchueotang/",
+      "verified_blogger_count": 13,
+      "verified_post_count": 13,
+      "latest_post_date": "2026-12-11",
+      "latest_post_label": "2026.12.11",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 1개 (조용함)"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": false,
+      "filters": [
+        "solo_ok",
+        "solo_avail"
+      ],
+      "tags": [
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "이용 안내: 매장 식사, 포장, 예약 가능 / 혼밥 및 단체 식사 가능 / 카드 및 모바일 결제 가능",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/todaysroute/224511992284",
+              "blog_name": "오늘의동선 | 발품은 내가 팔게, 넌 걷기만 해",
+              "post_id": "ev_6bbb2ae189e6",
+              "confidence": 0.85
+            },
+            {
+              "quote": "종로직장인분들이 혼밥하러도",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/jennayang/224477337947",
+              "blog_name": "Together with JENNA !",
+              "post_id": "ev_af3e88f15dea",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.old_local",
+          "label": "노포",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "정감 넘치는 노포 감성과 쾌적한 내부 분위기",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/todaysroute/224511992284",
+              "blog_name": "오늘의동선 | 발품은 내가 팔게, 넌 걷기만 해",
+              "post_id": "ev_6bbb2ae189e6",
+              "confidence": 0.85
+            },
+            {
+              "quote": "종로3가에는 오래된 맛집이",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/ziwon93/224505509777",
+              "blog_name": "삶, 삼을 남기는 기록",
+              "post_id": "ev_058329768311",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "solo.quiet",
+          "title": "조용함",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": true,
+              "label": "조용",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "최신식 인테리어나 조용한 분위기보다는 손님이 오가고 음식이 빠르게 나오는 활기찬 종로 식당에 가깝습니다.",
+                  "post_month": "2026.07",
+                  "source_url": "https://blog.naver.com/caesar2810/224359410628",
+                  "blog_name": "다다익선의 무비로그",
+                  "post_id": "ev_250b92a0efda",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": false,
+              "label": "조용하지 않음",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "매장은 세련되거나 조용한 분위기는 아니지만 종로의 오래된 골목 식당을 좋아한다면 오히려 이런 정겨운 분위기가 잘 맞을 수 있습니다.",
+                  "post_month": "2026.07",
+                  "source_url": "https://blog.naver.com/caesar2810/224359410628",
+                  "blog_name": "다다익선의 무비로그",
+                  "post_id": "ev_250b92a0efda",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "이용 안내: 매장 식사, 포장, 예약 가능 / 혼밥 및 단체 식사 가능 / 카드 및 모바일 결제 가능",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/todaysroute/224511992284",
+        "blog_name": "오늘의동선 | 발품은 내가 팔게, 넌 걷기만 해"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 11:00~21:00 (방문 전 변동 여부 확인 추천)",
+          "quote": "영업시간: 매일 11:00 ~ 21:00 (방문 전 변동 여부 확인 추천)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/todaysroute/224511992284",
+          "blog_name": "오늘의동선 | 발품은 내가 팔게, 넌 걷기만 해"
+        },
+        "break_time": {
+          "value": "15:00~17:00",
+          "quote": "브레이크타임 15:00 - 17:00",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/jennayang/224477337947",
+          "blog_name": "Together with JENNA !"
+        },
+        "closed_days": {
+          "value": "매주 일요일",
+          "quote": "일 정기휴무 (매주 일요일)",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/jennayang/224477337947",
+          "blog_name": "Together with JENNA !"
+        },
+        "parking_spec": {
+          "value": "인근 공영주차장",
+          "quote": "주차: 인근 유료 공영주차장 이용",
+          "post_month": "2025.07",
+          "source_url": "https://blog.naver.com/phdk12/223947915010",
+          "blog_name": "맛있게 살고, 가볍게 도전하기"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.57010371537053,
+      "lng": 126.99247928887627,
+      "kakao_place_url": "https://place.map.kakao.com/1367405869"
     },
     {
       "id": "seoul-jongno-gwiyeoptteokboki",
@@ -15818,6 +19165,135 @@
       "lat": 37.570604006267764,
       "lng": 127.0005037234856,
       "kakao_place_url": "https://place.map.kakao.com/343468860"
+    },
+    {
+      "id": "seoul-jongno-sunragil-yekape-bibi",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "순라길 예카페&비비",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "양식·파스타",
+      "industry": "western",
+      "address_road": "서울 종로구 서순라길 55",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-sunragil-yekape-bibi/",
+      "verified_blogger_count": 8,
+      "verified_post_count": 8,
+      "latest_post_date": "2026-10-31",
+      "latest_post_label": "2026.10.31",
+      "confidence": {
+        "key": "mostly",
+        "label": "대체로 맞음",
+        "reason": "오래된 객관 정보 재확인 필요 (화장실)"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": false,
+      "filters": [
+        "none",
+        "quiet"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "주차 불가",
+          "value": "none",
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차: 매장 주차 불가",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/seouldoraemon26/224459844364",
+              "blog_name": "하영| 여행-행복",
+              "post_id": "ev_35b104871c01",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차불가 (인근 공영주차장 이용)",
+              "post_month": "2025.07",
+              "source_url": "https://blog.naver.com/kikimin_jj/223945933506",
+              "blog_name": "kiki's Daily log",
+              "post_id": "ev_4cd31509a3b0",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.quiet",
+          "label": "조용",
+          "value": true,
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "낮에는 서순라길의 조용한 분위기를 느끼며 커피 한 잔의 여유를 즐기고, 저녁에는 와인이나 맥주와 함께 조금 더 특별한 시간을 보낼 수 있습니다.",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/seouldoraemon26/224459844364",
+              "blog_name": "하영| 여행-행복",
+              "post_id": "ev_35b104871c01",
+              "confidence": 0.85
+            },
+            {
+              "quote": "이곳은 조용한 분위기를 선호하는 분들께 최적의 서순라길 맛집입니다.",
+              "post_month": "2026.06",
+              "source_url": "https://blog.naver.com/gnlfxbsld1/224302886537",
+              "blog_name": "행복해요 하리보",
+              "post_id": "ev_f3c8e97ea32d",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "주차: 매장 주차 불가",
+        "post_month": "2026.10",
+        "source_url": "https://blog.naver.com/seouldoraemon26/224459844364",
+        "blog_name": "하영| 여행-행복"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 11:00~23:00",
+          "quote": "영업시간: 매일 11:00~23:00",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/seouldoraemon26/224459844364",
+          "blog_name": "하영| 여행-행복"
+        },
+        "break_time": null,
+        "closed_days": null,
+        "parking_spec": {
+          "value": "매장 주차 불가",
+          "quote": "주차: 매장 주차 불가",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/seouldoraemon26/224459844364",
+          "blog_name": "하영| 여행-행복"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "외부 화장실",
+          "quote": "화장실은 외부에 있습니다",
+          "post_month": "2025.05",
+          "source_url": "https://blog.naver.com/rlamsl0610/223864581706",
+          "blog_name": "♥YoloHee Daily♥"
+        }
+      },
+      "parking_summary": "주차 불가",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.10",
+      "lat": 37.57296170436468,
+      "lng": 126.99300424882217,
+      "kakao_place_url": "https://place.map.kakao.com/876123982"
     },
     {
       "id": "seoul-jongno-yujinsikdang",
@@ -19721,6 +23197,160 @@
       "kakao_place_url": "https://place.map.kakao.com/971121714"
     },
     {
+      "id": "seoul-jongno-insadongyangjojang",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "인사동양조장",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "한식",
+      "industry": "korean",
+      "address_road": "서울 종로구 율곡로 44-16",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-insadongyangjojang/",
+      "verified_blogger_count": 25,
+      "verified_post_count": 25,
+      "latest_post_date": "2026-12-27",
+      "latest_post_label": "2026.12.27",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 25명"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": false,
+      "filters": [
+        "none",
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "주차 불가",
+          "value": "none",
+          "agree": 7,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차 불가",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/neogoorii/224453286969",
+              "blog_name": "너굴로그",
+              "post_id": "ev_bef4e58a091c",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차 불가 (인근 공영주차장 이용 추천)",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/yamyam_log98/224450061173",
+              "blog_name": "오늘도 얌얌(ෆ˙ᵕ˙ෆ)",
+              "post_id": "ev_6835673594f1",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "solo.quiet",
+          "title": "조용함",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": true,
+              "label": "조용",
+              "count": 5,
+              "quotes": [
+                {
+                  "quote": "1층이 활기차고 역동적인 분위기라면, 2층은 조금 더 프라이빗하고 아늑한 느낌이 강해서 가족이나 연인과 조용히 대화를 나누며 식사하기에 딱이었어요.",
+                  "post_month": "2026.04",
+                  "source_url": "https://blog.naver.com/websaver/224267512520",
+                  "blog_name": "맹 여행기",
+                  "post_id": "ev_5dbf978cb7b3",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": false,
+              "label": "조용하지 않음",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "시끄럽고 정신없고, 정작 술맛은 기억 안 나는 그런 곳들.",
+                  "post_month": "2026.01",
+                  "source_url": "https://blog.naver.com/earthstarmoon/224150351091",
+                  "blog_name": "이것저것이곳저곳",
+                  "post_id": "ev_9c85fe6e714c",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "주차 불가",
+        "post_month": "2026.10",
+        "source_url": "https://blog.naver.com/neogoorii/224453286969",
+        "blog_name": "너굴로그"
+      },
+      "facts": {
+        "hours": {
+          "value": "11:30~21:30",
+          "quote": "영업시간 : 11:30 -21:30(14:00-17:00 브레이크 타임, 매달 4번째 일요일 휴무)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/connect9988/224532954751",
+          "blog_name": "GOGO, 시니어 인생!"
+        },
+        "break_time": {
+          "value": "14:00~17:00",
+          "quote": "영업시간 : 11:30 -21:30(14:00-17:00 브레이크 타임, 매달 4번째 일요일 휴무)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/connect9988/224532954751",
+          "blog_name": "GOGO, 시니어 인생!"
+        },
+        "closed_days": {
+          "value": "일요일",
+          "quote": "영업시간 : 11:30 -21:30(14:00-17:00 브레이크 타임, 매달 4번째 일요일 휴무)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/connect9988/224532954751",
+          "blog_name": "GOGO, 시니어 인생!"
+        },
+        "parking_spec": {
+          "value": "인근 공영주차장",
+          "quote": "주차 불가 (인근 공영주차장 이용 추천)",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/yamyam_log98/224450061173",
+          "blog_name": "오늘도 얌얌(ෆ˙ᵕ˙ෆ)"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "2층 화장실",
+          "quote": "행거도 있고 여자화장실도 2층에 있다",
+          "post_month": "2025.08",
+          "source_url": "https://blog.naver.com/doki_life/223986596949",
+          "blog_name": "일단 즐기고 보는게 인생"
+        }
+      },
+      "parking_summary": "주차 불가",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.575235006742,
+      "lng": 126.984513788827,
+      "kakao_place_url": "https://place.map.kakao.com/689148861"
+    },
+    {
       "id": "seoul-jongno-hoban",
       "city": "seoul",
       "city_name": "서울",
@@ -21481,6 +25111,111 @@
       "kakao_place_url": "https://place.map.kakao.com/2068926243"
     },
     {
+      "id": "seoul-jongno-jaion-takohauseu",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "자이온 타코하우스",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "멕시칸",
+      "industry": "western",
+      "address_road": "서울 종로구 돈화문로4길 37",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-jaion-takohauseu/",
+      "verified_blogger_count": 20,
+      "verified_post_count": 20,
+      "latest_post_date": "2026-12-22",
+      "latest_post_label": "2026.12.22",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 20명"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": false,
+      "filters": [
+        "solo_ok",
+        "solo_avail",
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "자리 넓어 단체·혼밥 모두 좋음",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/palpaleee/224525753507",
+              "blog_name": "팔팔하게 먹고 사는 일상",
+              "post_id": "ev_75652ff8696e",
+              "confidence": 0.85
+            },
+            {
+              "quote": "그리고 혼자 와도 전혀 부담스럽지 않은 분위기라",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/minb__e/224372746493",
+              "blog_name": "민비의 보따리",
+              "post_id": "ev_e176174910a7",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "자리 넓어 단체·혼밥 모두 좋음",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/palpaleee/224525753507",
+        "blog_name": "팔팔하게 먹고 사는 일상"
+      },
+      "facts": {
+        "hours": {
+          "value": "월~토 11:00~21:00",
+          "quote": "영업시간: 월~토 11:00 ~ 21:00 (일요일 휴무 · 방문 전 변동 여부 확인 권장!)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/bgtyndyb/224526561165",
+          "blog_name": "인생은타이밍"
+        },
+        "break_time": null,
+        "closed_days": {
+          "value": "매주 일요일",
+          "quote": "월~토 11:00 - 21:00 (라스트오더 20:00) / 매주 일요일 휴무",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/palpaleee/224525753507",
+          "blog_name": "팔팔하게 먹고 사는 일상"
+        },
+        "parking_spec": {
+          "value": "공영주차장",
+          "quote": "공영주차장 비용도 정말 비쌌지만,, 7시 이후부터는 돈을 받지 않아요!",
+          "post_month": "2026.08",
+          "source_url": "https://blog.naver.com/yb_record/224371561770",
+          "blog_name": "YB RECORD"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.5701677909489,
+      "lng": 126.994361725736,
+      "kakao_place_url": "https://place.map.kakao.com/1055044472"
+    },
+    {
       "id": "seoul-jongno-gochangjip",
       "city": "seoul",
       "city_name": "서울",
@@ -21976,6 +25711,91 @@
       "lat": 37.57046525396624,
       "lng": 126.9998460533327,
       "kakao_place_url": "https://place.map.kakao.com/8572477"
+    },
+    {
+      "id": "seoul-jongno-daehwajeong",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "대화정",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "고깃집",
+      "industry": "meat",
+      "address_road": "서울 종로구 종로 191",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-daehwajeong/",
+      "verified_blogger_count": 3,
+      "verified_post_count": 3,
+      "latest_post_date": "2026-12-20",
+      "latest_post_label": "2026.12.20",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 3명"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": false,
+      "filters": [
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "solo.old_local",
+          "label": "노포",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "양돈 산업이 급속도로 성장하면서 등장한 얼큰하고 묵직한 '돼지뼈 감자탕 계열'이 대중화되는 와중에도, 서울의 해장국 노포들은 정통 소뼈와 된장, 선지, 황태라는 본연의 정체성을 지키며 독자적인 진화를 거듭했다.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/a6969235/224523697235",
+              "blog_name": "천하일신님의 블로그",
+              "post_id": "ev_2d74b8e08cca",
+              "confidence": 0.85
+            },
+            {
+              "quote": "무려 45년 노포.",
+              "post_month": "2026.04",
+              "source_url": "https://blog.naver.com/edykang/224210076467",
+              "blog_name": "동양백화점.",
+              "post_id": "ev_923164a830dc",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "양돈 산업이 급속도로 성장하면서 등장한 얼큰하고 묵직한 '돼지뼈 감자탕 계열'이 대중화되는 와중에도, 서울의 해장국 노포들은 정통 소뼈와 된장, 선지, 황태라는 본연의 정체성을 지키며 독자적인 진화를 거듭했다.",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/a6969235/224523697235",
+        "blog_name": "천하일신님의 블로그"
+      },
+      "facts": {
+        "hours": null,
+        "break_time": null,
+        "closed_days": null,
+        "parking_spec": null,
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": null,
+      "lat": 37.5710950455783,
+      "lng": 126.999003866118,
+      "kakao_place_url": "https://place.map.kakao.com/26564978"
     },
     {
       "id": "seoul-jongno-insadongmaneulbossam",
@@ -23793,6 +27613,213 @@
       "kakao_place_url": "https://place.map.kakao.com/1624282841"
     },
     {
+      "id": "seoul-jongno-oncheonjip-ikseon",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "온천집 익선",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "샤브샤브",
+      "industry": "meat",
+      "address_road": "서울 종로구 돈화문로11나길 31-8",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-oncheonjip-ikseon/",
+      "verified_blogger_count": 17,
+      "verified_post_count": 17,
+      "latest_post_date": "2026-12-13",
+      "latest_post_label": "2026.12.13",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 17명"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": false,
+      "filters": [
+        "solo_ok",
+        "solo_avail",
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "1인 식사 예산은 3만원 안팎으로 잡으면 되고, 튀김 같은 곁들임을 더하면 가격대가 있는 편이에요.",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/zpimake2/224438105484",
+              "blog_name": "지지Go볶Go",
+              "post_id": "ev_3a88a8d19142",
+              "confidence": 0.85
+            },
+            {
+              "quote": "혼자 가도 돼요?",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/ssoondori23/224432574377",
+              "blog_name": "쑨도리의 소소한 이야기",
+              "post_id": "ev_08ac5095987d",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "none",
+              "label": "주차 불가",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "익선동 골목이 좁고 주말에는 주차가 어려운 편이라, 종로3가역에서 걸어가는 쪽이 훨씬 편합니다.",
+                  "post_month": "2026.10",
+                  "source_url": "https://blog.naver.com/zpimake2/224438105484",
+                  "blog_name": "지지Go볶Go",
+                  "post_id": "ev_3a88a8d19142",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "인근 유료 주차장 이용 가능해요.",
+                  "post_month": "2026.01",
+                  "source_url": "https://blog.naver.com/kjw961113/224157864342",
+                  "blog_name": "정원이네 garden",
+                  "post_id": "ev_ee11ddf14dc1",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "public",
+              "label": "공영주차장",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "매장 안에는 주차장이 없어서 근처 공영주차장이나 건국빌딩 주차장을 이용하라고 안내돼 있어요.",
+                  "post_month": "2026.10",
+                  "source_url": "https://blog.naver.com/zpimake2/224438105484",
+                  "blog_name": "지지Go볶Go",
+                  "post_id": "ev_3a88a8d19142",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "solo.low_wait",
+          "title": "웨이팅",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": false,
+              "label": "웨이팅 있음",
+              "count": 4,
+              "quotes": [
+                {
+                  "quote": "대기가 있어서 오래 기다릴 줄 알았는데, 매장이 생각보다 꽤 넓고 회전율도 괜찮아서 금방 자리가 났어요.",
+                  "post_month": "2026.11",
+                  "source_url": "https://blog.naver.com/heeej17/224496794349",
+                  "blog_name": "꼬찌의 하루 한 조각",
+                  "post_id": "ev_f74d52dda24b",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": true,
+              "label": "웨이팅 적음",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "오후 1시쯤 오면 웨이팅도 없고 테이블도 넓은 곳에 앉을 수 있으니",
+                  "post_month": "2026.11",
+                  "source_url": "https://blog.naver.com/platonicloveu/224481865698",
+                  "blog_name": "기억을 찍는 빼빼짱",
+                  "post_id": "ev_a13b1a3a620b",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "1인 식사 예산은 3만원 안팎으로 잡으면 되고, 튀김 같은 곁들임을 더하면 가격대가 있는 편이에요.",
+        "post_month": "2026.10",
+        "source_url": "https://blog.naver.com/zpimake2/224438105484",
+        "blog_name": "지지Go볶Go"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 11:30~21:30",
+          "quote": "영업시간 : 매일 11:30 ~ 21:30",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/heeej17/224496794349",
+          "blog_name": "꼬찌의 하루 한 조각"
+        },
+        "break_time": {
+          "value": "15:00~17:00",
+          "quote": "브레이크타임 : 15:00~17:00",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/aksend11/224494833546",
+          "blog_name": "맨두랭 블라썸"
+        },
+        "closed_days": {
+          "value": "연중무휴",
+          "quote": "휴무 : 연중무휴",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/platonicloveu/224481865698",
+          "blog_name": "기억을 찍는 빼빼짱"
+        },
+        "parking_spec": {
+          "value": "공영주차장",
+          "quote": "매장 안에는 주차장이 없어서 근처 공영주차장이나 건국빌딩 주차장을 이용하라고 안내돼 있어요.",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/zpimake2/224438105484",
+          "blog_name": "지지Go볶Go"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분 · 깔끔",
+          "quote": "화장실은 남여공용/여성전용으로 나눠져 있고 내부도 깔끔했습니다.",
+          "post_month": "2025.09",
+          "source_url": "https://blog.naver.com/hhkk3311/223996342890",
+          "blog_name": "냠냠탐험가 결혼준비&맛집탐험"
+        }
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.11",
+      "lat": 37.57409672360898,
+      "lng": 126.98978921791809,
+      "kakao_place_url": "https://place.map.kakao.com/1803090740"
+    },
+    {
       "id": "seoul-jongno-ikseondong-jagalchi",
       "city": "seoul",
       "city_name": "서울",
@@ -24511,6 +28538,176 @@
       "kakao_place_url": "https://place.map.kakao.com/1165642981"
     },
     {
+      "id": "seoul-jongno-insadongboribap",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "인사동보리밥",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "한식",
+      "industry": "korean",
+      "address_road": "서울 종로구 인사동7길 37",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-insadongboribap/",
+      "verified_blogger_count": 28,
+      "verified_post_count": 28,
+      "latest_post_date": "2026-12-08",
+      "latest_post_label": "2026.12.08",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 28명"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": false,
+      "filters": [
+        "solo_ok",
+        "solo_avail",
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "혼밥 하시는 어르신들도 많더라구욤 ㅎㅎ",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/sglee040/224448244672",
+              "blog_name": "수지의 못말리는 리뷰",
+              "post_id": "ev_24c5f18fe558",
+              "confidence": 0.85
+            },
+            {
+              "quote": "대부분 4인테이블로 되어있는데 혼자 드시러 온 사람들도 많더라고요?",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/posesionra23/224372464824",
+              "blog_name": "찌옹네 웨딩&맛집 기록",
+              "post_id": "ev_d96986ea9635",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "none",
+              "label": "주차 불가",
+              "count": 11,
+              "quotes": [
+                {
+                  "quote": "주차불가로 인근",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/ming_coon/224509209817",
+                  "blog_name": "밍쿵의 소소한 나날들",
+                  "post_id": "ev_6817f82468bd",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "public",
+              "label": "공영주차장",
+              "count": 7,
+              "quotes": [
+                {
+                  "quote": "하나로빌딩 옆 공영주차장이나 태화빌딩 주차장",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/ming_coon/224509209817",
+                  "blog_name": "밍쿵의 소소한 나날들",
+                  "post_id": "ev_6817f82468bd",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 5,
+              "quotes": [
+                {
+                  "quote": "주차 : 주변 유료주차장 이용",
+                  "post_month": "2026.09",
+                  "source_url": "https://blog.naver.com/lee7253_/224424175354",
+                  "blog_name": "워니의 일상 : 맛집",
+                  "post_id": "ev_10274a81f5b2",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "혼밥 하시는 어르신들도 많더라구욤 ㅎㅎ",
+        "post_month": "2026.10",
+        "source_url": "https://blog.naver.com/sglee040/224448244672",
+        "blog_name": "수지의 못말리는 리뷰"
+      },
+      "facts": {
+        "hours": {
+          "value": "11:00~20:30",
+          "quote": "영업시간: 11:00 ~ 20:30 (라스트오더 20:00 / 브레이크타임 15:00~17:00 / ★매주 일요일 휴무)",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/discount_hyena/224458231977",
+          "blog_name": "득템 하이에나의 사냥 노트"
+        },
+        "break_time": {
+          "value": "15:00~17:00",
+          "quote": "영업시간: 11:00 ~ 20:30 (라스트오더 20:00 / 브레이크타임 15:00~17:00 / ★매주 일요일 휴무)",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/discount_hyena/224458231977",
+          "blog_name": "득템 하이에나의 사냥 노트"
+        },
+        "closed_days": {
+          "value": "매주 일요일",
+          "quote": "매주 일요일 정기휴무",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/ming_coon/224509209817",
+          "blog_name": "밍쿵의 소소한 나날들"
+        },
+        "parking_spec": {
+          "value": "공영주차장",
+          "quote": "하나로빌딩 옆 공영주차장이나 태화빌딩 주차장",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/ming_coon/224509209817",
+          "blog_name": "밍쿵의 소소한 나날들"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "남/녀 화장실 구분, 유아의자, 무선 인터넷",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/sglee040/224448244672",
+          "blog_name": "수지의 못말리는 리뷰"
+        }
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.5726410671078,
+      "lng": 126.984701104921,
+      "kakao_place_url": "https://place.map.kakao.com/97573834"
+    },
+    {
       "id": "seoul-jongno-namdobunsik",
       "city": "seoul",
       "city_name": "서울",
@@ -25004,6 +29201,251 @@
       "lat": 37.5730508255819,
       "lng": 126.991803188571,
       "kakao_place_url": "https://place.map.kakao.com/1742129896"
+    },
+    {
+      "id": "seoul-jongno-hongeorangmineorang",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "홍어랑민어랑",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "해물·회",
+      "industry": "korean",
+      "address_road": "서울 종로구 돈화문로5가길 19",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-hongeorangmineorang/",
+      "verified_blogger_count": 15,
+      "verified_post_count": 15,
+      "latest_post_date": "2026-12-01",
+      "latest_post_label": "2026.12.01",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 15명"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": false,
+      "filters": [
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "solo.old_local",
+          "label": "노포",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "매력적인 노포들이 정말 많아요",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/srgmj/224487078058",
+              "blog_name": "먹보의 여행일기❤️",
+              "post_id": "ev_2275e86f6484",
+              "confidence": 0.85
+            },
+            {
+              "quote": "종로에는 오래된 식당이 많다.",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/voluntaryexile/224433586944",
+              "blog_name": "자발적유배",
+              "post_id": "ev_85c8d63830ce",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "매력적인 노포들이 정말 많아요",
+        "post_month": "2026.11",
+        "source_url": "https://blog.naver.com/srgmj/224487078058",
+        "blog_name": "먹보의 여행일기❤️"
+      },
+      "facts": {
+        "hours": {
+          "value": "12:00~22:30",
+          "quote": "영업시간: 12:00 ~ 22:30 (요일별로 조금 다르고, 12시~14시는 예약제로 운영한다는 안내가 있어요.",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/kmm7852/224499978918",
+          "blog_name": "여행나날"
+        },
+        "break_time": null,
+        "closed_days": null,
+        "parking_spec": {
+          "value": "전용 주차장 없음(주차 불가)",
+          "quote": "주차 : 불가능",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/kiii97/224406546079",
+          "blog_name": "Hermosa Nuestra Vida"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 37.57164524750937,
+      "lng": 126.99143997747339,
+      "kakao_place_url": "https://place.map.kakao.com/27532360"
+    },
+    {
+      "id": "seoul-jongno-gangnammyeonok",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "강남면옥 인사점",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "한식",
+      "industry": "korean",
+      "address_road": "서울 종로구 인사동길 18",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-gangnammyeonok/",
+      "verified_blogger_count": 14,
+      "verified_post_count": 14,
+      "latest_post_date": "2026-11-28",
+      "latest_post_label": "2026.11.28",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 14명"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": false,
+      "filters": [
+        "none",
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "주차 불가",
+          "value": "none",
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차는 불가합니다!🙅🏻‍♀️",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/sybook92/224449189638",
+              "blog_name": "대왕돼지으 맛집 투어",
+              "post_id": "ev_3e756f977f38",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차불가, 공영주차장 ㅇ",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/azure06/224391925538",
+              "blog_name": "Azure 지구별여행",
+              "post_id": "ev_24c85074bd7b",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "solo.low_wait",
+          "title": "웨이팅",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": false,
+              "label": "웨이팅 있음",
+              "count": 3,
+              "quotes": [
+                {
+                  "quote": "평일 늦은 저녁이 때라 한가했는데 점심때와 주말에는 정말 웨이팅이 길다고 해요",
+                  "post_month": "2026.10",
+                  "source_url": "https://blog.naver.com/okkkk-_-/224430978008",
+                  "blog_name": "오구오구 블로그",
+                  "post_id": "ev_ace61c66838f",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": true,
+              "label": "웨이팅 적음",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "평일 점심 열한 시 사십 분쯤 도착하여 대기 없이 이용했습니다.",
+                  "post_month": "2026.06",
+                  "source_url": "https://blog.naver.com/fragmentalist/224321167045",
+                  "blog_name": "일상의 생각과 경험",
+                  "post_id": "ev_cc3d538524fe",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "주차는 불가합니다!🙅🏻‍♀️",
+        "post_month": "2026.10",
+        "source_url": "https://blog.naver.com/sybook92/224449189638",
+        "blog_name": "대왕돼지으 맛집 투어"
+      },
+      "facts": {
+        "hours": {
+          "value": "11:00~21:00",
+          "quote": "영업시간은 11:00 - 21:00🌸",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/sybook92/224449189638",
+          "blog_name": "대왕돼지으 맛집 투어"
+        },
+        "break_time": null,
+        "closed_days": {
+          "value": "없음",
+          "quote": "지정 휴무일 없음",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/okkkk-_-/224430978008",
+          "blog_name": "오구오구 블로그"
+        },
+        "parking_spec": {
+          "value": "전용 주차장 없음(주차 불가)",
+          "quote": "주차는 불가합니다!🙅🏻‍♀️",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/sybook92/224449189638",
+          "blog_name": "대왕돼지으 맛집 투어"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "화장실 내부 남/여 구분✔️",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/sybook92/224449189638",
+          "blog_name": "대왕돼지으 맛집 투어"
+        }
+      },
+      "parking_summary": "주차 불가",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.10",
+      "lat": 37.57241877352997,
+      "lng": 126.98678967258219,
+      "kakao_place_url": "https://place.map.kakao.com/14599963"
     },
     {
       "id": "seoul-jongno-sotnaeeum",
@@ -25752,6 +30194,147 @@
       "kakao_place_url": "https://place.map.kakao.com/1815826504"
     },
     {
+      "id": "seoul-jongno-migalmaegisaljeonmun",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "미갈매기살전문",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "고깃집",
+      "industry": "meat",
+      "address_road": "서울 종로구 돈화문로11가길 7",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-migalmaegisaljeonmun/",
+      "verified_blogger_count": 9,
+      "verified_post_count": 9,
+      "latest_post_date": "2026-11-17",
+      "latest_post_label": "2026.11.17",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 9명"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": false,
+      "filters": [
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "solo.old_local",
+          "label": "노포",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "노포 느낌 미쳤고요",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/imuz222/224374787121",
+              "blog_name": "취향 수집가",
+              "post_id": "ev_491e96c8893d",
+              "confidence": 0.85
+            },
+            {
+              "quote": "대학생 때부터 다녔으니 이미 30여년이 다 되어 가는 노포 맛집이랄 수 있는데 갈매기살이 전문이라메뉴를 걱정할 필요 없고 날이 좋을 때는 야장으로 먹는 분위기를 낼 수 있어 등산의 피로감을 풀기 딱이 ㄴ곳입니다",
+              "post_month": "2025.10",
+              "source_url": "https://blog.naver.com/johnkth/224033460888",
+              "blog_name": "현명한 투자자의 바른 길잡이",
+              "post_id": "ev_06265e315754",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "solo.low_wait",
+          "title": "웨이팅",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": true,
+              "label": "웨이팅 적음",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "저희는 일요일 오후 5시쯤 방문했고, 웨이팅은 없었어요!",
+                  "post_month": "2026.08",
+                  "source_url": "https://blog.naver.com/imuz222/224374787121",
+                  "blog_name": "취향 수집가",
+                  "post_id": "ev_491e96c8893d",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": false,
+              "label": "웨이팅 있음",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "미갈매기살전문\"에서 먹다보면 대기하는 줄이 길게 서기 때문에 오래 먹기는 조금 부담되기도 하는데 기분좋게 반주하고 일어나 2차 가는 것이 좋지 않나 생각됩니다",
+                  "post_month": "2025.10",
+                  "source_url": "https://blog.naver.com/johnkth/224033460888",
+                  "blog_name": "현명한 투자자의 바른 길잡이",
+                  "post_id": "ev_06265e315754",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "노포 느낌 미쳤고요",
+        "post_month": "2026.08",
+        "source_url": "https://blog.naver.com/imuz222/224374787121",
+        "blog_name": "취향 수집가"
+      },
+      "facts": {
+        "hours": {
+          "value": "14:30~22:30",
+          "quote": "영업시간 : 14:30~22:30",
+          "post_month": "2026.04",
+          "source_url": "https://blog.naver.com/sujeutong/224263719132",
+          "blog_name": "세상의모든수저통"
+        },
+        "break_time": null,
+        "closed_days": {
+          "value": "매주 월요일",
+          "quote": "매주 월요일 정기휴무",
+          "post_month": "2026.08",
+          "source_url": "https://blog.naver.com/imuz222/224374787121",
+          "blog_name": "취향 수집가"
+        },
+        "parking_spec": {
+          "value": "전용 주차장 없음(주차 불가)",
+          "quote": "주차 : 주차 불가능 ✖️",
+          "post_month": "2025.04",
+          "source_url": "https://blog.naver.com/yeon_s2__/223830575475",
+          "blog_name": "천방지축 연댕이의 하루"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.08",
+      "lat": 37.57297058459128,
+      "lng": 126.99107985019344,
+      "kakao_place_url": "https://place.map.kakao.com/16037751"
+    },
+    {
       "id": "seoul-jongno-hwatongbonga",
       "city": "seoul",
       "city_name": "서울",
@@ -26370,6 +30953,311 @@
       "kakao_place_url": "https://place.map.kakao.com/24879317"
     },
     {
+      "id": "seoul-jongno-gyojawang",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "교자왕",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "분식",
+      "industry": "korean",
+      "address_road": "서울 종로구 종로 134",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-gyojawang/",
+      "verified_blogger_count": 19,
+      "verified_post_count": 20,
+      "latest_post_date": "2026-11-02",
+      "latest_post_label": "2026.11.02",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 19명"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": false,
+      "filters": [
+        "none",
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "주차 불가",
+          "value": "none",
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차불가",
+              "post_month": "2026.07",
+              "source_url": "https://blog.naver.com/pokcamon/224342277286",
+              "blog_name": "소심한핫플러 블로그",
+              "post_id": "ev_f0f91b3e0ca1",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차 불가",
+              "post_month": "2026.01",
+              "source_url": "https://blog.naver.com/dldbqls_727/224153300006",
+              "blog_name": "이유빙의 웨딩대장정",
+              "post_id": "ev_c2f4d792c5ba",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "주차불가",
+        "post_month": "2026.07",
+        "source_url": "https://blog.naver.com/pokcamon/224342277286",
+        "blog_name": "소심한핫플러 블로그"
+      },
+      "facts": {
+        "hours": {
+          "value": "11:30~20:30",
+          "quote": "영업시간: 11:30 - 20:30",
+          "post_month": "2026.09",
+          "source_url": "https://blog.naver.com/wowmiodio/224421832111",
+          "blog_name": "밍이의 빵과 함께 여행하기 좋은 날"
+        },
+        "break_time": null,
+        "closed_days": {
+          "value": "매주 일요일",
+          "quote": "일 정기휴무 (매주 일요일)",
+          "post_month": "2026.09",
+          "source_url": "https://blog.naver.com/wowmiodio/224421832111",
+          "blog_name": "밍이의 빵과 함께 여행하기 좋은 날"
+        },
+        "parking_spec": {
+          "value": "전용 주차장 없음(주차 불가)",
+          "quote": "주차불가",
+          "post_month": "2026.07",
+          "source_url": "https://blog.naver.com/pokcamon/224342277286",
+          "blog_name": "소심한핫플러 블로그"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": "주차 불가",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.09",
+      "lat": 37.5701866072286,
+      "lng": 126.992483808368,
+      "kakao_place_url": "https://place.map.kakao.com/1562205647"
+    },
+    {
+      "id": "seoul-jongno-omokjip",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "오목집 광화문점",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "족발·보쌈",
+      "industry": "korean",
+      "address_road": "서울 종로구 삼봉로 98",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-omokjip/",
+      "verified_blogger_count": 15,
+      "verified_post_count": 16,
+      "latest_post_date": "2026-11-01",
+      "latest_post_label": "2026.11.01",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 15명"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": false,
+      "filters": [
+        "none",
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "주차 불가",
+          "value": "none",
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차 불가",
+              "post_month": "2026.06",
+              "source_url": "https://blog.naver.com/semihana/224293683690",
+              "blog_name": "편식과 미식사이",
+              "post_id": "ev_406df06ced9c",
+              "confidence": 0.85
+            },
+            {
+              "quote": "3) 주차는 어려움",
+              "post_month": "2025.10",
+              "source_url": "https://blog.naver.com/fullmusician/224006902751",
+              "blog_name": "기타치고 노래하고 밥먹고",
+              "post_id": "ev_95213520cbb2",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "주차 불가",
+        "post_month": "2026.06",
+        "source_url": "https://blog.naver.com/semihana/224293683690",
+        "blog_name": "편식과 미식사이"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 15:00~03:00",
+          "quote": "영업시간: 매일 15:00-03:00",
+          "post_month": "2026.07",
+          "source_url": "https://blog.naver.com/lover_orpheus/224342936410",
+          "blog_name": "부럽쀼 신혼부부 재테크 세상"
+        },
+        "break_time": null,
+        "closed_days": null,
+        "parking_spec": {
+          "value": "전용 주차장 없음(주차 불가)",
+          "quote": "주차 불가",
+          "post_month": "2026.06",
+          "source_url": "https://blog.naver.com/semihana/224293683690",
+          "blog_name": "편식과 미식사이"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": "주차 불가",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.07",
+      "lat": 37.57192448226237,
+      "lng": 126.98258104760274,
+      "kakao_place_url": "https://place.map.kakao.com/1693365113"
+    },
+    {
+      "id": "seoul-jongno-seutogu",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "스토구",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "이자카야",
+      "industry": "japanese",
+      "address_road": "서울 종로구 인사동16길 19",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-seutogu/",
+      "verified_blogger_count": 9,
+      "verified_post_count": 9,
+      "latest_post_date": "2026-09-06",
+      "latest_post_label": "2026.09.06",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 9명"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": false,
+      "filters": [
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "solo.low_wait",
+          "label": "웨이팅 있음",
+          "value": false,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "저흰 1차부터 여기에 있었는데 대부분 2차로 오시는 곳이라 나중에 오면 웨이팅이 있다는..!",
+              "post_month": "2026.07",
+              "source_url": "https://blog.naver.com/kang2_v0v/224322727362",
+              "blog_name": "막냉이의 일상 :)",
+              "post_id": "ev_1f3d28ef8fbf",
+              "confidence": 0.85
+            },
+            {
+              "quote": "웨이팅이 있는 거 같아 사장님의 안내를 기다렸는데 좌식 테이블과 식탁 어디가 편하냐고 물으셔서 식탁을 선택했더니 바로 보이는 자리로 안내해 주셨다.",
+              "post_month": "2025.09",
+              "source_url": "https://blog.naver.com/wls0254/224025508263",
+              "blog_name": "평범함이 특별한 story",
+              "post_id": "ev_f31a3afa23e3",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "저흰 1차부터 여기에 있었는데 대부분 2차로 오시는 곳이라 나중에 오면 웨이팅이 있다는..!",
+        "post_month": "2026.07",
+        "source_url": "https://blog.naver.com/kang2_v0v/224322727362",
+        "blog_name": "막냉이의 일상 :)"
+      },
+      "facts": {
+        "hours": {
+          "value": "17:00~24:00",
+          "quote": "영업시간 : 17:00~24:00",
+          "post_month": "2025.10",
+          "source_url": "https://blog.naver.com/sun_glitter25/224051018891",
+          "blog_name": "효니다니 신혼생활"
+        },
+        "break_time": null,
+        "closed_days": {
+          "value": "일요일",
+          "quote": "일요일 휴무",
+          "post_month": "2025.10",
+          "source_url": "https://blog.naver.com/sun_glitter25/224051018891",
+          "blog_name": "효니다니 신혼생활"
+        },
+        "parking_spec": {
+          "value": "골목에 위치하여 주차는 정말 불가능해 보였다",
+          "quote": "골목에 위치하여 주차는 정말 불가능해 보였다.",
+          "post_month": "2026.02",
+          "source_url": "https://blog.naver.com/hantoll_/224169305660",
+          "blog_name": "솔직하게 무엇이든 리뷰하는 한톨"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.02",
+      "lat": 37.57555390388322,
+      "lng": 126.98410052899077,
+      "kakao_place_url": "https://place.map.kakao.com/15601429"
+    },
+    {
       "id": "seoul-jongno-kukiaenkeulrei",
       "city": "seoul",
       "city_name": "서울",
@@ -26555,6 +31443,309 @@
       "lat": 37.573523449956,
       "lng": 126.987305672677,
       "kakao_place_url": "https://place.map.kakao.com/1883991773"
+    },
+    {
+      "id": "seoul-jongno-ganpaneopsneungage",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "간판없는가게",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "양식·파스타",
+      "industry": "western",
+      "address_road": "서울 종로구 돈화문로11다길 36",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-ganpaneopsneungage/",
+      "verified_blogger_count": 30,
+      "verified_post_count": 30,
+      "latest_post_date": "2026-08-04",
+      "latest_post_label": "2026.08.04",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 30명"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": false,
+      "filters": [
+        "quiet",
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "solo.quiet",
+          "label": "조용",
+          "value": true,
+          "agree": 5,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "조용히 이야기하기 좋은 분위기.",
+              "post_month": "2026.02",
+              "source_url": "https://blog.naver.com/mill_lime/224183234392",
+              "blog_name": "♬♬♬♬♬♬",
+              "post_id": "ev_17434e22919c",
+              "confidence": 0.85
+            },
+            {
+              "quote": "익선동 특유의 골목 분위기 속에서 간판 없이 조용히 자리 잡고 있어서",
+              "post_month": "2026.02",
+              "source_url": "https://blog.naver.com/bearggg5062/224168375647",
+              "blog_name": "은아임도의 뚜벅 국내여행",
+              "post_id": "ev_998056a05200",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "none",
+              "label": "주차 불가",
+              "count": 9,
+              "quotes": [
+                {
+                  "quote": "주차가능여부 : 주차 불가",
+                  "post_month": "2026.03",
+                  "source_url": "https://blog.naver.com/evh9721/224219913144",
+                  "blog_name": "예비신부 알짜노트",
+                  "post_id": "ev_41f62103eb68",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "public",
+              "label": "공영주차장",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "근처 공영주차장을 이용해 주시면 됩니다",
+                  "post_month": "2026.02",
+                  "source_url": "https://blog.naver.com/gin8772/224185550390",
+                  "blog_name": "여행은 일상",
+                  "post_id": "ev_18ff85849906",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "인근 공영주차장 이용",
+                  "post_month": "2026.04",
+                  "source_url": "https://blog.naver.com/yujin1092/224240431477",
+                  "blog_name": "유잰과 함께하는 먹투어",
+                  "post_id": "ev_3e124ab7c65d",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "solo.low_wait",
+          "title": "웨이팅",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": false,
+              "label": "웨이팅 있음",
+              "count": 4,
+              "quotes": [
+                {
+                  "quote": "간판없는가게 웨이팅이 있다고 해서 살짝 긴장하고 갔는데",
+                  "post_month": "2026.02",
+                  "source_url": "https://blog.naver.com/gin8772/224185550390",
+                  "blog_name": "여행은 일상",
+                  "post_id": "ev_18ff85849906",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": true,
+              "label": "웨이팅 적음",
+              "count": 3,
+              "quotes": [
+                {
+                  "quote": "주말 저녁시간이라 웨이팅이 있을까봐 걱정했는데 웨이팅 없이 바로 입장했어요 !!",
+                  "post_month": "2026.04",
+                  "source_url": "https://blog.naver.com/yujin1092/224240431477",
+                  "blog_name": "유잰과 함께하는 먹투어",
+                  "post_id": "ev_3e124ab7c65d",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "조용히 이야기하기 좋은 분위기.",
+        "post_month": "2026.02",
+        "source_url": "https://blog.naver.com/mill_lime/224183234392",
+        "blog_name": "♬♬♬♬♬♬"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 11:30~21:00",
+          "quote": "영업시간 매일 11:30-21:00",
+          "post_month": "2026.06",
+          "source_url": "https://blog.naver.com/jinnie_life/224303583161",
+          "blog_name": "ღ’ᴗ’ღ"
+        },
+        "break_time": {
+          "value": "15:00~17:00",
+          "quote": "영업시간 : 매일 11:30 ~ 21:00 / 브레이크타임 15:00 ~ 17:00 / 라스트오더 20:00",
+          "post_month": "2026.05",
+          "source_url": "https://blog.naver.com/sksksk148/224285347735",
+          "blog_name": "내 안의 바다"
+        },
+        "closed_days": {
+          "value": "연중무휴",
+          "quote": "영업시간 : 연중무휴 11:30~21:00",
+          "post_month": "2026.01",
+          "source_url": "https://blog.naver.com/ymi04/224135005486",
+          "blog_name": "youth_"
+        },
+        "parking_spec": {
+          "value": "인근 공영주차장",
+          "quote": "인근 공영주차장 이용",
+          "post_month": "2026.04",
+          "source_url": "https://blog.naver.com/yujin1092/224240431477",
+          "blog_name": "유잰과 함께하는 먹투어"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "폰을 테이블에 두고 화장실을 갔다 왔는데 문 뒤에 세상 화려한 화장실이 나온다",
+          "quote": "폰을 테이블에 두고 화장실을 갔다 왔는데 문 뒤에 세상 화려한 화장실이 나온다.",
+          "post_month": "2025.04",
+          "source_url": "https://blog.naver.com/rhododendron_/223837410779",
+          "blog_name": "RIRI"
+        }
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.06",
+      "lat": 37.57379402840018,
+      "lng": 126.99025111980252,
+      "kakao_place_url": "https://place.map.kakao.com/1941428853"
+    },
+    {
+      "id": "seoul-jongno-janggunjokbalbossam-bongwan",
+      "city": "seoul",
+      "city_name": "서울",
+      "area_id": "seoul-jongno",
+      "area_name": "서울 종로",
+      "area_short": "종로",
+      "name": "장군족발보쌈 본관",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "족발·보쌈",
+      "industry": "korean",
+      "address_road": "서울 종로구 삼일대로 434-1",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/seoul-jongno-janggunjokbalbossam-bongwan/",
+      "verified_blogger_count": 10,
+      "verified_post_count": 10,
+      "latest_post_date": "2026-05-12",
+      "latest_post_label": "2026.05.12",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 10명"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": false,
+      "filters": [
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "solo.old_local",
+          "label": "노포",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "오래된 식당 느낌이 나는 편",
+              "post_month": "2026.03",
+              "source_url": "https://blog.naver.com/top-bong/224229286281",
+              "blog_name": "맛집, 먹방 저장소, 솔직한 후기",
+              "post_id": "ev_4faa48c6afff",
+              "confidence": 0.85
+            },
+            {
+              "quote": "33년 전통, 이유가 있는 노포",
+              "post_month": "2026.02",
+              "source_url": "https://blog.naver.com/bbnseoul/224169669008",
+              "blog_name": "봉보니 서울",
+              "post_id": "ev_af4050c5e87b",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "오래된 식당 느낌이 나는 편",
+        "post_month": "2026.03",
+        "source_url": "https://blog.naver.com/top-bong/224229286281",
+        "blog_name": "맛집, 먹방 저장소, 솔직한 후기"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 11:00~21:40 20:40이",
+          "quote": "영업 시간은 매일 11:00~21:40이며 20:40이 라스트 오더예요!!",
+          "post_month": "2026.03",
+          "source_url": "https://blog.naver.com/sjes827/224226964632",
+          "blog_name": "찐‘s"
+        },
+        "break_time": null,
+        "closed_days": null,
+        "parking_spec": {
+          "value": "전용 주차장 없음(주차 불가)",
+          "quote": "주차) 불가",
+          "post_month": "2026.05",
+          "source_url": "https://blog.naver.com/gulgul__2/224283368134",
+          "blog_name": "굴굴이네"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.05",
+      "lat": 37.5735307493384,
+      "lng": 126.988186373024,
+      "kakao_place_url": "https://place.map.kakao.com/8054793"
     }
   ]
 }
