@@ -49,8 +49,6 @@
   var bookmarkMap = {};
   var bookmarkOnly = false;
 
-  var browse = document.getElementById('browse');
-  var viewToggle = document.getElementById('view-toggle');
   var categoryButtons = Array.prototype.slice.call(document.querySelectorAll('.cchip[data-category]'));
   var quickParkingBtn = document.getElementById('quick-parking');
   var quickSoloBtn = document.getElementById('quick-solo');
@@ -62,6 +60,10 @@
   var mapFallback = document.getElementById('map-fallback');
   var mapNote = document.getElementById('map-note');
   var mapLoading = document.getElementById('places-map-loading');
+  var mapSizeToggle = document.getElementById('map-size-toggle');
+  var mapFoldToggle = document.getElementById('map-fold-toggle');
+  var mapExpanded = false;
+  var mapFolded = false;
   var distanceEls = {};
   Array.prototype.forEach.call(document.querySelectorAll('[data-distance-for]'), function (el) {
     distanceEls[el.getAttribute('data-distance-for')] = el;
@@ -646,38 +648,81 @@
   }
 
   function relayoutMap() {
-    if (!mapApi || !mapApi.map || typeof mapApi.map.relayout !== 'function') return;
-    try {
-      mapApi.map.relayout();
-      if (lastVisible) syncMap(lastVisible);
-    } catch (e) { /* noop */ }
+    if (!mapApi || !mapApi.map) return;
+    var run = function () {
+      if (!mapApi || !mapApi.map) return;
+      try {
+        if (typeof mapApi.map.relayout === 'function') mapApi.map.relayout();
+        if (lastVisible) syncMap(lastVisible);
+      } catch (e) { /* noop */ }
+    };
+    run();
+    /* 크기·접기 상태 전환 직후 레이아웃이 반영된 뒤 한 번 더 맞춘다 */
+    if (typeof window.requestAnimationFrame === 'function') window.requestAnimationFrame(run);
   }
 
-  /* ---------------- 모바일 보기 전환(목록/지도) ---------------- */
+  /* ---------------- M23: 모바일 지도 접기·크게 / PC 좌목록·우지도 고정 ---------------- */
 
-  function setView(view) {
-    var isMap = view === 'map';
-    if (browse) browse.classList.toggle('show-map', isMap);
-    if (viewToggle) {
-      viewToggle.setAttribute('aria-expanded', isMap ? 'true' : 'false');
-      viewToggle.textContent = isMap ? '목록 보기' : '지도 보기';
-      viewToggle.setAttribute('aria-label', isMap ? '목록 보기' : '지도 보기');
+  function syncMapControls() {
+    if (mapPanel) {
+      mapPanel.classList.toggle('is-expanded', mapExpanded);
+      mapPanel.classList.toggle('is-folded', mapFolded);
     }
-    if (isMap) {
-      if (!mapApi) initMap();
-      else relayoutMap();
+    if (mapSizeToggle) {
+      mapSizeToggle.setAttribute('aria-pressed', mapExpanded ? 'true' : 'false');
+      mapSizeToggle.setAttribute('aria-label', mapExpanded ? '지도 작게 보기' : '지도 크게 보기');
+      mapSizeToggle.textContent = mapExpanded ? '축소' : '크게';
+    }
+    if (mapFoldToggle) {
+      mapFoldToggle.setAttribute('aria-expanded', mapFolded ? 'false' : 'true');
+      mapFoldToggle.setAttribute('aria-label', mapFolded ? '지도 펼치기' : '지도 접기');
+      mapFoldToggle.textContent = mapFolded ? '지도 보기' : '접기';
+    }
+  }
+
+  function setMapExpanded(expanded) {
+    if (mapFolded && expanded) return;
+    mapExpanded = !!expanded;
+    syncMapControls();
+    relayoutMap();
+  }
+
+  function setMapFolded(folded) {
+    mapFolded = !!folded;
+    syncMapControls();
+    if (!mapFolded) {
+      /* 접힘 해제: 지도 영역이 다시 생기므로 relayout + 보이는 마커에 맞춰 재정렬 */
+      relayoutMap();
       if (mapPanel) {
         try { mapPanel.scrollIntoView({ block: 'nearest' }); } catch (e) { /* noop */ }
       }
     }
   }
 
-  if (viewToggle) {
-    viewToggle.addEventListener('click', function () {
-      var open = !(browse && browse.classList.contains('show-map'));
-      setView(open ? 'map' : 'list');
+  if (mapSizeToggle) {
+    mapSizeToggle.addEventListener('click', function () {
+      setMapExpanded(!mapExpanded);
     });
   }
+  if (mapFoldToggle) {
+    mapFoldToggle.addEventListener('click', function () {
+      setMapFolded(!mapFolded);
+    });
+  }
+
+  /* 창 크기·방향 변경 시 지도 크기 재계산 */
+  var mapResizeTimer = null;
+  window.addEventListener('resize', function () {
+    if (mapResizeTimer) window.clearTimeout(mapResizeTimer);
+    mapResizeTimer = window.setTimeout(function () {
+      if (!mapFolded) relayoutMap();
+    }, 150);
+  });
+  window.addEventListener('orientationchange', function () {
+    window.setTimeout(function () {
+      if (!mapFolded) relayoutMap();
+    }, 250);
+  });
 
   /* ---------------- 스마트 검색 (불용어·조사·동의어·동네 축약·AND 토큰) ---------------- */
 
@@ -1230,6 +1275,8 @@
   syncBookmarkUi();
   syncCategoryButtons();
   setDetailOpen(selected.length > 0);
+  syncMapControls();
   apply();
-  /* M16: 지도는 '지도 보기' 버튼을 처음 눌렀을 때 초기화한다(목록 우선 기본 보기). */
+  /* M23: 지도는 항상 화면에 보인다(PC 우측 고정 / 모바일 상단 컴팩트) — 목록 렌더 뒤 바로 초기화 */
+  initMap();
 })();

@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#F6F7F9">
 <link rel="stylesheet" href="/real-info/assets/fonts/pretendard/pretendard-dynamic-subset.css">
-<link rel="stylesheet" href="/real-info/assets/style.css?v=20261229m22">
+<link rel="stylesheet" href="/real-info/assets/style.css?v=20261229m23">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ItemList", "name": "고운동 혼밥 진짜 맛집", "numberOfItems": 15, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-goun-hyeongnimgukbap/", "name": "형님국밥 세종점"}, {"@type": "ListItem", "position": 2, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-goun-masijjukalguksu/", "name": "마시쭈칼국수"}, {"@type": "ListItem", "position": 3, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-goun-pikolropaseuta/", "name": "피콜로파스타"}, {"@type": "ListItem", "position": 4, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-goun-180dossi/", "name": "180도씨 본점"}, {"@type": "ListItem", "position": 5, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-goun-mikadoseusi/", "name": "미카도스시 세종고운점"}, {"@type": "ListItem", "position": 6, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-goun-dongdongkalguksu/", "name": "동동칼국수 고운점"}, {"@type": "ListItem", "position": 7, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-goun-yeonnamsotbap/", "name": "연남솥밥 고운점"}, {"@type": "ListItem", "position": 8, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-goun-bojaegisondubu/", "name": "보재기손두부"}, {"@type": "ListItem", "position": 9, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-goun-todamhaejangguk/", "name": "토담해장국"}, {"@type": "ListItem", "position": 10, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-goun-jinjjabanjeom/", "name": "진짜반점"}, {"@type": "ListItem", "position": 11, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-goun-dadakacheu/", "name": "다다카츠"}, {"@type": "ListItem", "position": 12, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-goun-gangyeonudongtaejjigae/", "name": "강연우동태찌개 세종직영점"}, {"@type": "ListItem", "position": 13, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-goun-bongawangppyeogamjatang/", "name": "본가왕뼈감자탕 고운점"}, {"@type": "ListItem", "position": 14, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-goun-dumanga/", "name": "두만가"}, {"@type": "ListItem", "position": 15, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-goun-seoriseori/", "name": "서리서리 세종점"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "진짜 정보", "item": "https://tmdals6563-lgtm.github.io/real-info/"}, {"@type": "ListItem", "position": 2, "name": "진짜 맛집", "item": "https://tmdals6563-lgtm.github.io/real-info/matjip/"}, {"@type": "ListItem", "position": 3, "name": "세종 고운동", "item": "https://tmdals6563-lgtm.github.io/real-info/matjip/area/sejong-goun/"}, {"@type": "ListItem", "position": 4, "name": "혼밥", "item": "https://tmdals6563-lgtm.github.io/real-info/matjip/area/sejong-goun/solo/"}]}]}</script>
 </head>
 <body class="page-list">
@@ -186,11 +186,24 @@
 <div class="meta-row">
   <p class="result-count" id="result-count" aria-live="polite">전체 15곳</p>
   <span class="sort-label" id="sort-label">정렬: 최근 확인일 순</span>
-  <button type="button" class="view-toggle" id="view-toggle" aria-expanded="false" aria-controls="map-panel" aria-label="지도 보기">지도 보기</button>
 </div>
 <p class="empty-state" id="empty-state" hidden>검색 조건에 맞는 곳이 없어요 — 검색어를 줄이거나 필터를 초기화해 보세요.</p>
 
 <div class="browse" id="browse">
+  <aside class="map-panel" id="map-panel" aria-label="지도">
+    <p class="map-fold-note">지도가 접혀 있어요</p>
+    <div class="map-loading" id="places-map-loading">
+      <p class="map-loading-msg" role="status">지도를 불러오는 중…</p>
+    </div>
+    <div id="places-map" class="places-map"></div>
+    <p class="map-fallback" id="map-fallback" hidden>지도를 불러오지 못했습니다. 목록에서 장소와 카카오맵·네이버지도 링크를 확인하세요.</p>
+    <p class="map-note" id="map-note" hidden></p>
+    <div class="map-controls" id="map-controls" role="group" aria-label="지도 크기 설정">
+      <button type="button" class="map-ctl" id="map-size-toggle" aria-pressed="false" aria-label="지도 크게 보기">크게</button>
+      <button type="button" class="map-ctl" id="map-fold-toggle" aria-expanded="true" aria-controls="places-map" aria-label="지도 접기">접기</button>
+    </div>
+  </aside>
+
   <div class="list-col">
     <div class="card-list" id="card-list">
 <article class="card" data-place-id="sejong-goun-hyeongnimgukbap" data-confirmed="true" data-confidence="mixed" data-category="restaurant" data-filters="free solo_ok single_table solo_avail parking_ok" data-latest="2026-12-28">
@@ -475,14 +488,6 @@
     <p class="list-note">목록 카드는 이름·분야·동네·지금 영업 중인지·확인된 가능 항목 배지·마지막 확인일만 보여 줍니다. 기본 정렬은 최근 확인일 순이며 광고나 임의의 맛 점수는 쓰지 않습니다. 배지는 실제로 확인된 긍정 항목(혼밥·다찌석·1인석·무료주차·주차 쉬움·조용·유튜브·공공기관 이용)만 표시하고, 불가·미확인·엇갈린 항목은 띄우지 않습니다. ‘정보 부족’은 확정된 공통 정보가 거의 없거나 핵심 정보가 1:1로 엇갈린 곳입니다. 영업 상태 배지는 저장된 영업시간을 바탕으로 계산한 참고값이니 방문 전 실제 운영 여부를 확인하세요.</p>
   </div>
 
-  <aside class="map-panel" id="map-panel" aria-label="지도">
-    <div class="map-loading" id="places-map-loading">
-      <p class="map-loading-msg" role="status">지도를 불러오는 중…</p>
-    </div>
-    <div id="places-map" class="places-map"></div>
-    <p class="map-fallback" id="map-fallback" hidden>지도를 불러오지 못했습니다. 목록에서 장소와 카카오맵·네이버지도 링크를 확인하세요.</p>
-    <p class="map-note" id="map-note" hidden></p>
-  </aside>
 </div>
 
 
@@ -496,10 +501,10 @@
     <p class="foot-links"><a href="/real-info/">홈</a><span aria-hidden="true">·</span><a href="/real-info/matjip/">진짜 맛집</a><span aria-hidden="true">·</span><a href="/real-info/cafe/">진짜 카페</a><span aria-hidden="true">·</span><a href="/real-info/report/">제보·정정</a><span aria-hidden="true">·</span><a href="/real-info/privacy/">개인정보처리방침</a><span aria-hidden="true">·</span><a href="/real-info/privacy/#sources">데이터 출처 안내</a></p>
   </div>
 </footer>
-<script src="/real-info/assets/foot-tap.js?v=20261229m22" defer></script>
+<script src="/real-info/assets/foot-tap.js?v=20261229m23" defer></script>
 <script src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=0ba64d3fdb9507009da918985d34dae3&amp;autoload=false"></script>
-<script src="/real-info/assets/hours.js?v=20261229m22" defer></script>
-<script src="/real-info/assets/bookmarks.js?v=20261229m22" defer></script>
-<script src="/real-info/assets/app.js?v=20261229m22" defer></script>
+<script src="/real-info/assets/hours.js?v=20261229m23" defer></script>
+<script src="/real-info/assets/bookmarks.js?v=20261229m23" defer></script>
+<script src="/real-info/assets/app.js?v=20261229m23" defer></script>
 </body>
 </html>
