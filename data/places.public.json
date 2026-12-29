@@ -2503,8 +2503,8 @@
       "filters": [
         "self",
         "free",
-        "quiet",
         "single_table",
+        "quiet",
         "youtube",
         "solo_avail",
         "parking_ok"
@@ -10282,8 +10282,8 @@
       "filters": [
         "self",
         "solo_ok",
-        "single_table",
         "counter",
+        "single_table",
         "solo_avail",
         "parking_ok"
       ],
@@ -11917,8 +11917,8 @@
       "filters": [
         "self",
         "free",
-        "quiet",
         "counter",
+        "quiet",
         "solo_avail",
         "parking_ok"
       ],
@@ -12493,257 +12493,6 @@
       "lat": 36.4910820355057,
       "lng": 127.258768095619,
       "kakao_place_url": "https://place.map.kakao.com/970790279"
-    },
-    {
-      "id": "sejong-naseong-geumdosaegi",
-      "area_id": "sejong-naseong",
-      "area_name": "세종 나성동",
-      "area_short": "나성동",
-      "name": "금도새기",
-      "category": "restaurant",
-      "category_name": "맛집",
-      "subcategory": "고깃집",
-      "industry": "meat",
-      "address_road": "세종특별자치시 한누리대로 292",
-      "address_detail": "",
-      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-geumdosaegi/",
-      "verified_blogger_count": 13,
-      "verified_post_count": 13,
-      "latest_post_date": "2026-11-22",
-      "latest_post_label": "2026.11.22",
-      "confidence": {
-        "key": "mixed",
-        "label": "엇갈림",
-        "reason": "후기 엇갈림 4개 (주차 유형, 무료 주차 시간)"
-      },
-      "solo_label": "정보 없음",
-      "solo_available": false,
-      "parking_available": true,
-      "filters": [
-        "free",
-        "parking_ok"
-      ],
-      "tags": [
-        {
-          "code": "parking.free",
-          "label": "무료주차",
-          "value": true,
-          "agree": 6,
-          "state": "confirmed",
-          "quotes": [
-            {
-              "quote": "건물 지하 주차장 2시간 30분 무료 주차 지원",
-              "post_month": "2026.11",
-              "source_url": "https://blog.naver.com/skd4561/224465525592",
-              "blog_name": "덕덕이의 맛집여행",
-              "post_id": "ev_3366ba1fe4c8",
-              "confidence": 0.85
-            },
-            {
-              "quote": "주차 가능 (2시간 30분 무료)",
-              "post_month": "2026.10",
-              "source_url": "https://blog.naver.com/adorable_jisun04/224447773612",
-              "blog_name": "Better Than Yesterday",
-              "post_id": "ev_251bcbf020c0",
-              "confidence": 0.85
-            }
-          ]
-        }
-      ],
-      "disputed": [
-        {
-          "code": "parking.type",
-          "title": "주차 유형",
-          "state": "disputed",
-          "sides": [
-            {
-              "value": "self",
-              "label": "자주식",
-              "count": 9,
-              "quotes": [
-                {
-                  "quote": "지하주차장 이용가능합니다.",
-                  "post_month": "2026.11",
-                  "source_url": "https://blog.naver.com/realsoulace/224487202117",
-                  "blog_name": "경험한 모든 것",
-                  "post_id": "ev_5ece939505b1",
-                  "confidence": 0.85
-                }
-              ]
-            },
-            {
-              "value": "public",
-              "label": "공영주차장",
-              "count": 1,
-              "quotes": [
-                {
-                  "quote": "도보 1분 거리에 나성동 공영주차장을 추천",
-                  "post_month": "2026.11",
-                  "source_url": "https://blog.naver.com/skd4561/224465525592",
-                  "blog_name": "덕덕이의 맛집여행",
-                  "post_id": "ev_3366ba1fe4c8",
-                  "confidence": 0.85
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "code": "parking.free_minutes",
-          "title": "무료 주차 시간",
-          "state": "disputed",
-          "sides": [
-            {
-              "value": 150,
-              "label": "150분 무료",
-              "count": 5,
-              "quotes": [
-                {
-                  "quote": "건물 지하 주차장 2시간 30분 무료 주차 지원",
-                  "post_month": "2026.11",
-                  "source_url": "https://blog.naver.com/skd4561/224465525592",
-                  "blog_name": "덕덕이의 맛집여행",
-                  "post_id": "ev_3366ba1fe4c8",
-                  "confidence": 0.85
-                }
-              ]
-            },
-            {
-              "value": 120,
-              "label": "2시간 무료",
-              "count": 1,
-              "quotes": [
-                {
-                  "quote": "주차 : 가능(2시간 무료)",
-                  "post_month": "2026.06",
-                  "source_url": "https://blog.naver.com/gananhanbuja/224318532833",
-                  "blog_name": "가부자(가난한 부자)의 슈필라움(Spiel+Raum) 발전소",
-                  "post_id": "ev_f352723e6e0c",
-                  "confidence": 0.85
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "code": "solo.quiet",
-          "title": "조용함",
-          "state": "disputed",
-          "sides": [
-            {
-              "value": true,
-              "label": "조용",
-              "count": 2,
-              "quotes": [
-                {
-                  "quote": "회식용 가게임, 조용히 먹는 스타일 X",
-                  "post_month": "2026.11",
-                  "source_url": "https://blog.naver.com/skd4561/224465525592",
-                  "blog_name": "덕덕이의 맛집여행",
-                  "post_id": "ev_3366ba1fe4c8",
-                  "confidence": 0.85
-                }
-              ]
-            },
-            {
-              "value": false,
-              "label": "조용하지 않음",
-              "count": 1,
-              "quotes": [
-                {
-                  "quote": "피크시간에는 사람이 많아서 조용한편은 아니에요ㅎㅎ",
-                  "post_month": "2026.08",
-                  "source_url": "https://blog.naver.com/mini0828/224385106671",
-                  "blog_name": "래니의 온도",
-                  "post_id": "ev_f9281f3989b5",
-                  "confidence": 0.85
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "code": "solo.low_wait",
-          "title": "웨이팅",
-          "state": "disputed",
-          "sides": [
-            {
-              "value": true,
-              "label": "웨이팅 적음",
-              "count": 3,
-              "quotes": [
-                {
-                  "quote": "웨이팅 없이 먹으려면 6시 반 전으로 오면 됩니다",
-                  "post_month": "2026.09",
-                  "source_url": "https://blog.naver.com/3songbty/224416972871",
-                  "blog_name": "삼쏭이네",
-                  "post_id": "ev_0b00fad0ec7b",
-                  "confidence": 0.85
-                }
-              ]
-            },
-            {
-              "value": false,
-              "label": "웨이팅 있음",
-              "count": 1,
-              "quotes": [
-                {
-                  "quote": "세종시 나성동에서 줄 서 먹는 고기집 금도새기 다녀왔습니다",
-                  "post_month": "2026.09",
-                  "source_url": "https://blog.naver.com/3songbty/224416972871",
-                  "blog_name": "삼쏭이네",
-                  "post_id": "ev_0b00fad0ec7b",
-                  "confidence": 0.85
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "lead_quote": {
-        "quote": "건물 지하 주차장 2시간 30분 무료 주차 지원",
-        "post_month": "2026.11",
-        "source_url": "https://blog.naver.com/skd4561/224465525592",
-        "blog_name": "덕덕이의 맛집여행"
-      },
-      "facts": {
-        "hours": {
-          "value": "매일 12:00~24:00",
-          "quote": "영업시간 : 매일 12:00-24:00",
-          "post_month": "2026.09",
-          "source_url": "https://blog.naver.com/minji9265/224412855797",
-          "blog_name": "MIU lounge,"
-        },
-        "break_time": null,
-        "closed_days": {
-          "value": "연중무휴",
-          "quote": "연중무휴",
-          "post_month": "2026.08",
-          "source_url": "https://blog.naver.com/kkwwon123/224382737626",
-          "blog_name": "알파슌의 하루"
-        },
-        "parking_spec": {
-          "value": "건물 지하주차장 · 2시간 30분 무료",
-          "quote": "건물 지하 주차장 2시간 30분 무료 주차 지원",
-          "post_month": "2026.11",
-          "source_url": "https://blog.naver.com/skd4561/224465525592",
-          "blog_name": "덕덕이의 맛집여행"
-        },
-        "counter_seat": {
-          "value": "unknown"
-        },
-        "solo_seat": {
-          "value": "unknown"
-        },
-        "restroom": null
-      },
-      "parking_summary": "무료",
-      "youtube": null,
-      "gov_spend": null,
-      "latest_fact_month": "2026.11",
-      "lat": 36.49048623768393,
-      "lng": 127.25716236082538,
-      "kakao_place_url": "https://place.map.kakao.com/207396754"
     },
     {
       "id": "sejong-naseong-baruksikdang",
@@ -14494,8 +14243,8 @@
         "self",
         "free",
         "easy",
-        "quiet",
         "counter",
+        "quiet",
         "gov_spend",
         "solo_avail",
         "parking_ok"
@@ -16087,6 +15836,258 @@
       "lat": 36.5146239374779,
       "lng": 127.257836453324,
       "kakao_place_url": null
+    },
+    {
+      "id": "sejong-naseong-geumdosaegi",
+      "area_id": "sejong-naseong",
+      "area_name": "세종 나성동",
+      "area_short": "나성동",
+      "name": "금도새기",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "고깃집",
+      "industry": "meat",
+      "address_road": "세종특별자치시 한누리대로 292",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-geumdosaegi/",
+      "verified_blogger_count": 13,
+      "verified_post_count": 13,
+      "latest_post_date": "2026-11-22",
+      "latest_post_label": "2026.11.22",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 13명"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "free",
+        "parking_ok",
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 6,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "건물 지하 주차장 2시간 30분 무료 주차 지원",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/skd4561/224465525592",
+              "blog_name": "덕덕이의 맛집여행",
+              "post_id": "ev_3366ba1fe4c8",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차 가능 (2시간 30분 무료)",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/adorable_jisun04/224447773612",
+              "blog_name": "Better Than Yesterday",
+              "post_id": "ev_251bcbf020c0",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 9,
+              "quotes": [
+                {
+                  "quote": "지하주차장 이용가능합니다.",
+                  "post_month": "2026.11",
+                  "source_url": "https://blog.naver.com/realsoulace/224487202117",
+                  "blog_name": "경험한 모든 것",
+                  "post_id": "ev_5ece939505b1",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "public",
+              "label": "공영주차장",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "도보 1분 거리에 나성동 공영주차장을 추천",
+                  "post_month": "2026.11",
+                  "source_url": "https://blog.naver.com/skd4561/224465525592",
+                  "blog_name": "덕덕이의 맛집여행",
+                  "post_id": "ev_3366ba1fe4c8",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "parking.free_minutes",
+          "title": "무료 주차 시간",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": 150,
+              "label": "150분 무료",
+              "count": 5,
+              "quotes": [
+                {
+                  "quote": "건물 지하 주차장 2시간 30분 무료 주차 지원",
+                  "post_month": "2026.11",
+                  "source_url": "https://blog.naver.com/skd4561/224465525592",
+                  "blog_name": "덕덕이의 맛집여행",
+                  "post_id": "ev_3366ba1fe4c8",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": 120,
+              "label": "2시간 무료",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "주차 : 가능(2시간 무료)",
+                  "post_month": "2026.06",
+                  "source_url": "https://blog.naver.com/gananhanbuja/224318532833",
+                  "blog_name": "가부자(가난한 부자)의 슈필라움(Spiel+Raum) 발전소",
+                  "post_id": "ev_f352723e6e0c",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "solo.quiet",
+          "title": "조용함",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": true,
+              "label": "조용",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "회식용 가게임, 조용히 먹는 스타일 X",
+                  "post_month": "2026.11",
+                  "source_url": "https://blog.naver.com/skd4561/224465525592",
+                  "blog_name": "덕덕이의 맛집여행",
+                  "post_id": "ev_3366ba1fe4c8",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": false,
+              "label": "조용하지 않음",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "피크시간에는 사람이 많아서 조용한편은 아니에요ㅎㅎ",
+                  "post_month": "2026.08",
+                  "source_url": "https://blog.naver.com/mini0828/224385106671",
+                  "blog_name": "래니의 온도",
+                  "post_id": "ev_f9281f3989b5",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "solo.low_wait",
+          "title": "웨이팅",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": true,
+              "label": "웨이팅 적음",
+              "count": 3,
+              "quotes": [
+                {
+                  "quote": "웨이팅 없이 먹으려면 6시 반 전으로 오면 됩니다",
+                  "post_month": "2026.09",
+                  "source_url": "https://blog.naver.com/3songbty/224416972871",
+                  "blog_name": "삼쏭이네",
+                  "post_id": "ev_0b00fad0ec7b",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": false,
+              "label": "웨이팅 있음",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "세종시 나성동에서 줄 서 먹는 고기집 금도새기 다녀왔습니다",
+                  "post_month": "2026.09",
+                  "source_url": "https://blog.naver.com/3songbty/224416972871",
+                  "blog_name": "삼쏭이네",
+                  "post_id": "ev_0b00fad0ec7b",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "건물 지하 주차장 2시간 30분 무료 주차 지원",
+        "post_month": "2026.11",
+        "source_url": "https://blog.naver.com/skd4561/224465525592",
+        "blog_name": "덕덕이의 맛집여행"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 12:00~24:00",
+          "quote": "영업시간 : 매일 12:00-24:00",
+          "post_month": "2026.09",
+          "source_url": "https://blog.naver.com/minji9265/224412855797",
+          "blog_name": "MIU lounge,"
+        },
+        "break_time": null,
+        "closed_days": {
+          "value": "연중무휴",
+          "quote": "연중무휴",
+          "post_month": "2026.08",
+          "source_url": "https://blog.naver.com/kkwwon123/224382737626",
+          "blog_name": "알파슌의 하루"
+        },
+        "parking_spec": {
+          "value": "건물 지하주차장 · 2시간 30분 무료",
+          "quote": "건물 지하 주차장 2시간 30분 무료 주차 지원",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/skd4561/224465525592",
+          "blog_name": "덕덕이의 맛집여행"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": "무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.11",
+      "lat": 36.49048623768393,
+      "lng": 127.25716236082538,
+      "kakao_place_url": "https://place.map.kakao.com/207396754"
     }
   ]
 }

@@ -551,8 +551,8 @@
       "filters": [
         "self",
         "free",
-        "quiet",
         "single_table",
+        "quiet",
         "youtube",
         "solo_avail",
         "parking_ok"
@@ -1856,8 +1856,8 @@
       "filters": [
         "self",
         "solo_ok",
-        "single_table",
         "counter",
+        "single_table",
         "solo_avail",
         "parking_ok"
       ],
