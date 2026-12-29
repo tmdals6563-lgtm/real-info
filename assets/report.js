@@ -148,11 +148,30 @@
     errorEl.hidden = !text;
   }
 
+  /* M25: 장소 <select>가 도시·동네별 <optgroup>으로 묶여 있어도 옵션을 찾는다.
+     실브라우저에서는 select.options(평탄화 목록)를 쓰고, 옵션이 바로 자식인 환경에서는 children을 쓴다. */
+  function selectOptions() {
+    if (!placeSelect) return [];
+    if (placeSelect.options && typeof placeSelect.options.length === 'number') {
+      return toArray(placeSelect.options);
+    }
+    var out = [];
+    var kids = toArray(placeSelect.children || []);
+    for (var i = 0; i < kids.length; i++) {
+      var k = kids[i];
+      if (k && k.children && k.children.length) {
+        out = out.concat(toArray(k.children));
+      } else {
+        out.push(k);
+      }
+    }
+    return out;
+  }
+
   function optionFor(value) {
-    if (!placeSelect) return null;
-    var children = placeSelect.children || [];
-    for (var i = 0; i < children.length; i++) {
-      if (String(children[i].value) === String(value)) return children[i];
+    var opts = selectOptions();
+    for (var i = 0; i < opts.length; i++) {
+      if (opts[i] && String(opts[i].value) === String(value)) return opts[i];
     }
     return null;
   }

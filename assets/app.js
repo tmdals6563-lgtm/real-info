@@ -143,6 +143,11 @@
       if (cat === 'restaurant' || cat === 'cafe') category = cat;
       var ct = params.get('city');
       if (ct && ct !== 'all' && cityIds.indexOf(ct) !== -1) city = ct;
+      /* M25: 빠른 조건(parking·solo·nolow)과 찜만 보기(saved)도 URL에서 복원한다 */
+      if (params.get('parking') === '1') quickParking = true;
+      if (params.get('solo') === '1') quickSolo = true;
+      if (params.get('nolow') === '1') excludeLow = true;
+      if (params.get('saved') === '1') bookmarkOnly = true;
       var v = params.get('visit');
       if (v) {
         if (v === 'now' || v === '+1h' || v === '+2h' || v === '+3h') {
@@ -182,6 +187,26 @@
     return visitMode;
   }
 
+  /* M25: 현재 필터 상태 → URLSearchParams (지역 칩 이동 시에도 같은 필터를 들려 보낸다) */
+  var FILTER_KEYS = ['f', 'industry', 'q', 'visit', 'category', 'city', 'parking', 'solo', 'nolow', 'saved'];
+
+  function filterParams() {
+    var p = new URLSearchParams();
+    if (selected.length) p.set('f', selected.join(','));
+    if (industry !== 'all') p.set('industry', industry);
+    var q = query.trim();
+    if (q) p.set('q', q);
+    var v = visitParam();
+    if (v) p.set('visit', v);
+    if (category !== 'all') p.set('category', category);
+    if (city !== 'all' && cityIds.length) p.set('city', city);
+    if (quickParking) p.set('parking', '1');
+    if (quickSolo) p.set('solo', '1');
+    if (excludeLow) p.set('nolow', '1');
+    if (bookmarkOnly) p.set('saved', '1');
+    return p;
+  }
+
   function writeToUrl() {
     try {
       var url = new URL(window.location.href);
@@ -197,8 +222,17 @@
       else url.searchParams.delete('visit');
       if (category !== 'all') url.searchParams.set('category', category);
       else url.searchParams.delete('category');
-      if (city !== 'all') url.searchParams.set('city', city);
+      if (city !== 'all' && cityIds.length) url.searchParams.set('city', city);
       else url.searchParams.delete('city');
+      /* M25: 빠른 조건·찜만 보기 */
+      if (quickParking) url.searchParams.set('parking', '1');
+      else url.searchParams.delete('parking');
+      if (quickSolo) url.searchParams.set('solo', '1');
+      else url.searchParams.delete('solo');
+      if (excludeLow) url.searchParams.set('nolow', '1');
+      else url.searchParams.delete('nolow');
+      if (bookmarkOnly) url.searchParams.set('saved', '1');
+      else url.searchParams.delete('saved');
       window.history.replaceState(null, '', url.toString());
     } catch (e) { /* noop */ }
   }
@@ -245,6 +279,29 @@
     });
   }
 
+  /* M25: 지역 칩으로 이동할 때 지금 적용한 필터(q·category·industry·visit·f·city·빠른 조건)를
+     쿼리스트링에 그대로 실어 보낸다(예: /matjip/?category=cafe → 나성동 클릭 → /matjip/area/sejong-naseong/?category=cafe).
+     목적지 링크에 이미 있는 분야(카페 페이지 → 카페)는 그대로 둔다. */
+  function regionChipHref(a) {
+    var raw = a.getAttribute('href') || '';
+    try {
+      var url = new URL(raw, window.location.href);
+      var p = filterParams();
+      p.forEach(function (value, key) {
+        if (key === 'category' && url.searchParams.has('category')) return;
+        url.searchParams.set(key, value);
+      });
+      return url.pathname + url.search + url.hash;
+    } catch (e) {
+      return raw;
+    }
+  }
+  regionChips.forEach(function (a) {
+    a.addEventListener('click', function () {
+      a.setAttribute('href', regionChipHref(a));
+    });
+  });
+
   function syncQuickButtons() {
     if (quickParkingBtn) {
       quickParkingBtn.classList.toggle('is-active', quickParking);
@@ -285,12 +342,17 @@
     }
   }
 
-  /* M23.5: 가로 스크롤 칩 행 — 넘칠 때만 오른쪽 페이드 힌트(.has-overflow) 표시 */
+  /* M23.5: 가로 스크롤 칩 행 — 넘칠 때만 오른쪽 페이드 힌트(.has-overflow) 표시
+     M25: trailing padding(오른쪽 여백 16px)은 넘침으로 치지 않는다 — 불필요한 페이드 제거 */
   var chipScrollers = Array.prototype.slice.call(document.querySelectorAll('.chips-scroller, .visit-chips'));
   function updateChipScroller(el) {
     if (!el || el.offsetParent === null) return;
-    var overflow = el.scrollWidth - el.clientWidth;
-    var atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 1;
+    var padR = 0;
+    try {
+      if (window.getComputedStyle) padR = parseFloat(window.getComputedStyle(el).paddingRight) || 0;
+    } catch (e) { padR = 0; }
+    var overflow = el.scrollWidth - el.clientWidth - padR;
+    var atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - padR - 1;
     el.classList.toggle('has-overflow', overflow > 1 && !atEnd);
   }
   function updateChipScrollers() {
@@ -552,7 +614,8 @@
   function openMarker(id) {
     if (!mapApi || !mapApi.map) return false;
     var rec = mapApi.markers[id];
-    if (!rec || rec.marker.getMap() == null) return false;
+    /* M25: 클러스터 마커가 개별 마커를 가리는 동안에는 열지 않는다(필터로 보이는 곳만) */
+    if (!rec || (lastVisible && !lastVisible[id])) return false;
     mapApi.infoWindow.setContent(infoHtml(rec.place));
     mapApi.infoWindow.open(mapApi.map, rec.marker);
     mapApi.currentId = id;
@@ -578,6 +641,45 @@
     if (mapPanel) mapPanel.classList.add('is-fallback');
   }
 
+  /* ---------------- M25: 숫자 마커(1) + 겹치면 합산하는 클러스터 마커 (kakao.maps.MarkerClusterer) ---------------- */
+
+  /* 개별 마커: 원형 숫자 배지 '1' (단일 매장). 흰 글자 #FFFFFF vs #0F766E = 5.47:1 */
+  function singleMarkerImageUrl() {
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30">' +
+      '<circle cx="15" cy="15" r="12.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="2"/>' +
+      '<text x="15" y="19.6" text-anchor="middle" font-family="Pretendard, Arial, sans-serif" ' +
+      'font-size="13" font-weight="700" fill="#FFFFFF">1</text></svg>';
+    return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  }
+
+  /* 클러스터 배지 — 개수 구간 [2~9 · 10~49 · 50~99 · 100+] 별 크기·명도. 흰 글자 대비 모두 4.5:1 이상
+     (#0F766E 5.47 · #0B5B55 7.95 · #111827 17.74) */
+  var CLUSTER_CALCULATOR = [10, 50, 100];
+  var CLUSTER_STYLES = [
+    { width: '34px', height: '34px', background: '#0F766E', color: '#FFFFFF', textAlign: 'center', lineHeight: '34px', borderRadius: '17px', fontSize: '12.5px', fontWeight: '700' },
+    { width: '42px', height: '42px', background: '#0B5B55', color: '#FFFFFF', textAlign: 'center', lineHeight: '42px', borderRadius: '21px', fontSize: '13.5px', fontWeight: '700' },
+    { width: '50px', height: '50px', background: '#111827', color: '#FFFFFF', textAlign: 'center', lineHeight: '50px', borderRadius: '25px', fontSize: '14.5px', fontWeight: '800' },
+    { width: '58px', height: '58px', background: '#111827', color: '#FFFFFF', textAlign: 'center', lineHeight: '58px', borderRadius: '29px', fontSize: '16px', fontWeight: '800', border: '3px solid #BDE2DC' }
+  ];
+
+  function createClusterer(kakao, map) {
+    if (!kakao.maps.MarkerClusterer || typeof kakao.maps.MarkerClusterer !== 'function') return null;
+    try {
+      return new kakao.maps.MarkerClusterer({
+        map: map,
+        markers: [],
+        averageCenter: true,
+        minClusterSize: 2,
+        gridSize: 60,
+        disableClickZoom: false,
+        calculator: CLUSTER_CALCULATOR,
+        styles: CLUSTER_STYLES
+      });
+    } catch (e) {
+      return null;
+    }
+  }
+
   function setupMap() {
     var kakao = window.kakao;
     var geoPlaces = places.filter(hasGeo);
@@ -592,12 +694,24 @@
     });
     var infoWindow = new kakao.maps.InfoWindow({ removable: true, disableAutoPan: false });
     var markers = {};
+    var singleImage = null;
+    try {
+      if (kakao.maps.MarkerImage && kakao.maps.Size) {
+        singleImage = new kakao.maps.MarkerImage(
+          singleMarkerImageUrl(),
+          new kakao.maps.Size(30, 30),
+          { offset: new kakao.maps.Point(15, 15), alt: '가게 위치' }
+        );
+      }
+    } catch (e) { singleImage = null; }
 
     geoPlaces.forEach(function (p) {
-      var marker = new kakao.maps.Marker({
+      var markerOpts = {
         position: new kakao.maps.LatLng(p.lat, p.lng),
         title: p.name
-      });
+      };
+      if (singleImage) markerOpts.image = singleImage;
+      var marker = new kakao.maps.Marker(markerOpts);
       markers[p.id] = { marker: marker, place: p };
       kakao.maps.event.addListener(marker, 'click', function () {
         infoWindow.setContent(infoHtml(p));
@@ -622,11 +736,14 @@
     if (mapPanel) mapPanel.classList.remove('is-fallback');
     if (mapNote) mapNote.hidden = false;
 
+    /* MarkerClusterer 를 못 불러오면 null — syncMap 이 기존 개별 마커로 폴백한다 */
+    var clusterer = createClusterer(kakao, map);
     mapApi = {
       map: map,
       markers: markers,
       infoWindow: infoWindow,
       currentId: null,
+      clusterer: clusterer,
       LatLng: kakao.maps.LatLng,
       LatLngBounds: kakao.maps.LatLngBounds
     };
@@ -642,16 +759,15 @@
     var shown = 0;
     var only = null;
     var noGeoVisible = 0;
+    var shownMarkers = [];
 
     Object.keys(mapApi.markers).forEach(function (id) {
       var rec = mapApi.markers[id];
       if (visible[id]) {
-        rec.marker.setMap(map);
+        shownMarkers.push(rec.marker);
         bounds.extend(rec.marker.getPosition());
         shown += 1;
         only = rec.place;
-      } else {
-        rec.marker.setMap(null);
       }
     });
     places.forEach(function (p) {
@@ -661,6 +777,21 @@
     if (mapApi.currentId && !visible[mapApi.currentId]) {
       info.close();
       mapApi.currentId = null;
+    }
+
+    if (mapApi.clusterer) {
+      /* M25: 필터된 마커만 다시 넣는다 — clear() → addMarkers() 순서라 숨긴 곳이 합계에 섞이지 않는다 */
+      try { mapApi.clusterer.clear(); } catch (e) { /* noop */ }
+      if (shownMarkers.length) {
+        try { mapApi.clusterer.addMarkers(shownMarkers); } catch (e) { /* noop */ }
+      }
+    } else {
+      /* MarkerClusterer 없는 환경(오프라인·구버전 SDK): 개별 마커로 폴백 */
+      Object.keys(mapApi.markers).forEach(function (id) {
+        var rec = mapApi.markers[id];
+        if (visible[id]) rec.marker.setMap(map);
+        else rec.marker.setMap(null);
+      });
     }
 
     if (shown === 1 && only) {
@@ -1187,18 +1318,21 @@
     quickParkingBtn.addEventListener('click', function () {
       quickParking = !quickParking;
       apply();
+      writeToUrl();
     });
   }
   if (quickSoloBtn) {
     quickSoloBtn.addEventListener('click', function () {
       quickSolo = !quickSolo;
       apply();
+      writeToUrl();
     });
   }
   if (quickLowBtn) {
     quickLowBtn.addEventListener('click', function () {
       excludeLow = !excludeLow;
       apply();
+      writeToUrl();
     });
   }
 
@@ -1208,6 +1342,7 @@
       bookmarkOnly = !bookmarkOnly;
       syncBookmarkUi();
       apply();
+      writeToUrl();
     });
   }
 

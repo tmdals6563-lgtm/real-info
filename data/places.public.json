@@ -1,13 +1,19 @@
 {
-  "generated_at": "2026-12-29T20:15:00+09:00",
-  "updated_at": "2026-12-29T20:15:00+09:00",
+  "generated_at": "2026-12-30T01:30:00+09:00",
+  "updated_at": "2026-12-30T01:30:00+09:00",
   "site": "진짜 정보 — 진짜 맛집",
-  "count": 1269,
+  "count": 1268,
+  "merged_places": [
+    {
+      "from": "sejong-areum-kape-ruteu-ocafe-root-o",
+      "to": "sejong-areum-ruteuo"
+    }
+  ],
   "cities": [
     {
       "id": "sejong",
       "label": "세종",
-      "count": 877
+      "count": 876
     },
     {
       "id": "seoul",
@@ -85,7 +91,7 @@
       "short_name": "아름동",
       "city": "sejong",
       "city_name": "세종",
-      "count": 58,
+      "count": 57,
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/area/sejong-areum/"
     },
     {
@@ -3850,6 +3856,218 @@
       "kakao_place_url": "https://place.map.kakao.com/18241603"
     },
     {
+      "id": "sejong-areum-ruteuo",
+      "city": "sejong",
+      "city_name": "세종",
+      "area_id": "sejong-areum",
+      "area_name": "세종 아름동",
+      "area_short": "아름동",
+      "name": "루트오",
+      "category": "cafe",
+      "category_name": "카페",
+      "subcategory": "카페",
+      "industry": "cafe_brunch",
+      "address_road": "세종특별자치시 바른3길 46",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-areum-ruteuo/",
+      "verified_blogger_count": 28,
+      "verified_post_count": 28,
+      "latest_post_date": "2026-12-29",
+      "latest_post_label": "2026.12.29",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 1개 (조용함)"
+      },
+      "solo_label": "다찌석",
+      "solo_available": true,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "free",
+        "easy",
+        "counter",
+        "solo_avail",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 11,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "무료 주차 가능",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/avelin_love/224476205504",
+              "blog_name": "달빛냥이의 별별 기록",
+              "post_id": "ev_fa3f64c54dbe",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차 : 매장 앞 주차장 이용 가능",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/youmi3232/224453844748",
+              "blog_name": "윰블리 일상 이야기",
+              "post_id": "ev_7174789eb763",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "편의: 무료 주차, 유아의자, 남/녀 화장실 구분, 단체 이용·포장 가능",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/ddaeng66/224535559938",
+              "blog_name": "힐스테이트가장최고공인중개사",
+              "post_id": "ev_e0a42a467420",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차: 매장 앞 전용 야외 주차장 무료 이용",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/jinoya_/224490116214",
+              "blog_name": "CAMP.EAT.DAILY.REVIEW.",
+              "post_id": "ev_1cca9cac33cd",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.difficulty",
+          "label": "주차 쉬움",
+          "value": "easy",
+          "agree": 6,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "차를 가지고 가는 입장에서 제일 반가웠던 건 매장 바로 앞에 전용 야외 주차장이 넓게 마련되어 있다는 점이었어요.",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/jinoya_/224490116214",
+              "blog_name": "CAMP.EAT.DAILY.REVIEW.",
+              "post_id": "ev_1cca9cac33cd",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차 편한 대형카페 찾으시는 분들 강추입니다!",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/ojh9472/224459807778",
+              "blog_name": "정데이 밈볼로그",
+              "post_id": "ev_94938d48fb2e",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "solo.quiet",
+          "title": "조용함",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": true,
+              "label": "조용",
+              "count": 7,
+              "quotes": [
+                {
+                  "quote": "좌석도 다양하고 조용한 분위기여서 카공하기에도 좋아 보입니다.",
+                  "post_month": "2026.11",
+                  "source_url": "https://blog.naver.com/third_run/224492161732",
+                  "blog_name": "약간은 다르지만, 소소한.",
+                  "post_id": "ev_344d042771fb",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": false,
+              "label": "조용하지 않음",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "너무 시끄러운 분위기가 아니라",
+                  "post_month": "2026.05",
+                  "source_url": "https://blog.naver.com/eziziland/224281624317",
+                  "blog_name": "블루로드 지지랜드",
+                  "post_id": "ev_b5f3de01e2b4",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "무료 주차 가능",
+        "post_month": "2026.11",
+        "source_url": "https://blog.naver.com/avelin_love/224476205504",
+        "blog_name": "달빛냥이의 별별 기록"
+      },
+      "facts": {
+        "hours": {
+          "value": "화~금 09:30~22:00 / 토~일 10:30~22:00",
+          "quote": "영업시간: 화~금 09:30~22:00 / 토·일 10:30~22:00 (라스트오더 21:00)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/ddaeng66/224535559938",
+          "blog_name": "힐스테이트가장최고공인중개사"
+        },
+        "break_time": {
+          "value": "15:00~16:00",
+          "quote": "평일 10:00 ~ 19:00 (브레이크타임 15:00~16:00)",
+          "post_month": "2025.11",
+          "source_url": "https://blog.naver.com/hithisislove/224067130586",
+          "blog_name": "Hi, This is Love"
+        },
+        "closed_days": {
+          "value": "월요일",
+          "quote": "매주 월요일 정기휴무 (공휴일 월요일은 정상영업)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/ddaeng66/224535559938",
+          "blog_name": "힐스테이트가장최고공인중개사"
+        },
+        "parking_spec": {
+          "value": "무료 주차",
+          "quote": "편의: 무료 주차, 유아의자, 남/녀 화장실 구분, 단체 이용·포장 가능",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/ddaeng66/224535559938",
+          "blog_name": "힐스테이트가장최고공인중개사"
+        },
+        "counter_seat": {
+          "value": "yes",
+          "quote": "2층 중앙에 깔끔하게 자리한 바 테이블.",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/ddaeng66/224535559938",
+          "blog_name": "힐스테이트가장최고공인중개사"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "1층 화장실",
+          "quote": "1층 여자화장실 / 2층 남자화장실 / 3층 루프탑(여자화장실)으로",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/ddaeng66/224535559938",
+          "blog_name": "힐스테이트가장최고공인중개사"
+        }
+      },
+      "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 36.5203738399836,
+      "lng": 127.25256870197,
+      "kakao_place_url": "https://place.map.kakao.com/1495204381"
+    },
+    {
       "id": "seoul-euljiro-maekpai",
       "city": "seoul",
       "city_name": "서울",
@@ -6247,218 +6465,6 @@
       "lat": 37.5710330669435,
       "lng": 126.980465604463,
       "kakao_place_url": "https://place.map.kakao.com/190534652"
-    },
-    {
-      "id": "sejong-areum-ruteuo",
-      "city": "sejong",
-      "city_name": "세종",
-      "area_id": "sejong-areum",
-      "area_name": "세종 아름동",
-      "area_short": "아름동",
-      "name": "루트오",
-      "category": "cafe",
-      "category_name": "카페",
-      "subcategory": "카페",
-      "industry": "cafe_brunch",
-      "address_road": "세종특별자치시 바른3길 46",
-      "address_detail": "",
-      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-areum-ruteuo/",
-      "verified_blogger_count": 27,
-      "verified_post_count": 27,
-      "latest_post_date": "2026-12-29",
-      "latest_post_label": "2026.12.29",
-      "confidence": {
-        "key": "mixed",
-        "label": "엇갈림",
-        "reason": "후기 엇갈림 1개 (조용함)"
-      },
-      "solo_label": "다찌석",
-      "solo_available": true,
-      "parking_available": true,
-      "filters": [
-        "self",
-        "free",
-        "easy",
-        "counter",
-        "solo_avail",
-        "parking_ok"
-      ],
-      "tags": [
-        {
-          "code": "parking.type",
-          "label": "자주식",
-          "value": "self",
-          "agree": 11,
-          "state": "confirmed",
-          "quotes": [
-            {
-              "quote": "무료 주차 가능",
-              "post_month": "2026.11",
-              "source_url": "https://blog.naver.com/avelin_love/224476205504",
-              "blog_name": "달빛냥이의 별별 기록",
-              "post_id": "ev_fa3f64c54dbe",
-              "confidence": 0.85
-            },
-            {
-              "quote": "주차 : 매장 앞 주차장 이용 가능",
-              "post_month": "2026.10",
-              "source_url": "https://blog.naver.com/youmi3232/224453844748",
-              "blog_name": "윰블리 일상 이야기",
-              "post_id": "ev_7174789eb763",
-              "confidence": 0.85
-            }
-          ]
-        },
-        {
-          "code": "parking.free",
-          "label": "무료주차",
-          "value": true,
-          "agree": 4,
-          "state": "confirmed",
-          "quotes": [
-            {
-              "quote": "편의: 무료 주차, 유아의자, 남/녀 화장실 구분, 단체 이용·포장 가능",
-              "post_month": "2026.12",
-              "source_url": "https://blog.naver.com/ddaeng66/224535559938",
-              "blog_name": "힐스테이트가장최고공인중개사",
-              "post_id": "ev_e0a42a467420",
-              "confidence": 0.85
-            },
-            {
-              "quote": "주차: 매장 앞 전용 야외 주차장 무료 이용",
-              "post_month": "2026.11",
-              "source_url": "https://blog.naver.com/jinoya_/224490116214",
-              "blog_name": "CAMP.EAT.DAILY.REVIEW.",
-              "post_id": "ev_1cca9cac33cd",
-              "confidence": 0.85
-            }
-          ]
-        },
-        {
-          "code": "parking.difficulty",
-          "label": "주차 쉬움",
-          "value": "easy",
-          "agree": 6,
-          "state": "confirmed",
-          "quotes": [
-            {
-              "quote": "차를 가지고 가는 입장에서 제일 반가웠던 건 매장 바로 앞에 전용 야외 주차장이 넓게 마련되어 있다는 점이었어요.",
-              "post_month": "2026.11",
-              "source_url": "https://blog.naver.com/jinoya_/224490116214",
-              "blog_name": "CAMP.EAT.DAILY.REVIEW.",
-              "post_id": "ev_1cca9cac33cd",
-              "confidence": 0.85
-            },
-            {
-              "quote": "주차 편한 대형카페 찾으시는 분들 강추입니다!",
-              "post_month": "2026.10",
-              "source_url": "https://blog.naver.com/ojh9472/224459807778",
-              "blog_name": "정데이 밈볼로그",
-              "post_id": "ev_94938d48fb2e",
-              "confidence": 0.85
-            }
-          ]
-        }
-      ],
-      "disputed": [
-        {
-          "code": "solo.quiet",
-          "title": "조용함",
-          "state": "disputed",
-          "sides": [
-            {
-              "value": true,
-              "label": "조용",
-              "count": 7,
-              "quotes": [
-                {
-                  "quote": "좌석도 다양하고 조용한 분위기여서 카공하기에도 좋아 보입니다.",
-                  "post_month": "2026.11",
-                  "source_url": "https://blog.naver.com/third_run/224492161732",
-                  "blog_name": "약간은 다르지만, 소소한.",
-                  "post_id": "ev_344d042771fb",
-                  "confidence": 0.85
-                }
-              ]
-            },
-            {
-              "value": false,
-              "label": "조용하지 않음",
-              "count": 1,
-              "quotes": [
-                {
-                  "quote": "너무 시끄러운 분위기가 아니라",
-                  "post_month": "2026.05",
-                  "source_url": "https://blog.naver.com/eziziland/224281624317",
-                  "blog_name": "블루로드 지지랜드",
-                  "post_id": "ev_b5f3de01e2b4",
-                  "confidence": 0.85
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "lead_quote": {
-        "quote": "무료 주차 가능",
-        "post_month": "2026.11",
-        "source_url": "https://blog.naver.com/avelin_love/224476205504",
-        "blog_name": "달빛냥이의 별별 기록"
-      },
-      "facts": {
-        "hours": {
-          "value": "화~금 09:30~22:00 / 토~일 10:30~22:00",
-          "quote": "영업시간: 화~금 09:30~22:00 / 토·일 10:30~22:00 (라스트오더 21:00)",
-          "post_month": "2026.12",
-          "source_url": "https://blog.naver.com/ddaeng66/224535559938",
-          "blog_name": "힐스테이트가장최고공인중개사"
-        },
-        "break_time": {
-          "value": "15:00~16:00",
-          "quote": "평일 10:00 ~ 19:00 (브레이크타임 15:00~16:00)",
-          "post_month": "2025.11",
-          "source_url": "https://blog.naver.com/hithisislove/224067130586",
-          "blog_name": "Hi, This is Love"
-        },
-        "closed_days": {
-          "value": "월요일",
-          "quote": "매주 월요일 정기휴무 (공휴일 월요일은 정상영업)",
-          "post_month": "2026.12",
-          "source_url": "https://blog.naver.com/ddaeng66/224535559938",
-          "blog_name": "힐스테이트가장최고공인중개사"
-        },
-        "parking_spec": {
-          "value": "무료 주차",
-          "quote": "편의: 무료 주차, 유아의자, 남/녀 화장실 구분, 단체 이용·포장 가능",
-          "post_month": "2026.12",
-          "source_url": "https://blog.naver.com/ddaeng66/224535559938",
-          "blog_name": "힐스테이트가장최고공인중개사"
-        },
-        "counter_seat": {
-          "value": "yes",
-          "quote": "2층 중앙에 깔끔하게 자리한 바 테이블.",
-          "post_month": "2026.12",
-          "source_url": "https://blog.naver.com/ddaeng66/224535559938",
-          "blog_name": "힐스테이트가장최고공인중개사"
-        },
-        "solo_seat": {
-          "value": "unknown"
-        },
-        "restroom": {
-          "value": "1층 화장실",
-          "quote": "1층 여자화장실 / 2층 남자화장실 / 3층 루프탑(여자화장실)으로",
-          "post_month": "2026.12",
-          "source_url": "https://blog.naver.com/ddaeng66/224535559938",
-          "blog_name": "힐스테이트가장최고공인중개사"
-        }
-      },
-      "parking_summary": "자주식 · 쉬움 · 무료",
-      "youtube": null,
-      "gov_spend": null,
-      "latest_fact_month": "2026.12",
-      "lat": 36.5203738399836,
-      "lng": 127.25256870197,
-      "kakao_place_url": "https://place.map.kakao.com/1495204381"
     },
     {
       "id": "seoul-gwanghwamun-risareukeopi",
@@ -13075,148 +13081,6 @@
       "lat": 36.51734784431281,
       "lng": 127.2362590131575,
       "kakao_place_url": "https://place.map.kakao.com/1318717948"
-    },
-    {
-      "id": "sejong-areum-kape-ruteu-ocafe-root-o",
-      "city": "sejong",
-      "city_name": "세종",
-      "area_id": "sejong-areum",
-      "area_name": "세종 아름동",
-      "area_short": "아름동",
-      "name": "카페 루트 오Cafe Root O",
-      "category": "cafe",
-      "category_name": "카페",
-      "subcategory": "카페",
-      "industry": "cafe_brunch",
-      "address_road": "세종특별자치시 바른3길 46",
-      "address_detail": "",
-      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-areum-kape-ruteu-ocafe-root-o/",
-      "verified_blogger_count": 3,
-      "verified_post_count": 3,
-      "latest_post_date": "2026-12-29",
-      "latest_post_label": "2026.12.29",
-      "confidence": {
-        "key": "confirmed",
-        "label": "확인됨",
-        "reason": "서로 다른 내돈내산 후기 2건 이상 · 엇갈림 없음 · 최근 확인 6개월 이내"
-      },
-      "solo_label": "다찌석",
-      "solo_available": true,
-      "parking_available": true,
-      "filters": [
-        "free",
-        "counter",
-        "quiet",
-        "solo_avail",
-        "parking_ok"
-      ],
-      "tags": [
-        {
-          "code": "parking.free",
-          "label": "무료주차",
-          "value": true,
-          "agree": 2,
-          "state": "confirmed",
-          "quotes": [
-            {
-              "quote": "편의: 무료 주차, 유아의자, 남/녀 화장실 구분, 단체 이용·포장 가능",
-              "post_month": "2026.12",
-              "source_url": "https://blog.naver.com/ddaeng66/224535559938",
-              "blog_name": "힐스테이트가장최고공인중개사",
-              "post_id": "ev_942161bd30de",
-              "confidence": 0.85
-            },
-            {
-              "quote": "주차: 매장 앞 전용 야외 주차장 무료 이용",
-              "post_month": "2026.11",
-              "source_url": "https://blog.naver.com/jinoya_/224490116214",
-              "blog_name": "CAMP.EAT.DAILY.REVIEW.",
-              "post_id": "ev_f5b526949d66",
-              "confidence": 0.85
-            }
-          ]
-        },
-        {
-          "code": "solo.quiet",
-          "label": "조용",
-          "value": true,
-          "agree": 2,
-          "state": "confirmed",
-          "quotes": [
-            {
-              "quote": "계단을 따라 2층으로 올라가면 1층이 한눈에 내려다보이고, 통창 너머로 바깥 산과 조용한 주택단지 풍경이 시원하게 펼쳐집니다.",
-              "post_month": "2026.11",
-              "source_url": "https://blog.naver.com/jinoya_/224490116214",
-              "blog_name": "CAMP.EAT.DAILY.REVIEW.",
-              "post_id": "ev_f5b526949d66",
-              "confidence": 0.85
-            },
-            {
-              "quote": "조용한데 분위기 좋은 카페 없을까?”",
-              "post_month": "2026.01",
-              "source_url": "https://blog.naver.com/honghee_marketing/224156858798",
-              "blog_name": "주식회사 홍희마케팅",
-              "post_id": "ev_4cb20b26408f",
-              "confidence": 0.85
-            }
-          ]
-        }
-      ],
-      "disputed": [],
-      "lead_quote": {
-        "quote": "편의: 무료 주차, 유아의자, 남/녀 화장실 구분, 단체 이용·포장 가능",
-        "post_month": "2026.12",
-        "source_url": "https://blog.naver.com/ddaeng66/224535559938",
-        "blog_name": "힐스테이트가장최고공인중개사"
-      },
-      "facts": {
-        "hours": {
-          "value": "화~금 09:30~22:00 / 토~일 10:30~22:00",
-          "quote": "영업시간: 화~금 09:30~22:00 / 토·일 10:30~22:00 (라스트오더 21:00)",
-          "post_month": "2026.12",
-          "source_url": "https://blog.naver.com/ddaeng66/224535559938",
-          "blog_name": "힐스테이트가장최고공인중개사"
-        },
-        "break_time": null,
-        "closed_days": {
-          "value": "월요일",
-          "quote": "매주 월요일 정기휴무 (공휴일 월요일은 정상영업)",
-          "post_month": "2026.12",
-          "source_url": "https://blog.naver.com/ddaeng66/224535559938",
-          "blog_name": "힐스테이트가장최고공인중개사"
-        },
-        "parking_spec": {
-          "value": "무료 주차",
-          "quote": "편의: 무료 주차, 유아의자, 남/녀 화장실 구분, 단체 이용·포장 가능",
-          "post_month": "2026.12",
-          "source_url": "https://blog.naver.com/ddaeng66/224535559938",
-          "blog_name": "힐스테이트가장최고공인중개사"
-        },
-        "counter_seat": {
-          "value": "yes",
-          "quote": "2층 중앙에 깔끔하게 자리한 바 테이블.",
-          "post_month": "2026.12",
-          "source_url": "https://blog.naver.com/ddaeng66/224535559938",
-          "blog_name": "힐스테이트가장최고공인중개사"
-        },
-        "solo_seat": {
-          "value": "unknown"
-        },
-        "restroom": {
-          "value": "1층 화장실",
-          "quote": "1층 여자화장실 / 2층 남자화장실 / 3층 루프탑(여자화장실)으로",
-          "post_month": "2026.12",
-          "source_url": "https://blog.naver.com/ddaeng66/224535559938",
-          "blog_name": "힐스테이트가장최고공인중개사"
-        }
-      },
-      "parking_summary": "무료",
-      "youtube": null,
-      "gov_spend": null,
-      "latest_fact_month": "2026.12",
-      "lat": 36.5203774398412,
-      "lng": 127.252570946614,
-      "kakao_place_url": "https://place.map.kakao.com/2046310392"
     },
     {
       "id": "seoul-jongno-gwangyangmyeonok",

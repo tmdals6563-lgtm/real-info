@@ -1,6 +1,7 @@
-/* real-info · 홈 가게명 즉시 검색 (M16)
-   - 공개 장소 목록(home-search-data)에서 가게 이름 부분일치로 바로 찾는다.
+/* real-info · 홈 가게명 즉시 검색 (M16 · M25 동네·도시명 매칭 + Enter)
+   - 공개 장소 목록(home-search-data)에서 상호·동네(area_name·area_short)·도시명(city_name) 부분일치로 바로 찾는다.
    - 결과가 없으면 "검색 결과가 없어요" + 맛집·카페 목록 버튼을 보여 준다.
+   - Enter 키: 첫 결과가 있으면 그 곳으로, 없으면 /matjip/?q= 목록 검색으로 이동한다.
    - 모든 텍스트는 textContent 로만 렌더링한다. */
 (function () {
   'use strict';
@@ -32,9 +33,25 @@
     while (el.firstChild) el.removeChild(el.firstChild);
   }
 
+  function matchesPlace(p, nq) {
+    if (!p) return false;
+    var fields = [p.name, p.area_name, p.area_short, p.city_name];
+    for (var i = 0; i < fields.length; i++) {
+      if (norm(fields[i]).indexOf(nq) !== -1) return true;
+    }
+    return false;
+  }
+
+  function placeHref(p) {
+    return base + (p.url || ('/matjip/place/' + p.id + '/'));
+  }
+
+  var lastMatches = [];
+
   function render() {
     var q = (input.value || '').trim();
     clearChildren(resultsEl);
+    lastMatches = [];
     if (!q) {
       resultsEl.hidden = true;
       emptyEl.hidden = true;
@@ -45,8 +62,9 @@
     if (clearBtn) clearBtn.hidden = false;
     var nq = norm(q);
     var matches = places.filter(function (p) {
-      return norm(p && p.name).indexOf(nq) !== -1;
+      return matchesPlace(p, nq);
     });
+    lastMatches = matches;
     if (!matches.length) {
       resultsEl.hidden = true;
       emptyEl.hidden = false;
@@ -65,7 +83,7 @@
       var li = document.createElement('li');
       var a = document.createElement('a');
       a.className = 'home-search-item';
-      a.href = base + (p.url || ('/matjip/place/' + p.id + '/'));
+      a.href = placeHref(p);
       var name = document.createElement('span');
       name.className = 'home-search-name';
       name.textContent = p.name || '';
@@ -80,11 +98,24 @@
     resultsEl.hidden = false;
   }
 
+  function goOnEnter() {
+    var q = (input.value || '').trim();
+    if (!q) return;
+    if (lastMatches.length) {
+      window.location.href = placeHref(lastMatches[0]);
+      return;
+    }
+    window.location.href = base + '/matjip/?q=' + encodeURIComponent(q);
+  }
+
   input.addEventListener('input', render);
   input.addEventListener('keydown', function (ev) {
     if (ev.key === 'Escape' && input.value) {
       input.value = '';
       render();
+    } else if (ev.key === 'Enter') {
+      if (ev.preventDefault) ev.preventDefault();
+      goOnEnter();
     }
   });
   if (clearBtn) {
