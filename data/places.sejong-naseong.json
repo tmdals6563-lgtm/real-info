@@ -2656,7 +2656,7 @@
         },
         "break_time": null,
         "closed_days": {
-          "value": "토요일",
+          "value": "일요일",
           "quote": "영업시간 및 휴무일 : 평일 11:00~19:00 / 토요일 11:00~17:00 / 매주 일요일 휴무",
           "post_month": "2026.06",
           "source_url": "https://blog.naver.com/dheksdk0/224316283037",
@@ -11408,7 +11408,7 @@
         },
         "break_time": null,
         "closed_days": {
-          "value": "연중무휴",
+          "value": "명절 당일 휴무",
           "quote": "라스트오더 19:40 / 명절 당일 외 연중무휴",
           "post_month": "2026.05",
           "source_url": "https://blog.naver.com/see7833/224290654657",
@@ -18128,7 +18128,7 @@
           "blog_name": "이슈와 공간을 담아냅니다."
         },
         "closed_days": {
-          "value": "금요일",
+          "value": "토요일, 일요일",
           "quote": "월~금요일) 11:00~21:30 / 토, 일 휴무",
           "post_month": "2026.05",
           "source_url": "https://blog.naver.com/world_news_001/224299412510",
@@ -18263,11 +18263,11 @@
           "blog_name": "초롱나무 트리저장소"
         },
         "closed_days": {
-          "value": "매주 월요일",
-          "quote": "정기휴무 : 매주 월요일",
-          "post_month": "2025.12",
-          "source_url": "https://blog.naver.com/rladmsgl417/224128199234",
-          "blog_name": "초롱나무 트리저장소"
+          "value": "토요일, 일요일",
+          "quote": "영업시간: 월화수목금 08:00~18:30 (토일 휴무)",
+          "post_month": "2026.02",
+          "source_url": "https://blog.naver.com/magumeogeosu/224192623724",
+          "blog_name": "NE_A world♪"
         },
         "parking_spec": {
           "value": "건물 지하주차장 · 주차 등록 필요",
@@ -19168,7 +19168,7 @@
         },
         "break_time": null,
         "closed_days": {
-          "value": "수요일",
+          "value": "월·화·수요일",
           "quote": "월·화·수요일은 정기휴무이고",
           "post_month": "2026.09",
           "source_url": "https://blog.naver.com/mini_0726/224422615588",
@@ -19777,7 +19777,7 @@
           "blog_name": "초롱나무 트리저장소"
         },
         "closed_days": {
-          "value": "토요일",
+          "value": "매주 월요일",
           "quote": "화~금 10:30~19:00 / 토 11:00~20:00 / 일 11:00~19:00 / 매주 월요일 휴무 (구글 지도엔 토요일도 10:30 오픈으로 나오지만, 네이버 플레이스 기준 토요일은 11:00",
           "post_month": "2026.12",
           "source_url": "https://blog.naver.com/yurihanenglish/224509750358",
@@ -20349,7 +20349,7 @@
         },
         "break_time": null,
         "closed_days": {
-          "value": "일요일",
+          "value": "월요일, 일요일",
           "quote": "영업시간ㅣ매일 10:00 ~ 17:30, 매주 월, 일요일 휴무",
           "post_month": "2026.05",
           "source_url": "https://blog.naver.com/pairi22_/224283894926",
@@ -21131,7 +21131,7 @@
         },
         "break_time": null,
         "closed_days": {
-          "value": "셋째주 일요일",
+          "value": "매월 1·3째주 일요일",
           "quote": "정기휴무:매월 첫째주,셋째주 일요일 격주 휴무",
           "post_month": "2026.05",
           "source_url": "https://blog.naver.com/jarajaja/224276915041",

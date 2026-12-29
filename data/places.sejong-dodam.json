@@ -942,7 +942,7 @@
         "hours": null,
         "break_time": null,
         "closed_days": {
-          "value": "화요일",
+          "value": "매월 2째주 화요일",
           "quote": "매월 두번째 화요일은 정기휴무!!",
           "post_month": "2026.08",
           "source_url": "https://blog.naver.com/5neul_haruu/224378328648",
