@@ -1,0 +1,4261 @@
+{
+  "area": {
+    "id": "sejong-saerom",
+    "name": "세종 새롬동",
+    "short_name": "새롬동",
+    "city": "세종특별자치시"
+  },
+  "updated_at": "2026-12-29T17:35:00+09:00",
+  "count": 22,
+  "places": [
+    {
+      "id": "sejong-saerom-matchandeulwangsogeumgui",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "맛찬들왕소금구이 세종새롬점",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "고깃집",
+      "industry": "meat",
+      "address_road": "세종특별자치시 새롬중앙로 64",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-matchandeulwangsogeumgui/",
+      "verified_blogger_count": 24,
+      "verified_post_count": 24,
+      "latest_post_date": "2026-12-28",
+      "latest_post_label": "2026.12.28",
+      "confidence": {
+        "key": "confirmed",
+        "label": "확인됨",
+        "reason": "서로 다른 내돈내산 후기 2건 이상 · 엇갈림 없음 · 최근 확인 6개월 이내"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "free",
+        "easy",
+        "no_break",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 16,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "매장 건물 지하주차장에",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/jtcouple16/224529423230",
+              "blog_name": "너와 함께라면 매일이 여행❤️",
+              "post_id": "ev_8e4c5c3d4494",
+              "confidence": 0.85
+            },
+            {
+              "quote": "지하 주차장에 2시간 무료 주차가 가능해서 차 가지고 가기 편했어요",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/768977/224527419146",
+              "blog_name": "취미부자의 라이프 아틀리에",
+              "post_id": "ev_a255a7bdd549",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free_minutes",
+          "label": "2시간 무료",
+          "value": 120,
+          "agree": 7,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "2시간 무료 주차가 가능해요.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/jtcouple16/224529423230",
+              "blog_name": "너와 함께라면 매일이 여행❤️",
+              "post_id": "ev_8e4c5c3d4494",
+              "confidence": 0.85
+            },
+            {
+              "quote": "지하 주차장에 2시간 무료 주차가 가능해서 차 가지고 가기 편했어요",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/768977/224527419146",
+              "blog_name": "취미부자의 라이프 아틀리에",
+              "post_id": "ev_a255a7bdd549",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 10,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "2시간 무료 주차가 가능해요.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/jtcouple16/224529423230",
+              "blog_name": "너와 함께라면 매일이 여행❤️",
+              "post_id": "ev_8e4c5c3d4494",
+              "confidence": 0.85
+            },
+            {
+              "quote": "지하 주차장에 2시간 무료 주차가 가능해서 차 가지고 가기 편했어요",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/768977/224527419146",
+              "blog_name": "취미부자의 라이프 아틀리에",
+              "post_id": "ev_a255a7bdd549",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.difficulty",
+          "label": "주차 쉬움",
+          "value": "easy",
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "세종에서 주차 편하고 직접 구워주는 고기집 찾으시는 분이나, 회식장소로 세종새롬동맛집 찾으시는 분들에게 잘 맞을 것 같아요🩵",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/768977/224527419146",
+              "blog_name": "취미부자의 라이프 아틀리에",
+              "post_id": "ev_a255a7bdd549",
+              "confidence": 0.85
+            },
+            {
+              "quote": "입출구가 넓고 주차 자리도 여유가 좀 있었음",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/heliot7/224470896055",
+              "blog_name": "| 오늘의 발견",
+              "post_id": "ev_143c92a607d8",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "매장 건물 지하주차장에",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/jtcouple16/224529423230",
+        "blog_name": "너와 함께라면 매일이 여행❤️"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 11:30~22:30",
+          "quote": "영업시간 : 매일 11:30 - 22:30(라스트오더 22시)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/768977/224527419146",
+          "blog_name": "취미부자의 라이프 아틀리에"
+        },
+        "break_time": {
+          "value": "없음",
+          "quote": "브레이크 타임 없음",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/768977/224527419146",
+          "blog_name": "취미부자의 라이프 아틀리에"
+        },
+        "closed_days": {
+          "value": "연중무휴",
+          "quote": "영업시간: 매일 11:30 ~ 22:30 (라스트오더 22:00 / 연중무휴, 추석·설날 연휴 정상 영업)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/foodlista/224524194502",
+          "blog_name": "푸드리스타"
+        },
+        "parking_spec": {
+          "value": "2시간 무료 주차 가능",
+          "quote": "2시간 무료 주차가 가능해요.",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/jtcouple16/224529423230",
+          "blog_name": "너와 함께라면 매일이 여행❤️"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "예약 및 편의시설: 네이버 예약 가능(3~75명), 단체 이용 가능, 유아의자, 남/녀 화장실 구분, 무선 인터넷",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/foodlista/224524194502",
+          "blog_name": "푸드리스타"
+        }
+      },
+      "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 36.486527773091865,
+      "lng": 127.25108835816913,
+      "kakao_place_url": "https://place.map.kakao.com/629325708"
+    },
+    {
+      "id": "sejong-saerom-atbingsu",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "앗빙수",
+      "category": "cafe",
+      "category_name": "카페",
+      "subcategory": "디저트카페",
+      "industry": "cafe_brunch",
+      "address_road": "세종특별자치시 새롬중앙로 55",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-atbingsu/",
+      "verified_blogger_count": 26,
+      "verified_post_count": 27,
+      "latest_post_date": "2026-12-25",
+      "latest_post_label": "2026.12.25",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 1개 (무료 주차 시간)"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "free",
+        "no_break",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 17,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "지하주차장 90분 이용 등록 가능",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/rafiuta/224530189847",
+              "blog_name": "천공의성",
+              "post_id": "ev_dd11ab5104c0",
+              "confidence": 0.85
+            },
+            {
+              "quote": "지하주차장은 같이 연결되어 있어서 걱정 안해도 됩니다.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/jasjas33/224526260014",
+              "blog_name": "내가 좋아하는 모든 것",
+              "post_id": "ev_8e0a6f21d3f4",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 9,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "에스월드빌딩&행운빌딩 지하주차장 무료주차",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/jasjas33/224526260014",
+              "blog_name": "내가 좋아하는 모든 것",
+              "post_id": "ev_8e0a6f21d3f4",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주문용 키오스크 옆에는 네이버 리뷰 이벤트와 주차 1시간 30분 무료 등록 안내가 가지런히 놓여 있어요.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/mzmz99999/224512859683",
+              "blog_name": "온김에이웃",
+              "post_id": "ev_4ca4f29c52c0",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.free_minutes",
+          "title": "무료 주차 시간",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": 90,
+              "label": "90분 무료",
+              "count": 6,
+              "quotes": [
+                {
+                  "quote": "주문용 키오스크 옆에는 네이버 리뷰 이벤트와 주차 1시간 30분 무료 등록 안내가 가지런히 놓여 있어요.",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/mzmz99999/224512859683",
+                  "blog_name": "온김에이웃",
+                  "post_id": "ev_4ca4f29c52c0",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": 60,
+              "label": "1시간 무료",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "만차면 새롬동주민센터 1시간 무료주차 가능하세요",
+                  "post_month": "2026.08",
+                  "source_url": "https://blog.naver.com/jshsea/224370405412",
+                  "blog_name": "레몬소다",
+                  "post_id": "ev_3df85257b13e",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "지하주차장 90분 이용 등록 가능",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/rafiuta/224530189847",
+        "blog_name": "천공의성"
+      },
+      "facts": {
+        "hours": {
+          "value": "월~목·일 11:30~21:00 / 금~토 11:30~22:00",
+          "quote": "영업시간: 11:30 ~ 21:00, 금·토요일 11:30 ~ 22:00 (수요일 정기 휴무)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/mzmz99999/224512859683",
+          "blog_name": "온김에이웃"
+        },
+        "break_time": {
+          "value": "없음",
+          "quote": "브레이크타임 : 없음",
+          "post_month": "2026.05",
+          "source_url": "https://blog.naver.com/rladmsgl417/224297571212",
+          "blog_name": "초롱나무 트리저장소"
+        },
+        "closed_days": {
+          "value": "매주 수요일",
+          "quote": "매주 수요일 정기휴무",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/rafiuta/224530189847",
+          "blog_name": "천공의성"
+        },
+        "parking_spec": {
+          "value": "지하주차장 · 주차 등록 필요",
+          "quote": "지하주차장 90분 이용 등록 가능",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/rafiuta/224530189847",
+          "blog_name": "천공의성"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "포장, 배달, 무선 인터넷, 남/녀 화장실 구분, 주차가능",
+          "post_month": "2025.12",
+          "source_url": "https://blog.naver.com/sjsj8318-/224108352936",
+          "blog_name": "The갓지니"
+        }
+      },
+      "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 36.4857111427676,
+      "lng": 127.25031681669212,
+      "kakao_place_url": "https://place.map.kakao.com/717669922"
+    },
+    {
+      "id": "sejong-saerom-pikbeikeu",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "픽베이크 세종점",
+      "category": "cafe",
+      "category_name": "카페",
+      "subcategory": "디저트카페",
+      "industry": "cafe_brunch",
+      "address_road": "세종특별자치시 새롬중앙로 41",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-pikbeikeu/",
+      "verified_blogger_count": 24,
+      "verified_post_count": 24,
+      "latest_post_date": "2026-12-22",
+      "latest_post_label": "2026.12.22",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 1개 (주차 유형)"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "free",
+        "easy",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.free_minutes",
+          "label": "1시간 무료",
+          "value": 60,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "무지개타워 주차 1시간 지원",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/chaek_in/224521869888",
+              "blog_name": "채크인",
+              "post_id": "ev_36506cb02717",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차 1시간 무료",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/footage_folder/224500534621",
+              "blog_name": "히시의 서랍 ⸜ෆ⸝",
+              "post_id": "ev_618e2c950a55",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 6,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "매장 내 무료 주차 등록 가능",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/garden_for_wellness/224502592143",
+              "blog_name": "자본마마",
+              "post_id": "ev_b8d75c401cd1",
+              "confidence": 0.85
+            },
+            {
+              "quote": "가게 한쪽에 셀프로 무료주차 등록할 수 있는 기계도 같이 있으니까 나가시기 전에",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/lightsstar/224501896431",
+              "blog_name": "다람이와앤디의 생활꿀팁",
+              "post_id": "ev_bfcbba881d2c",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.difficulty",
+          "label": "주차 쉬움",
+          "value": "easy",
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "무료주차등록도 가능해서 차를 끌고 가도 주차 걱정 없이 편하게 들를 수 있을 것 같다.",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/littleinsights/224496059314",
+              "blog_name": "Daily Insight",
+              "post_id": "ev_c5f252b0efbc",
+              "confidence": 0.85
+            },
+            {
+              "quote": "농협 하나로 건물 1층에 위치해 있어서 찾기도 쉽고, 무엇보다 주차가 편리해서 방문하기 좋더라고요.",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/heeyun0414/224495836924",
+              "blog_name": "초록이와 함께 자라는 우리 집 이야기",
+              "post_id": "ev_4f878379a9d5",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 6,
+              "quotes": [
+                {
+                  "quote": "건물 주차장 이용 가능",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/garden_for_wellness/224502592143",
+                  "blog_name": "자본마마",
+                  "post_id": "ev_b8d75c401cd1",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "mechanical",
+              "label": "기계식",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "주차정보 : 새롬동 농협 하나로마트 건물 주차타워에 주차 가능 (주차공간 넉넉함)",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/hilike88/224524104021",
+                  "blog_name": "여기저기욧LOG",
+                  "post_id": "ev_27f7436bce9c",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "무지개타워 주차 1시간 지원",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/chaek_in/224521869888",
+        "blog_name": "채크인"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 09:00~20:00",
+          "quote": "영업시간 : 매일 09:00 ~ 20:00",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/mykej1119/224507783976",
+          "blog_name": "Joovely❣️"
+        },
+        "break_time": null,
+        "closed_days": {
+          "value": "없음",
+          "quote": "휴무일 : 없음",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/rudtnfksek/224499521774",
+          "blog_name": "행복한 정이네♡"
+        },
+        "parking_spec": {
+          "value": "1시간 무료",
+          "quote": "주차도 1시간 무료로 지원돼서 편하게 이용할 수 있었답니다.",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/footage_folder/224500534621",
+          "blog_name": "히시의 서랍 ⸜ෆ⸝"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": "쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 36.4845332070327,
+      "lng": 127.25123257602,
+      "kakao_place_url": "https://place.map.kakao.com/172207552"
+    },
+    {
+      "id": "sejong-saerom-gongcha",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "공차 세종새롬점",
+      "category": "cafe",
+      "category_name": "카페",
+      "subcategory": "카페",
+      "industry": "cafe_brunch",
+      "address_road": "세종특별자치시 새롬중앙로 33",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-gongcha/",
+      "verified_blogger_count": 9,
+      "verified_post_count": 9,
+      "latest_post_date": "2026-12-22",
+      "latest_post_label": "2026.12.22",
+      "confidence": {
+        "key": "mostly",
+        "label": "대체로 맞음",
+        "reason": "오래된 객관 정보 재확인 필요 (정기휴무, 화장실)"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "free",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차 : 건물 지하 주차 가능, 매장에서 무료시간 넣어주세요",
+              "post_month": "2026.07",
+              "source_url": "https://blog.naver.com/taime1004/224335534186",
+              "blog_name": "Be all that you can be~!Make a difference~!!",
+              "post_id": "ev_d0af072f1c82",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차 무료 (건물 지하 주차장)",
+              "post_month": "2025.08",
+              "source_url": "https://blog.naver.com/zzaeiru/223976359328",
+              "blog_name": "good vibes only",
+              "post_id": "ev_12a0d7d86a71",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차 : 건물 지하 주차 가능, 매장에서 무료시간 넣어주세요",
+              "post_month": "2026.07",
+              "source_url": "https://blog.naver.com/taime1004/224335534186",
+              "blog_name": "Be all that you can be~!Make a difference~!!",
+              "post_id": "ev_d0af072f1c82",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차 무료 (건물 지하 주차장)",
+              "post_month": "2025.08",
+              "source_url": "https://blog.naver.com/zzaeiru/223976359328",
+              "blog_name": "good vibes only",
+              "post_id": "ev_12a0d7d86a71",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "주차 : 건물 지하 주차 가능, 매장에서 무료시간 넣어주세요",
+        "post_month": "2026.07",
+        "source_url": "https://blog.naver.com/taime1004/224335534186",
+        "blog_name": "Be all that you can be~!Make a difference~!!"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 09:00~20:00",
+          "quote": "영업시간 : 매일 09:00~20:00",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/fullhouse1022/224526514659",
+          "blog_name": "필름처럼 흐르다"
+        },
+        "break_time": {
+          "value": "12:00~13:00",
+          "quote": "휴게시간: 12:00~13:00",
+          "post_month": "2026.08",
+          "source_url": "https://blog.naver.com/ye_dddi/224396542514",
+          "blog_name": "아랍두부의 취향저장소"
+        },
+        "closed_days": {
+          "value": "연중무휴",
+          "quote": "영업시간: 9:00 ~ 20:00(연중무휴)",
+          "post_month": "2026.01",
+          "source_url": "https://blog.naver.com/pmh3519/224153855159",
+          "blog_name": "먕여사 여행육아♡"
+        },
+        "parking_spec": {
+          "value": "건물 지하주차장 · 무료",
+          "quote": "주차 : 건물 지하 주차 가능, 매장에서 무료시간 넣어주세요",
+          "post_month": "2026.07",
+          "source_url": "https://blog.naver.com/taime1004/224335534186",
+          "blog_name": "Be all that you can be~!Make a difference~!!"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "남/녀 화장실 구분",
+          "post_month": "2025.08",
+          "source_url": "https://blog.naver.com/zzaeiru/223976359328",
+          "blog_name": "good vibes only"
+        }
+      },
+      "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 36.48417877000214,
+      "lng": 127.25179387152026,
+      "kakao_place_url": "https://place.map.kakao.com/1266538972"
+    },
+    {
+      "id": "sejong-saerom-donkkaseu1980",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "돈까스1980 세종점",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "돈가스·우동",
+      "industry": "japanese",
+      "address_road": "세종특별자치시 새롬로 26",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-donkkaseu1980/",
+      "verified_blogger_count": 28,
+      "verified_post_count": 29,
+      "latest_post_date": "2026-12-21",
+      "latest_post_label": "2026.12.21",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 1개 (웨이팅)"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "free",
+        "solo_ok",
+        "single_table",
+        "quiet",
+        "no_break",
+        "solo_avail",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 24,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차: 건물 지하주차장 2시간 무료 지원.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/harmony2u/224506402751",
+              "blog_name": "생강생각의 끄적끄적",
+              "post_id": "ev_c4bf49431d07",
+              "confidence": 0.85
+            },
+            {
+              "quote": "상가 지하 주차장 입구로 진입하시면 2시간 무료 주차가 지원됩니다",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/ooeya/224502605021",
+              "blog_name": "행복빵빵 지구여행",
+              "post_id": "ev_d6f83d45ce26",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free_minutes",
+          "label": "2시간 무료",
+          "value": 120,
+          "agree": 16,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차: 건물 지하주차장 2시간 무료 지원.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/harmony2u/224506402751",
+              "blog_name": "생강생각의 끄적끄적",
+              "post_id": "ev_c4bf49431d07",
+              "confidence": 0.85
+            },
+            {
+              "quote": "상가 지하 주차장 입구로 진입하시면 2시간 무료 주차가 지원됩니다",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/ooeya/224502605021",
+              "blog_name": "행복빵빵 지구여행",
+              "post_id": "ev_d6f83d45ce26",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 18,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차: 건물 지하주차장 2시간 무료 지원.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/harmony2u/224506402751",
+              "blog_name": "생강생각의 끄적끄적",
+              "post_id": "ev_c4bf49431d07",
+              "confidence": 0.85
+            },
+            {
+              "quote": "상가 지하 주차장 입구로 진입하시면 2시간 무료 주차가 지원됩니다",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/ooeya/224502605021",
+              "blog_name": "행복빵빵 지구여행",
+              "post_id": "ev_d6f83d45ce26",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 8,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "혼자 방문했거나 둘이서 다채롭게 즐기고 싶다면 [실속] 1980 1인세트(16,900원)가 제격이다.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/harmony2u/224506402751",
+              "blog_name": "생강생각의 끄적끄적",
+              "post_id": "ev_c4bf49431d07",
+              "confidence": 0.85
+            },
+            {
+              "quote": "기본 4~6인 테이블이고 2인좌석도 있어서 혼밥하기 괜찮을 것 같아요!",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/ssoya503/224486275215",
+              "blog_name": "ssoya 쏘야",
+              "post_id": "ev_b9f923f78115",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.quiet",
+          "label": "조용",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "소란스럽지 않은 분위기라 천천히 식사하기 좋았답니다.",
+              "post_month": "2025.12",
+              "source_url": "https://blog.naver.com/bbugihome/224113279506",
+              "blog_name": "bbugi family",
+              "post_id": "ev_459ea2917518",
+              "confidence": 0.85
+            },
+            {
+              "quote": "조용하게 식사하고 싶은 분들에게도 좋고 가족이나 친구끼리 편하게 이용할 수 있어요",
+              "post_month": "2025.11",
+              "source_url": "https://blog.naver.com/usylove2001/224079096808",
+              "blog_name": "줌마버핏❤️",
+              "post_id": "ev_405c7d367037",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "solo.low_wait",
+          "title": "웨이팅",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": false,
+              "label": "웨이팅 있음",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "피크시간에 가면 대기가 있어서 네이버 예약 이용하시는 걸 추천드려요",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/ooeya/224502605021",
+                  "blog_name": "행복빵빵 지구여행",
+                  "post_id": "ev_d6f83d45ce26",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": true,
+              "label": "웨이팅 적음",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "수요일 저녁 방문 당시 웨이팅 없음",
+                  "post_month": "2026.08",
+                  "source_url": "https://blog.naver.com/loveyw901107/224393130245",
+                  "blog_name": "펭돌이의 리얼트립",
+                  "post_id": "ev_c80683ca3ab3",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "주차: 건물 지하주차장 2시간 무료 지원.",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/harmony2u/224506402751",
+        "blog_name": "생강생각의 끄적끄적"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 11:00~21:00",
+          "quote": "영업시간: 매일 11:00~21:00 (라스트오더 20:30, 브레이크타임 없음)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/harmony2u/224506402751",
+          "blog_name": "생강생각의 끄적끄적"
+        },
+        "break_time": {
+          "value": "없음",
+          "quote": "브레이크타임 없습니다!!",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/nye102/224524718241",
+          "blog_name": "우리집 공쥬:설이네"
+        },
+        "closed_days": {
+          "value": "연중무휴",
+          "quote": "연중무휴 11:00~21:00",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/nye102/224524718241",
+          "blog_name": "우리집 공쥬:설이네"
+        },
+        "parking_spec": {
+          "value": "건물 지하주차장 · 2시간 무료",
+          "quote": "주차: 건물 지하주차장 2시간 무료 지원.",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/harmony2u/224506402751",
+          "blog_name": "생강생각의 끄적끄적"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "yes",
+          "quote": "홀 규모가 크고 1인석, 연인석, 단체석이 깔끔하게 나뉘어 있다.",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/harmony2u/224506402751",
+          "blog_name": "생강생각의 끄적끄적"
+        },
+        "restroom": {
+          "value": "상가 내 · 남녀 구분",
+          "quote": "특이사항 : 남/녀 화장실 구분(상가 내), WIFI 있음",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/kkoyoarchive/224484550133",
+          "blog_name": "꼬요아카이브"
+        }
+      },
+      "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 36.48743790410004,
+      "lng": 127.25619364191569,
+      "kakao_place_url": "https://place.map.kakao.com/222890208"
+    },
+    {
+      "id": "sejong-saerom-hityueoteong",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "힛유어텅",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "양식·파스타",
+      "industry": "western",
+      "address_road": "세종특별자치시 새롬로 56",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-hityueoteong/",
+      "verified_blogger_count": 23,
+      "verified_post_count": 24,
+      "latest_post_date": "2026-12-21",
+      "latest_post_label": "2026.12.21",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 3개 (주차 유형, 주차 난이도)"
+      },
+      "solo_label": "다찌석",
+      "solo_available": true,
+      "parking_available": true,
+      "filters": [
+        "free",
+        "counter",
+        "no_break",
+        "solo_avail",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "무료주차 조건은 매장에 확인하세요.",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/kpj2325/224465849923",
+              "blog_name": "알쓸픽",
+              "post_id": "ev_670a6c23ebbb",
+              "confidence": 0.85
+            },
+            {
+              "quote": "해당 건물 무료 주차",
+              "post_month": "2026.01",
+              "source_url": "https://blog.naver.com/junheehan0408/224152525375",
+              "blog_name": "한결같이, 신나게",
+              "post_id": "ev_0698d7c69c6e",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.counter_seat",
+          "label": "다찌석",
+          "value": true,
+          "agree": 8,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "내부도 바테이블 8좌석 정도에",
+              "post_month": "2026.09",
+              "source_url": "https://blog.naver.com/beanee486/224426067572",
+              "blog_name": "daily record",
+              "post_id": "ev_b808da9f5850",
+              "confidence": 0.85
+            },
+            {
+              "quote": "길쭉한 나무 테이블이랑 바테이블이 있었는데",
+              "post_month": "2026.04",
+              "source_url": "https://blog.naver.com/dkfkfhd1/224267400604",
+              "blog_name": "하루하루 소중히",
+              "post_id": "ev_ba0241a1f36c",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 11,
+              "quotes": [
+                {
+                  "quote": "주차: 퍼스트원 상가 지하주차장을 이용할 수 있습니다.",
+                  "post_month": "2026.11",
+                  "source_url": "https://blog.naver.com/kpj2325/224465849923",
+                  "blog_name": "알쓸픽",
+                  "post_id": "ev_670a6c23ebbb",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "public",
+              "label": "공영주차장",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "주변 공영주차장과 요금표를 확인하세요.",
+                  "post_month": "2026.11",
+                  "source_url": "https://blog.naver.com/kpj2325/224465849923",
+                  "blog_name": "알쓸픽",
+                  "post_id": "ev_670a6c23ebbb",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "parking.difficulty",
+          "title": "주차 난이도",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "easy",
+              "label": "주차 쉬움",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "역시 세종의 장점은 주차가 편하다는 것...",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/dyffh1031/224525561532",
+                  "blog_name": "이달의 우원",
+                  "post_id": "ev_fb742bf7f36f",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "hard",
+              "label": "주차 어려움",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "주차: 건물 지하주차장은 좁다는 후기가 있습니다.",
+                  "post_month": "2026.11",
+                  "source_url": "https://blog.naver.com/kpj2325/224465849923",
+                  "blog_name": "알쓸픽",
+                  "post_id": "ev_670a6c23ebbb",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "solo.quiet",
+          "title": "조용함",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": true,
+              "label": "조용",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "매장 규모가 아주 큰 편은 아니라서 조용하고 아늑한 분위기!",
+                  "post_month": "2026.08",
+                  "source_url": "https://blog.naver.com/ssung0466/224380457826",
+                  "blog_name": "기록이 주는 즐거움",
+                  "post_id": "ev_02e7b1993c89",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": false,
+              "label": "조용하지 않음",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "공간이 조금 협소해서 다인원 모임 있으면 조금 시끄러운 건 감안!",
+                  "post_month": "2026.09",
+                  "source_url": "https://blog.naver.com/beanee486/224426067572",
+                  "blog_name": "daily record",
+                  "post_id": "ev_b808da9f5850",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "무료주차 조건은 매장에 확인하세요.",
+        "post_month": "2026.11",
+        "source_url": "https://blog.naver.com/kpj2325/224465849923",
+        "blog_name": "알쓸픽"
+      },
+      "facts": {
+        "hours": {
+          "value": "18:00~23:00",
+          "quote": "영업시간 : 18:00~23:00 (일,월 휴무 / 라스트오더 21:30) / 런치는 예약제 운영",
+          "post_month": "2026.08",
+          "source_url": "https://blog.naver.com/ssung0466/224380457826",
+          "blog_name": "기록이 주는 즐거움"
+        },
+        "break_time": {
+          "value": "없음",
+          "quote": "브레이크타임 없음 / 매주 일요일, 월요일 정기휴무일",
+          "post_month": "2026.03",
+          "source_url": "https://blog.naver.com/pomphurine_739/224229506720",
+          "blog_name": "푸린이의 문화일기"
+        },
+        "closed_days": {
+          "value": "월요일",
+          "quote": "방문 팁: 온라인마다 영업시간과 월요일 휴무 여부가 다르게 표시됩니다.",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/kpj2325/224465849923",
+          "blog_name": "알쓸픽"
+        },
+        "parking_spec": {
+          "value": "무료 주차",
+          "quote": "무료주차 조건은 매장에 확인하세요.",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/kpj2325/224465849923",
+          "blog_name": "알쓸픽"
+        },
+        "counter_seat": {
+          "value": "yes",
+          "quote": "내부도 바테이블 8좌석 정도에",
+          "post_month": "2026.09",
+          "source_url": "https://blog.naver.com/beanee486/224426067572",
+          "blog_name": "daily record"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "플레이스 편의시설에는 단체 이용 · 남녀 화장실 구분 · 무선 인터넷 · 주차가 적혀 있어요.",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/kielo_/224440677315",
+          "blog_name": "방울로그"
+        }
+      },
+      "parking_summary": "무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.11",
+      "lat": 36.48941352042506,
+      "lng": 127.2556432501001,
+      "kakao_place_url": "https://place.map.kakao.com/2042111433"
+    },
+    {
+      "id": "sejong-saerom-mibundang",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "미분당 세종새롬점",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "동남아음식",
+      "industry": "asian",
+      "address_road": "세종특별자치시 새롬중앙로 62-15",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-mibundang/",
+      "verified_blogger_count": 26,
+      "verified_post_count": 26,
+      "latest_post_date": "2026-12-19",
+      "latest_post_label": "2026.12.19",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 2개 (조용함, 웨이팅)"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "free",
+        "easy",
+        "solo_ok",
+        "counter",
+        "solo_avail",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 17,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "해피라움W 건물 지하주차장 이용 가능",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/cuteyhl/224521955984",
+              "blog_name": "혤리의 맛따라 멋따라",
+              "post_id": "ev_5d32ad4ea930",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주 차 장) 해피라움W 상가 지하주차장",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/kimasa1/224494756023",
+              "blog_name": "What a peaceful day",
+              "post_id": "ev_5c3bf55418c2",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free_minutes",
+          "label": "90분 무료",
+          "value": 90,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "매장에서 1시간30분 주차 지원(셀프 등록)",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/amee2003/224490967631",
+              "blog_name": "Time to shine.",
+              "post_id": "ev_c5c04db83fb8",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차: 상가 건물 내 지하주차장 이용(차량 등록 시 1시간 30분 무료)",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/sogno767/224491502530",
+              "blog_name": "버배르's 우당탕탕",
+              "post_id": "ev_14395df10d34",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차: 건물 내 무료주차 가능",
+              "post_month": "2026.04",
+              "source_url": "https://blog.naver.com/mukjjangqueen/224244045564",
+              "blog_name": "먹성: 먹Castel",
+              "post_id": "ev_0e2541705024",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차 : 건물 지하주차장(1시간 30분 무료)",
+              "post_month": "2026.02",
+              "source_url": "https://blog.naver.com/pinkblind/224198097595",
+              "blog_name": "일상다반사",
+              "post_id": "ev_c37ca42cf0a5",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.difficulty",
+          "label": "주차 쉬움",
+          "value": "easy",
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차하기 진짜 편하고 정산 가능합니다.",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/htdad123/224458209912",
+              "blog_name": "삼남매와 함께 여행 맛집 탐방기",
+              "post_id": "ev_526c90fcee9e",
+              "confidence": 0.85
+            },
+            {
+              "quote": "차를 가져오시는 분들도 주차 걱정 없이 방문하실 수 있습니다.",
+              "post_month": "2026.02",
+              "source_url": "https://blog.naver.com/pinkblind/224198097595",
+              "blog_name": "일상다반사",
+              "post_id": "ev_c37ca42cf0a5",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.counter_seat",
+          "label": "다찌석",
+          "value": true,
+          "agree": 11,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "바테이블 형식의 좌석",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/cuteyhl/224521955984",
+              "blog_name": "혤리의 맛따라 멋따라",
+              "post_id": "ev_5d32ad4ea930",
+              "confidence": 0.85
+            },
+            {
+              "quote": "미분당의 매장은 10개의 다찌석으로 되있어서 특히 혼밥 하기에도 좋고 소인원으로 쌀국수 먹으러",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/amee2003/224490967631",
+              "blog_name": "Time to shine.",
+              "post_id": "ev_c5c04db83fb8",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 18,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "혼밥하기 좋은 세종 새롬동 식당",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/cuteyhl/224521955984",
+              "blog_name": "혤리의 맛따라 멋따라",
+              "post_id": "ev_5d32ad4ea930",
+              "confidence": 0.85
+            },
+            {
+              "quote": "미분당이 좋은 이유는 맛도 맛이지만 닷지석, 조용한 분위기, 맘편히 혼밥도 가능한 곳이라",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/kimasa1/224494756023",
+              "blog_name": "What a peaceful day",
+              "post_id": "ev_5c3bf55418c2",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "solo.quiet",
+          "title": "조용함",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": true,
+              "label": "조용",
+              "count": 25,
+              "quotes": [
+                {
+                  "quote": "미분당의 조용한 식사 문화",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/cuteyhl/224521955984",
+                  "blog_name": "혤리의 맛따라 멋따라",
+                  "post_id": "ev_5d32ad4ea930",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": false,
+              "label": "조용하지 않음",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "심지어 이날 오랜만에 방문했는데 진짜 여자 일행 4명이 시끄럽게 떠듦...",
+                  "post_month": "2025.05",
+                  "source_url": "https://blog.naver.com/big_bebe_/223860392606",
+                  "blog_name": "big.bebe",
+                  "post_id": "ev_a2cd60ba6b5e",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "solo.low_wait",
+          "title": "웨이팅",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": false,
+              "label": "웨이팅 있음",
+              "count": 7,
+              "quotes": [
+                {
+                  "quote": "그래서 웨이팅이 있는 편입니다.",
+                  "post_month": "2026.10",
+                  "source_url": "https://blog.naver.com/htdad123/224458209912",
+                  "blog_name": "삼남매와 함께 여행 맛집 탐방기",
+                  "post_id": "ev_526c90fcee9e",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": true,
+              "label": "웨이팅 적음",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "다음에는 힘줄 없이",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/cuteyhl/224521955984",
+                  "blog_name": "혤리의 맛따라 멋따라",
+                  "post_id": "ev_5d32ad4ea930",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "해피라움W 건물 지하주차장 이용 가능",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/cuteyhl/224521955984",
+        "blog_name": "혤리의 맛따라 멋따라"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 11:00~21:00",
+          "quote": "영업시간: 매일 11:00~21:00 / 브레이크타임 15:00~17:00",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/sogno767/224491502530",
+          "blog_name": "버배르's 우당탕탕"
+        },
+        "break_time": {
+          "value": "15:00~17:00",
+          "quote": "브레이크타임 15:00 ~ 17:00",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/cuteyhl/224521955984",
+          "blog_name": "혤리의 맛따라 멋따라"
+        },
+        "closed_days": {
+          "value": "연중무휴",
+          "quote": "정기휴무 : 연중무휴 (휴무 없음)",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/js2s2_/224450264741",
+          "blog_name": "일상 Blog"
+        },
+        "parking_spec": {
+          "value": "건물 지하주차장",
+          "quote": "해피라움W 건물 지하주차장 이용 가능",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/cuteyhl/224521955984",
+          "blog_name": "혤리의 맛따라 멋따라"
+        },
+        "counter_seat": {
+          "value": "yes",
+          "quote": "바테이블 형식의 좌석",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/cuteyhl/224521955984",
+          "blog_name": "혤리의 맛따라 멋따라"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "포장, 무선 인터넷, 남/녀 화장실 구분, 주차",
+          "post_month": "2025.10",
+          "source_url": "https://blog.naver.com/eunbi-00-/224052085025",
+          "blog_name": "술삐 | 일상로그"
+        }
+      },
+      "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 36.48707847175798,
+      "lng": 127.25147292120468,
+      "kakao_place_url": "https://place.map.kakao.com/1084325861"
+    },
+    {
+      "id": "sejong-saerom-sagwadang",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "사과당 새롬점",
+      "category": "cafe",
+      "category_name": "카페",
+      "subcategory": "디저트카페",
+      "industry": "cafe_brunch",
+      "address_road": "세종특별자치시 새롬중앙로 47",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-sagwadang/",
+      "verified_blogger_count": 20,
+      "verified_post_count": 21,
+      "latest_post_date": "2026-12-19",
+      "latest_post_label": "2026.12.19",
+      "confidence": {
+        "key": "confirmed",
+        "label": "확인됨",
+        "reason": "서로 다른 내돈내산 후기 2건 이상 · 엇갈림 없음 · 최근 확인 6개월 이내"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "free",
+        "easy",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 8,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "포장, 온누리가능, 주차가능(건물주차장)",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/ssoya503/224520631040",
+              "blog_name": "ssoya 쏘야",
+              "post_id": "ev_89df5dd74c0a",
+              "confidence": 0.85
+            },
+            {
+              "quote": "건물 지하 주차 가능",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/fanyixi/224382099700",
+              "blog_name": "사과 한 조각",
+              "post_id": "ev_99ded600c967",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "무료 주차 등록 해주셔서 인근에 마트 쇼핑도 하고 너무 좋았어요.",
+              "post_month": "2026.04",
+              "source_url": "https://blog.naver.com/01192173890/224249993877",
+              "blog_name": "무한도전! 우주별가족!",
+              "post_id": "ev_706cbb29e2ea",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차: 세움빌딩 지하주차장(2시간 무료)",
+              "post_month": "2026.03",
+              "source_url": "https://blog.naver.com/pmh3519/224228373311",
+              "blog_name": "먕여사 여행육아♡",
+              "post_id": "ev_ad8cb9358cb6",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.difficulty",
+          "label": "주차 쉬움",
+          "value": "easy",
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차도 편한 건물이라 자차로 오기도 좋을 것 같아요.",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/raniddi/224513009276",
+              "blog_name": "잘 먹고 잘 노는 단란한 일상",
+              "post_id": "ev_567b28e3ecf8",
+              "confidence": 0.85
+            },
+            {
+              "quote": "오늘은 비가 많이와서 차를 끌고 갔는데 주차장이 넓어서 초보운전도 문제없이 주차 성공!",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/8810020/224511816625",
+              "blog_name": "Mrs.baik",
+              "post_id": "ev_2747698f3e97",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "포장, 온누리가능, 주차가능(건물주차장)",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/ssoya503/224520631040",
+        "blog_name": "ssoya 쏘야"
+      },
+      "facts": {
+        "hours": {
+          "value": "월~일 09:00~20:00",
+          "quote": "영업시간: 월~일 9:00-20:00(화 정기휴무)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/ssoya503/224520631040",
+          "blog_name": "ssoya 쏘야"
+        },
+        "break_time": null,
+        "closed_days": {
+          "value": "매주 화요일",
+          "quote": "정기휴무 (매주 화요일)",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/8810020/224511816625",
+          "blog_name": "Mrs.baik"
+        },
+        "parking_spec": {
+          "value": "건물 주차장 · 1시간 무료",
+          "quote": "주차: 건물 내 주차/ 주차 적용 1시간",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/raniddi/224513009276",
+          "blog_name": "잘 먹고 잘 노는 단란한 일상"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "편의시설: 포장, 매장 내 취식 가능, 남녀 화장실 구분",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/raniddi/224513009276",
+          "blog_name": "잘 먹고 잘 노는 단란한 일상"
+        }
+      },
+      "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 36.485005453170366,
+      "lng": 127.2507854832677,
+      "kakao_place_url": "https://place.map.kakao.com/1858460596"
+    },
+    {
+      "id": "sejong-saerom-assangteu-beikeori",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "아쌍트 베이커리",
+      "category": "cafe",
+      "category_name": "카페",
+      "subcategory": "베이커리",
+      "industry": "cafe_brunch",
+      "address_road": "세종특별자치시 새롬중앙로 33",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-assangteu-beikeori/",
+      "verified_blogger_count": 19,
+      "verified_post_count": 19,
+      "latest_post_date": "2026-12-17",
+      "latest_post_label": "2026.12.17",
+      "confidence": {
+        "key": "mostly",
+        "label": "대체로 맞음",
+        "reason": "오래된 객관 정보 재확인 필요 (화장실)"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "free",
+        "easy",
+        "quiet",
+        "no_break",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 16,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차 : 상가 지하 3층까지 주차 가능, 2시간 무료",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/rorome0729/224513555265",
+              "blog_name": "일상 한 스푼",
+              "post_id": "ev_87afb4b1a94a",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차: 건물 지하주차장 이용 가능, 2시간 무료 안내",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/gold19862000/224482113973",
+              "blog_name": "일상 공유",
+              "post_id": "ev_9e179f783c3f",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free_minutes",
+          "label": "2시간 무료",
+          "value": 120,
+          "agree": 9,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차 : 상가 지하 3층까지, 2시간 무료",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/momlove-/224519034296",
+              "blog_name": "함께 자라는 시간",
+              "post_id": "ev_0a0c39905b83",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차 : 상가 지하 3층까지 주차 가능, 2시간 무료",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/rorome0729/224513555265",
+              "blog_name": "일상 한 스푼",
+              "post_id": "ev_87afb4b1a94a",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 9,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차 : 상가 지하 3층까지 주차 가능, 2시간 무료",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/rorome0729/224513555265",
+              "blog_name": "일상 한 스푼",
+              "post_id": "ev_87afb4b1a94a",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차: 건물 지하주차장 이용 가능, 2시간 무료 안내",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/gold19862000/224482113973",
+              "blog_name": "일상 공유",
+              "post_id": "ev_9e179f783c3f",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.difficulty",
+          "label": "주차 쉬움",
+          "value": "easy",
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차좋음!",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/gywjd4103/224448709929",
+              "blog_name": "✈",
+              "post_id": "ev_9a0c41bf4558",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차는 상가 지하 주차장이 넓어 주차 편리합니다.",
+              "post_month": "2025.12",
+              "source_url": "https://blog.naver.com/yungreen_info/224118672695",
+              "blog_name": "그린맘의 life",
+              "post_id": "ev_76a38ef0468e",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.quiet",
+          "label": "조용",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "나무 데스크 위에 빵들이 예쁘게 진열되어 있고, 조용하고 편안한 분위기 덕분에 “빵 + 커피 + 여유”를 즐기기에 딱이라는 느낌이 들었어요.",
+              "post_month": "2025.12",
+              "source_url": "https://blog.naver.com/dlwus2863/224097125004",
+              "blog_name": "햇살 가득, 오늘 이야기",
+              "post_id": "ev_7f2b41f1b63d",
+              "confidence": 0.85
+            },
+            {
+              "quote": "조용히 책을 읽거나 노트북을 켜기에도 좋은 공간이에요.",
+              "post_month": "2025.11",
+              "source_url": "https://blog.naver.com/hana-486/224060960186",
+              "blog_name": "KBO 트래블 | 한화이글스여신의 구단투어",
+              "post_id": "ev_9f397306628d",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "주차 : 상가 지하 3층까지 주차 가능, 2시간 무료",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/rorome0729/224513555265",
+        "blog_name": "일상 한 스푼"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 08:30~20:45",
+          "quote": "영업시간 : 매일 08:30~20:45",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/momlove-/224519034296",
+          "blog_name": "함께 자라는 시간"
+        },
+        "break_time": {
+          "value": "없음",
+          "quote": "브레이크타임 : 없음",
+          "post_month": "2026.08",
+          "source_url": "https://blog.naver.com/rladmsgl417/224366330741",
+          "blog_name": "초롱나무 트리저장소"
+        },
+        "closed_days": {
+          "value": "연중무휴",
+          "quote": "정기휴무 : 연중무휴",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/rorome0729/224513555265",
+          "blog_name": "일상 한 스푼"
+        },
+        "parking_spec": {
+          "value": "상가 주차장 · 2시간 무료",
+          "quote": "주차 : 상가 지하 3층까지, 2시간 무료",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/momlove-/224519034296",
+          "blog_name": "함께 자라는 시간"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "단체 이용 가능, 포장, 예약, 무선 인터넷, 남/녀 화장실 구분, 유아의자, 배달, 반려동물 동반",
+          "post_month": "2025.12",
+          "source_url": "https://blog.naver.com/yungreen_info/224118672695",
+          "blog_name": "그린맘의 life"
+        }
+      },
+      "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 36.48409534182889,
+      "lng": 127.25161393345533,
+      "kakao_place_url": "https://place.map.kakao.com/2052593394"
+    },
+    {
+      "id": "sejong-saerom-seoriseorimyeolchiguksu",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "서리서리멸치국수 새롬점",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "국수·칼국수",
+      "industry": "korean",
+      "address_road": "세종특별자치시 새롬중앙로 55",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-seoriseorimyeolchiguksu/",
+      "verified_blogger_count": 15,
+      "verified_post_count": 15,
+      "latest_post_date": "2026-12-08",
+      "latest_post_label": "2026.12.08",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 1개 (주차 유형)"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": true,
+      "filters": [
+        "free",
+        "solo_ok",
+        "single_table",
+        "no_break",
+        "solo_avail",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.free_minutes",
+          "label": "90분 무료",
+          "value": 90,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "1시간 30분 주차 등록 가능",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/ojh9472/224508471045",
+              "blog_name": "정데이 밈볼로그",
+              "post_id": "ev_6bff8346693f",
+              "confidence": 0.85
+            },
+            {
+              "quote": "매장 이용하시면 주차는 1시간 30분까지 가능해요",
+              "post_month": "2026.03",
+              "source_url": "https://blog.naver.com/lhjin1602/224199692244",
+              "blog_name": "지니의 하루기록",
+              "post_id": "ev_694970a746c6",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "무료 주차는 1시간 30분까지 가능해서 점심 식사로는 충분한 시간이에요.",
+              "post_month": "2025.12",
+              "source_url": "https://blog.naver.com/lifefood_/224112162923",
+              "blog_name": "먹고 즐기고 기록하다",
+              "post_id": "ev_d266667002f5",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차등록하면 무료로 1시간30분까지 가능",
+              "post_month": "2025.01",
+              "source_url": "https://blog.naver.com/mymy_4/223743227797",
+              "blog_name": "바깥놀이하자",
+              "post_id": "ev_53ec37e962e1",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 6,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "내부로 들어서면 나무 톤의 테이블과 벽면, 블랙 타일 바닥이 어우러져 깔끔하고 아늑한 느낌을 주며, 길게 이어진 소파 좌석과 2~4인용 테이블이 효율적으로 배치되어 혼밥부터 가족 식사까지 편하게 이용할 수 있습니다.",
+              "post_month": "2026.04",
+              "source_url": "https://blog.naver.com/shimadzu0513/224253252402",
+              "blog_name": "우유대디의 로컬 나들이",
+              "post_id": "ev_b4e4399d6bb9",
+              "confidence": 0.85
+            },
+            {
+              "quote": "학원가에 있어서 학생들이 혼밥도 하러오는 곳이고 어린아이들과 같이 오는 가족들도 계셨어요.",
+              "post_month": "2026.04",
+              "source_url": "https://blog.naver.com/hulahula_j/224251762387",
+              "blog_name": "느림보거북",
+              "post_id": "ev_e0b1ad58c995",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 6,
+              "quotes": [
+                {
+                  "quote": "건물 내 주차 가능",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/ojh9472/224508471045",
+                  "blog_name": "정데이 밈볼로그",
+                  "post_id": "ev_6bff8346693f",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "none",
+              "label": "주차 불가",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "주차장 없음",
+                  "post_month": "2026.03",
+                  "source_url": "https://blog.naver.com/gongdyoo/224229098354",
+                  "blog_name": "공듀로그 | 작고 귀여운 하루",
+                  "post_id": "ev_6e328d6c21ab",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "1시간 30분 주차 등록 가능",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/ojh9472/224508471045",
+        "blog_name": "정데이 밈볼로그"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 11:00~21:00",
+          "quote": "영업시간] 매일 11:00 ~ 21:00",
+          "post_month": "2026.04",
+          "source_url": "https://blog.naver.com/hulahula_j/224251762387",
+          "blog_name": "느림보거북"
+        },
+        "break_time": {
+          "value": "없음",
+          "quote": "브레이크 타임 없음",
+          "post_month": "2025.06",
+          "source_url": "https://blog.naver.com/sgeng2325/223889070376",
+          "blog_name": "글램피 패밀리 ㅣ 캠핑 & 산업기계 현장노트"
+        },
+        "closed_days": {
+          "value": "연중무휴",
+          "quote": "연중무휴로 주말에도 오픈하니",
+          "post_month": "2026.04",
+          "source_url": "https://blog.naver.com/jsa317/224253048963",
+          "blog_name": "먹깨비우비네"
+        },
+        "parking_spec": {
+          "value": "주차 등록 필요",
+          "quote": "1시간 30분 주차 등록 가능",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/ojh9472/224508471045",
+          "blog_name": "정데이 밈볼로그"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "yes",
+          "quote": "혼자 앉기 좋은 1인 테이블 구조",
+          "post_month": "2025.08",
+          "source_url": "https://blog.naver.com/dheksdk0/223978416443",
+          "blog_name": "오산이다 이말이야"
+        },
+        "restroom": {
+          "value": "외부 화장실",
+          "quote": "화장실은 매장 외부 공용 화장실 이용",
+          "post_month": "2025.06",
+          "source_url": "https://blog.naver.com/sgeng2325/223889070376",
+          "blog_name": "글램피 패밀리 ㅣ 캠핑 & 산업기계 현장노트"
+        }
+      },
+      "parking_summary": "무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 36.485862473083074,
+      "lng": 127.25034743490036,
+      "kakao_place_url": "https://place.map.kakao.com/376208148"
+    },
+    {
+      "id": "sejong-saerom-hwaiteurie",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "화이트리에 세종점",
+      "category": "cafe",
+      "category_name": "카페",
+      "subcategory": "베이커리",
+      "industry": "cafe_brunch",
+      "address_road": "세종특별자치시 새롬중앙로 64",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-hwaiteurie/",
+      "verified_blogger_count": 27,
+      "verified_post_count": 28,
+      "latest_post_date": "2026-12-02",
+      "latest_post_label": "2026.12.02",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 2개 (무료 주차 시간, 웨이팅)"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "free",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 19,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "건물 내 지하주차장 무료 이용 가능",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/ojh9472/224501299945",
+              "blog_name": "정데이 밈볼로그",
+              "post_id": "ev_70847d97fd68",
+              "confidence": 0.85
+            },
+            {
+              "quote": "매장안으로 고고 지하주차장 이용시 회차는10분이며",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/y1122345/224500341933",
+              "blog_name": "해피자니의 꿈로드",
+              "post_id": "ev_fbfa1dcea52e",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 9,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "건물 내 지하주차장 무료 이용 가능",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/ojh9472/224501299945",
+              "blog_name": "정데이 밈볼로그",
+              "post_id": "ev_70847d97fd68",
+              "confidence": 0.85
+            },
+            {
+              "quote": "지하주차장 이용시 회차는10분이며 주차등록시 1시간 무료이니 참고하세요",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/y1122345/224500341933",
+              "blog_name": "해피자니의 꿈로드",
+              "post_id": "ev_fbfa1dcea52e",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.free_minutes",
+          "title": "무료 주차 시간",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": 60,
+              "label": "1시간 무료",
+              "count": 11,
+              "quotes": [
+                {
+                  "quote": "지하주차장 이용시 회차는10분이며 주차등록시 1시간 무료이니 참고하세요",
+                  "post_month": "2026.12",
+                  "source_url": "https://blog.naver.com/y1122345/224500341933",
+                  "blog_name": "해피자니의 꿈로드",
+                  "post_id": "ev_fbfa1dcea52e",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": 120,
+              "label": "2시간 무료",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "매장 건물, 영광프라자 지하주차장 2시간 무료주차",
+                  "post_month": "2025.09",
+                  "source_url": "https://blog.naver.com/susu_54/224006041862",
+                  "blog_name": "SUSU",
+                  "post_id": "ev_c0b310211373",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "solo.low_wait",
+          "title": "웨이팅",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": true,
+              "label": "웨이팅 적음",
+              "count": 5,
+              "quotes": [
+                {
+                  "quote": "웨이팅 없이 구입한 후기 써볼게요!",
+                  "post_month": "2026.09",
+                  "source_url": "https://blog.naver.com/raniddi/224407132606",
+                  "blog_name": "잘 먹고 잘 노는 단란한 일상",
+                  "post_id": "ev_523397b9b29c",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": false,
+              "label": "웨이팅 있음",
+              "count": 4,
+              "quotes": [
+                {
+                  "quote": "화이트리에가 처음 오픈했을 때는 웨이팅도 많고 식빵을 구매하기가 꽤 어려웠어요.",
+                  "post_month": "2026.10",
+                  "source_url": "https://blog.naver.com/happy_maroon/224445346275",
+                  "blog_name": "happy_maroon의 일상",
+                  "post_id": "ev_add21c5a705c",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "건물 내 지하주차장 무료 이용 가능",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/ojh9472/224501299945",
+        "blog_name": "정데이 밈볼로그"
+      },
+      "facts": {
+        "hours": {
+          "value": "월~토 10:00~22:00",
+          "quote": "영업시간 : 월-토요일 10:00-22:00",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/y1122345/224500341933",
+          "blog_name": "해피자니의 꿈로드"
+        },
+        "break_time": null,
+        "closed_days": {
+          "value": "매주 일요일",
+          "quote": "매주 일요일 휴무",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/ojh9472/224501299945",
+          "blog_name": "정데이 밈볼로그"
+        },
+        "parking_spec": {
+          "value": "지하주차장 · 1시간 무료 · 주차 등록 필요",
+          "quote": "지하주차장 이용시 회차는10분이며 주차등록시 1시간 무료이니 참고하세요",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/y1122345/224500341933",
+          "blog_name": "해피자니의 꿈로드"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "단체 이용 가능, 포장, 예약, 남/녀 화장실 구분, 주차가능",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/lovingcoconut/224448926712",
+          "blog_name": "Sweet Life"
+        }
+      },
+      "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 36.4866406025095,
+      "lng": 127.251000559274,
+      "kakao_place_url": "https://place.map.kakao.com/1025931350"
+    },
+    {
+      "id": "sejong-saerom-sasilbing",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "사실빙 세종새롬점",
+      "category": "cafe",
+      "category_name": "카페",
+      "subcategory": "디저트카페",
+      "industry": "cafe_brunch",
+      "address_road": "세종특별자치시 새롬중앙로 63",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-sasilbing/",
+      "verified_blogger_count": 24,
+      "verified_post_count": 25,
+      "latest_post_date": "2026-11-25",
+      "latest_post_label": "2026.11.25",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 1개 (주차 유형)"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "free",
+        "easy",
+        "quiet",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차: 건물 내 무료주차 가능",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/moncherpeach/224491779903",
+              "blog_name": "몽쉘피치의 일상ෆ",
+              "post_id": "ev_7f94ee22e6af",
+              "confidence": 0.85
+            },
+            {
+              "quote": "편안한 주차장 무료주차 가능",
+              "post_month": "2026.09",
+              "source_url": "https://blog.naver.com/jasjas33/224421604807",
+              "blog_name": "내가 좋아하는 모든 것",
+              "post_id": "ev_96556b427ee5",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.difficulty",
+          "label": "주차 쉬움",
+          "value": "easy",
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차하기 쉬웠는데요.",
+              "post_month": "2026.10",
+              "source_url": "https://blog.naver.com/vermi1i0n/224436558706",
+              "blog_name": "버밀리온의 랄라랄 일상",
+              "post_id": "ev_4f3fa6a20c3f",
+              "confidence": 0.85
+            },
+            {
+              "quote": "맛도 좋고, 주차도 편하고, 친절함까지 완벽했던 n번째 방문한 세종 새롬동 세종 빙수 맛집 사실빙 후기였습니다.",
+              "post_month": "2026.09",
+              "source_url": "https://blog.naver.com/jasjas33/224421604807",
+              "blog_name": "내가 좋아하는 모든 것",
+              "post_id": "ev_96556b427ee5",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.quiet",
+          "label": "조용",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "매장도 깔끔하고 조용해서 좋아요",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/ccfemale/224381622581",
+              "blog_name": "세종 소담동 미용실",
+              "post_id": "ev_99871db7ef91",
+              "confidence": 0.85
+            },
+            {
+              "quote": "학생부터 가족, 연인까지 다양한 손님들이 방문하고 있었는데 조용하게 이야기 나누며 디저트를 먹기 좋은 분위기였습니다.",
+              "post_month": "2026.07",
+              "source_url": "https://blog.naver.com/captivate_u/224363662473",
+              "blog_name": "뀰의 소소한 이야기",
+              "post_id": "ev_39e77e3fdab1",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 7,
+              "quotes": [
+                {
+                  "quote": "주차: 건물 내 무료주차 가능",
+                  "post_month": "2026.11",
+                  "source_url": "https://blog.naver.com/moncherpeach/224491779903",
+                  "blog_name": "몽쉘피치의 일상ෆ",
+                  "post_id": "ev_7f94ee22e6af",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "mechanical",
+              "label": "기계식",
+              "count": 3,
+              "quotes": [
+                {
+                  "quote": "주차: 건물 주차타워 이용(세종온누리타워)",
+                  "post_month": "2026.09",
+                  "source_url": "https://blog.naver.com/eungggg_lee/224419582754",
+                  "blog_name": "인플루언저리은지짱",
+                  "post_id": "ev_8944788f89e3",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "주차: 건물 내 무료주차 가능",
+        "post_month": "2026.11",
+        "source_url": "https://blog.naver.com/moncherpeach/224491779903",
+        "blog_name": "몽쉘피치의 일상ෆ"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 11:30~24:00",
+          "quote": "영업시간: 매일 11:30-24:00",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/moncherpeach/224491779903",
+          "blog_name": "몽쉘피치의 일상ෆ"
+        },
+        "break_time": null,
+        "closed_days": {
+          "value": "없음",
+          "quote": "영업시간 : 11:30~24:00, 휴무 없음 (주말 오픈 11시)",
+          "post_month": "2026.09",
+          "source_url": "https://blog.naver.com/dheksdk0/224419313536",
+          "blog_name": "오산이다 이말이야"
+        },
+        "parking_spec": {
+          "value": "건물 주차장 · 무료",
+          "quote": "주차: 건물 내 무료주차 가능",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/moncherpeach/224491779903",
+          "blog_name": "몽쉘피치의 일상ෆ"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "포장, 배달, 무선 인터넷, 대기공간, 남/여 화장실 구분",
+          "post_month": "2026.08",
+          "source_url": "https://blog.naver.com/sanncor/224369782981",
+          "blog_name": "까마기의 맛집 둥지"
+        }
+      },
+      "parking_summary": "쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.11",
+      "lat": 36.4865349359315,
+      "lng": 127.250252507814,
+      "kakao_place_url": "https://place.map.kakao.com/166871643"
+    },
+    {
+      "id": "sejong-saerom-pijeria-del-ssol",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "피제리아 델 쏠",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "양식·파스타",
+      "industry": "western",
+      "address_road": "세종특별자치시 새롬중앙로 63",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-pijeria-del-ssol/",
+      "verified_blogger_count": 27,
+      "verified_post_count": 28,
+      "latest_post_date": "2026-11-23",
+      "latest_post_label": "2026.11.23",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 1개 (주차 유형)"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": true,
+      "filters": [
+        "free",
+        "easy",
+        "solo_ok",
+        "solo_avail",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "차로 간다면 건물 지상주차장을 이용할 수 있고 주차는 무료다.",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/m_mgod/224469070100",
+              "blog_name": "라뷰의 냠냠 생활",
+              "post_id": "ev_cf5d1e8da4fe",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차는 지하에 가능하고 2시간 무료입니다",
+              "post_month": "2025.07",
+              "source_url": "https://blog.naver.com/bluesido/223953492804",
+              "blog_name": "솔라시도의 소소일상",
+              "post_id": "ev_84d3f7e6d8b0",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.difficulty",
+          "label": "주차 쉬움",
+          "value": "easy",
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차 걱정 없이 편하게 방문할 수 있어",
+              "post_month": "2026.07",
+              "source_url": "https://blog.naver.com/rorome0729/224358975662",
+              "blog_name": "일상 한 스푼",
+              "post_id": "ev_0e8e75ff8245",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차 자리가 많지는 않지만 공휴일 저녁 방문 기준 잔여 주차자리는 넉넉한 편.",
+              "post_month": "2025.10",
+              "source_url": "https://blog.naver.com/fbwl2972/224031008888",
+              "blog_name": "솔직하게 담는 여기는 리사로그",
+              "post_id": "ev_edc87b797f71",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "두접시 혼자 먹을 수 있겠었어요..",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/sh_altjs/224488096771",
+              "blog_name": "잘 먹고 잘 놀고 잘 쓰자ㅣ세종・대전・충청",
+              "post_id": "ev_5c46826b323b",
+              "confidence": 0.85
+            },
+            {
+              "quote": "저는 혼밥하러 갔는데 까르보나라 파스타 먹었어요",
+              "post_month": "2026.04",
+              "source_url": "https://blog.naver.com/heesujin0630/224256578179",
+              "blog_name": "연슈의 소닥한 일상",
+              "post_id": "ev_5da46a1a60d4",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.low_wait",
+          "label": "웨이팅 있음",
+          "value": false,
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "식당이라 대기가 길어질 때도 있을텐데",
+              "post_month": "2025.10",
+              "source_url": "https://blog.naver.com/fbwl2972/224031008888",
+              "blog_name": "솔직하게 담는 여기는 리사로그",
+              "post_id": "ev_edc87b797f71",
+              "confidence": 0.85
+            },
+            {
+              "quote": "새롬동에서 평일에 웨이팅이 있는 식당은 별로 없어요.",
+              "post_month": "2025.09",
+              "source_url": "https://blog.naver.com/xoxosa/223994633895",
+              "blog_name": "피자로그",
+              "post_id": "ev_cdafac0baf0f",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 6,
+              "quotes": [
+                {
+                  "quote": "주차 안내: 온누리타워 건물 주차장 이용.",
+                  "post_month": "2026.10",
+                  "source_url": "https://blog.naver.com/youandloveme0326/224429688988",
+                  "blog_name": "에너지 폭발 두아들과 함께한 전국 방방곡곡 이야기",
+                  "post_id": "ev_d5f2a32ff97c",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "mechanical",
+              "label": "기계식",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "온누리타워(주차타워) 1층",
+                  "post_month": "2026.09",
+                  "source_url": "https://blog.naver.com/yumyuum/224404826479",
+                  "blog_name": "소소한 육아 일상 모음집",
+                  "post_id": "ev_37bb96de6ec6",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "차로 간다면 건물 지상주차장을 이용할 수 있고 주차는 무료다.",
+        "post_month": "2026.11",
+        "source_url": "https://blog.naver.com/m_mgod/224469070100",
+        "blog_name": "라뷰의 냠냠 생활"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 11:00~21:00 라스트오더 20:10",
+          "quote": "영업시간은 매일 오전 11시부터 오후 9시까지이고 마지막 주문은 오후 8시 10분이다.",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/m_mgod/224469070100",
+          "blog_name": "라뷰의 냠냠 생활"
+        },
+        "break_time": {
+          "value": "15:00~17:30",
+          "quote": "영업시간: 11:00 ~ 21:00 (브레이크타임 15:00 ~ 17:30 / 라스트오더 20:10)",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/youandloveme0326/224429688988",
+          "blog_name": "에너지 폭발 두아들과 함께한 전국 방방곡곡 이야기"
+        },
+        "closed_days": {
+          "value": "없음",
+          "quote": "평일만 브레이크타임 15시~17시30분 / 휴무 없음",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/sh_altjs/224488096771",
+          "blog_name": "잘 먹고 잘 놀고 잘 쓰자ㅣ세종・대전・충청"
+        },
+        "parking_spec": {
+          "value": "건물 주차장 · 무료",
+          "quote": "차로 간다면 건물 지상주차장을 이용할 수 있고 주차는 무료다.",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/m_mgod/224469070100",
+          "blog_name": "라뷰의 냠냠 생활"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "포장과 배달도 가능하며, 남녀 화장실은 구분되어 있다.",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/m_mgod/224469070100",
+          "blog_name": "라뷰의 냠냠 생활"
+        }
+      },
+      "parking_summary": "쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.11",
+      "lat": 36.4865313383461,
+      "lng": 127.250249148286,
+      "kakao_place_url": "https://place.map.kakao.com/531617907"
+    },
+    {
+      "id": "sejong-saerom-jinsunine-kkongdangboribap",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "진순이네 꽁당보리밥",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "한식",
+      "industry": "korean",
+      "address_road": "세종특별자치시 새롬중앙로 34",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-jinsunine-kkongdangboribap/",
+      "verified_blogger_count": 12,
+      "verified_post_count": 12,
+      "latest_post_date": "2026-11-18",
+      "latest_post_label": "2026.11.18",
+      "confidence": {
+        "key": "mostly",
+        "label": "대체로 맞음",
+        "reason": "오래된 객관 정보 재확인 필요 (영업시간, 정기휴무, 주차 스펙, 화장실)"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "free",
+        "easy",
+        "solo_ok",
+        "solo_avail",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 7,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "건물인 크리스마스 빌딩 지하 주차장을 이용하면 됩니다.",
+              "post_month": "2026.04",
+              "source_url": "https://blog.naver.com/sgeng2325/224269494397",
+              "blog_name": "글램피 패밀리 ㅣ 캠핑 & 산업기계 현장노트",
+              "post_id": "ev_00edb9fa0c42",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차가능 여부: 가능(1시간 무료, 큐알로 사전 등록)",
+              "post_month": "2026.03",
+              "source_url": "https://blog.naver.com/soonee_pick/224234150191",
+              "blog_name": "Small moments, logged by Soonee",
+              "post_id": "ev_46e1fa1d49f5",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free_minutes",
+          "label": "1시간 무료",
+          "value": 60,
+          "agree": 5,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "1시간 무료 주차 할인을 등록할 수 있는 시스템이라 계산대에서 기다릴 필요가 없습니다.",
+              "post_month": "2026.04",
+              "source_url": "https://blog.naver.com/sgeng2325/224269494397",
+              "blog_name": "글램피 패밀리 ㅣ 캠핑 & 산업기계 현장노트",
+              "post_id": "ev_00edb9fa0c42",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차가능 여부: 가능(1시간 무료, 큐알로 사전 등록)",
+              "post_month": "2026.03",
+              "source_url": "https://blog.naver.com/soonee_pick/224234150191",
+              "blog_name": "Small moments, logged by Soonee",
+              "post_id": "ev_46e1fa1d49f5",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "1시간 무료 주차 할인을 등록할 수 있는 시스템이라 계산대에서 기다릴 필요가 없습니다.",
+              "post_month": "2026.04",
+              "source_url": "https://blog.naver.com/sgeng2325/224269494397",
+              "blog_name": "글램피 패밀리 ㅣ 캠핑 & 산업기계 현장노트",
+              "post_id": "ev_00edb9fa0c42",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차가능 여부: 가능(1시간 무료, 큐알로 사전 등록)",
+              "post_month": "2026.03",
+              "source_url": "https://blog.naver.com/soonee_pick/224234150191",
+              "blog_name": "Small moments, logged by Soonee",
+              "post_id": "ev_46e1fa1d49f5",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.difficulty",
+          "label": "주차 쉬움",
+          "value": "easy",
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차 편이",
+              "post_month": "2026.03",
+              "source_url": "https://blog.naver.com/soonee_pick/224234150191",
+              "blog_name": "Small moments, logged by Soonee",
+              "post_id": "ev_46e1fa1d49f5",
+              "confidence": 0.85
+            },
+            {
+              "quote": "지하 주차장 주차도 편하고 식사하고 길 건너 공차까지 있어서 가볍게 모임하고",
+              "post_month": "2026.03",
+              "source_url": "https://blog.naver.com/i66410/224223401165",
+              "blog_name": "열봉 놀이터",
+              "post_id": "ev_ae2124ddf799",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "방문 당시 부모님을 모시고 온 가족 단위 손님들도 있었고 혼자 식사하러 오신 분들도 보이더라구요",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/happyvoice09/224480731542",
+              "blog_name": "원투의 오늘",
+              "post_id": "ev_3fca92916c8a",
+              "confidence": 0.85
+            },
+            {
+              "quote": "혼자 방문하신다면 보리밥 나물 정식을 추천드립니다.",
+              "post_month": "2026.04",
+              "source_url": "https://blog.naver.com/sgeng2325/224269494397",
+              "blog_name": "글램피 패밀리 ㅣ 캠핑 & 산업기계 현장노트",
+              "post_id": "ev_00edb9fa0c42",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "건물인 크리스마스 빌딩 지하 주차장을 이용하면 됩니다.",
+        "post_month": "2026.04",
+        "source_url": "https://blog.naver.com/sgeng2325/224269494397",
+        "blog_name": "글램피 패밀리 ㅣ 캠핑 & 산업기계 현장노트"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 11:00~21:00",
+          "quote": "영업시간: 매일 11:00~21:00 (20:20 라스트오더)",
+          "post_month": "2026.03",
+          "source_url": "https://blog.naver.com/soonee_pick/224234150191",
+          "blog_name": "Small moments, logged by Soonee"
+        },
+        "break_time": null,
+        "closed_days": {
+          "value": "일요일",
+          "quote": "매달 첫째 일요일 휴무",
+          "post_month": "2026.03",
+          "source_url": "https://blog.naver.com/soonee_pick/224234150191",
+          "blog_name": "Small moments, logged by Soonee"
+        },
+        "parking_spec": {
+          "value": "1시간 무료 · 주차 등록 필요",
+          "quote": "1시간 무료 주차 할인을 등록할 수 있는 시스템이라 계산대에서 기다릴 필요가 없습니다.",
+          "post_month": "2026.04",
+          "source_url": "https://blog.naver.com/sgeng2325/224269494397",
+          "blog_name": "글램피 패밀리 ㅣ 캠핑 & 산업기계 현장노트"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "테이블마다 태블릿 주문 기기가 설치되어 있어 비대면으로 천천히 메뉴를 고를 수 있고 무선 인터넷과 남녀 구분 화장실 등 편의시설도 잘 갖춰져 있습니다.",
+          "post_month": "2026.04",
+          "source_url": "https://blog.naver.com/sgeng2325/224269494397",
+          "blog_name": "글램피 패밀리 ㅣ 캠핑 & 산업기계 현장노트"
+        }
+      },
+      "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.04",
+      "lat": 36.48466000482912,
+      "lng": 127.25221279743737,
+      "kakao_place_url": "https://place.map.kakao.com/1342834246"
+    },
+    {
+      "id": "sejong-saerom-goraesikdang",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "고래식당 세종새롬점",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "해물·생선",
+      "industry": "korean",
+      "address_road": "세종특별자치시 새롬중앙로 34",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-goraesikdang/",
+      "verified_blogger_count": 13,
+      "verified_post_count": 13,
+      "latest_post_date": "2026-11-10",
+      "latest_post_label": "2026.11.10",
+      "confidence": {
+        "key": "mostly",
+        "label": "대체로 맞음",
+        "reason": "오래된 객관 정보 재확인 필요 (브레이크타임)"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "free",
+        "no_break",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 5,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차 · 무료 주차 가능 · 진입 위치·차량 등록·적용 범위 현장 확인",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/quince1/224471037047",
+              "blog_name": "가치담다",
+              "post_id": "ev_79472ccc5043",
+              "confidence": 0.85
+            },
+            {
+              "quote": "건물 지하주차장 2시간 제공 🚘",
+              "post_month": "2026.03",
+              "source_url": "https://blog.naver.com/dbsekgml77/224198621621",
+              "blog_name": "따힛의 냠냠트립:)",
+              "post_id": "ev_fc3f41039ff3",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차는 무료로 가능합니다.",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/quince1/224471037047",
+              "blog_name": "가치담다",
+              "post_id": "ev_79472ccc5043",
+              "confidence": 0.85
+            },
+            {
+              "quote": "지하주차장은 식후에 등록하면 무료로 이용가능하다",
+              "post_month": "2025.09",
+              "source_url": "https://blog.naver.com/shinesun282/224027004140",
+              "blog_name": "다다랜드",
+              "post_id": "ev_b9a8df8ae9d5",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "주차 · 무료 주차 가능 · 진입 위치·차량 등록·적용 범위 현장 확인",
+        "post_month": "2026.11",
+        "source_url": "https://blog.naver.com/quince1/224471037047",
+        "blog_name": "가치담다"
+      },
+      "facts": {
+        "hours": {
+          "value": "월~토 10:30~21:00",
+          "quote": "영업시간 · 월~토 10:30~21:00 · 라스트오더 20:00",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/quince1/224471037047",
+          "blog_name": "가치담다"
+        },
+        "break_time": {
+          "value": "없음",
+          "quote": "21시(브레이크타임 없음)",
+          "post_month": "2025.08",
+          "source_url": "https://blog.naver.com/e7dk4/223980820206",
+          "blog_name": "맛따라&육아"
+        },
+        "closed_days": {
+          "value": "일요일",
+          "quote": "매달 첫째·셋째 일요일은 정기휴무예요.",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/quince1/224471037047",
+          "blog_name": "가치담다"
+        },
+        "parking_spec": {
+          "value": "무료 주차",
+          "quote": "주차는 무료로 가능합니다.",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/quince1/224471037047",
+          "blog_name": "가치담다"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": "자주식 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.11",
+      "lat": 36.484591826074265,
+      "lng": 127.25249268191182,
+      "kakao_place_url": "https://place.map.kakao.com/293362348"
+    },
+    {
+      "id": "sejong-saerom-gyeotehangeuru",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "곁에한그루",
+      "category": "cafe",
+      "category_name": "카페",
+      "subcategory": "카페",
+      "industry": "cafe_brunch",
+      "address_road": "세종특별자치시 새롬중앙로 62-15",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-gyeotehangeuru/",
+      "verified_blogger_count": 30,
+      "verified_post_count": 30,
+      "latest_post_date": "2026-11-04",
+      "latest_post_label": "2026.11.04",
+      "confidence": {
+        "key": "mixed",
+        "label": "엇갈림",
+        "reason": "후기 엇갈림 2개 (무료 주차 시간, 조용함)"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "free",
+        "easy",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 14,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "무엇보다 지하주차장을 이용할 수 있어 주차가 매우 편리하다는 점이 가장 먼저 마음에 들었고 새롬중학교 맞은편에 위치해 있어 찾기도 쉬웠답니다.",
+              "post_month": "2025.11",
+              "source_url": "https://blog.naver.com/blairoh/224085301834",
+              "blog_name": "썸머의 비밀 작업실♡",
+              "post_id": "ev_cbf58cb21f3f",
+              "confidence": 0.85
+            },
+            {
+              "quote": "무료주차가능/배달/포장주문 가능",
+              "post_month": "2025.11",
+              "source_url": "https://blog.naver.com/juju707/224082598238",
+              "blog_name": "Everyday Everything♬",
+              "post_id": "ev_1a4de1d75f5a",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 9,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "무료주차가능/배달/포장주문 가능",
+              "post_month": "2025.11",
+              "source_url": "https://blog.naver.com/juju707/224082598238",
+              "blog_name": "Everyday Everything♬",
+              "post_id": "ev_1a4de1d75f5a",
+              "confidence": 0.85
+            },
+            {
+              "quote": "카페 이용 고객에게는 무료 주차 제공",
+              "post_month": "2025.11",
+              "source_url": "https://blog.naver.com/primavera_diary/224063369931",
+              "blog_name": "떼르의 다이어리",
+              "post_id": "ev_07e64cb490f5",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.difficulty",
+          "label": "주차 쉬움",
+          "value": "easy",
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "새롬동 주차 편한 카페 찾는 분",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/raniddi/224464255574",
+              "blog_name": "잘 먹고 잘 노는 단란한 일상",
+              "post_id": "ev_db874e628e8f",
+              "confidence": 0.85
+            },
+            {
+              "quote": "무엇보다 지하주차장을 이용할 수 있어 주차가 매우 편리하다는 점이 가장 먼저 마음에 들었고 새롬중학교 맞은편에 위치해 있어 찾기도 쉬웠답니다.",
+              "post_month": "2025.11",
+              "source_url": "https://blog.naver.com/blairoh/224085301834",
+              "blog_name": "썸머의 비밀 작업실♡",
+              "post_id": "ev_cbf58cb21f3f",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.free_minutes",
+          "title": "무료 주차 시간",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": 90,
+              "label": "90분 무료",
+              "count": 7,
+              "quotes": [
+                {
+                  "quote": "참고로 곁에한그루 주차는 1시간 30분",
+                  "post_month": "2025.11",
+                  "source_url": "https://blog.naver.com/hanzzi2022/224061229465",
+                  "blog_name": "예비유부 은지다움",
+                  "post_id": "ev_b6b0e610d8ed",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": 60,
+              "label": "1시간 무료",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "무료주차 1시간반 추가시간주차는 따로 문의",
+                  "post_month": "2025.11",
+                  "source_url": "https://blog.naver.com/juju707/224082598238",
+                  "blog_name": "Everyday Everything♬",
+                  "post_id": "ev_1a4de1d75f5a",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "solo.quiet",
+          "title": "조용함",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": true,
+              "label": "조용",
+              "count": 8,
+              "quotes": [
+                {
+                  "quote": "요즘 일상이 답답해서 조용하고 예쁜 공간에서 제대로 힐링하고 싶었거든요.",
+                  "post_month": "2026.08",
+                  "source_url": "https://blog.naver.com/yemin-siblings/224389407183",
+                  "blog_name": "hilaros & yemin-siblings family",
+                  "post_id": "ev_f64b7c72c497",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": false,
+              "label": "조용하지 않음",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "점점 시끌벅적한 곳보다 이렇게 차분한 곳이 좋더라고요.",
+                  "post_month": "2026.11",
+                  "source_url": "https://blog.naver.com/raniddi/224464255574",
+                  "blog_name": "잘 먹고 잘 노는 단란한 일상",
+                  "post_id": "ev_db874e628e8f",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "무엇보다 지하주차장을 이용할 수 있어 주차가 매우 편리하다는 점이 가장 먼저 마음에 들었고 새롬중학교 맞은편에 위치해 있어 찾기도 쉬웠답니다.",
+        "post_month": "2025.11",
+        "source_url": "https://blog.naver.com/blairoh/224085301834",
+        "blog_name": "썸머의 비밀 작업실♡"
+      },
+      "facts": {
+        "hours": {
+          "value": "월~금 11:30~21:30 / 토 10:00~21:30",
+          "quote": "영업시간: 월~금 11:30~21:30 / 토 10:00~21:30",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/raniddi/224464255574",
+          "blog_name": "잘 먹고 잘 노는 단란한 일상"
+        },
+        "break_time": null,
+        "closed_days": {
+          "value": "매주일요일",
+          "quote": "매주일요일휴무",
+          "post_month": "2026.08",
+          "source_url": "https://blog.naver.com/yemin-siblings/224389407183",
+          "blog_name": "hilaros & yemin-siblings family"
+        },
+        "parking_spec": {
+          "value": "건물 주차장",
+          "quote": "건물내에 주차하고 1층으로 올라오면 가운데 뻥 뚫린 공간이 나오는데 그 공간을 바라보며 새뜸중 방면에 있다고 생각하면 찾기 쉽더라고요.",
+          "post_month": "2026.11",
+          "source_url": "https://blog.naver.com/raniddi/224464255574",
+          "blog_name": "잘 먹고 잘 노는 단란한 일상"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "비밀번호 없음",
+          "quote": "화장실 비밀번호는 없어용",
+          "post_month": "2025.01",
+          "source_url": "https://blog.naver.com/sejong_mukzzang/223724389267",
+          "blog_name": "세종시 먹짱일기"
+        }
+      },
+      "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.11",
+      "lat": 36.486880041992215,
+      "lng": 127.25155597917397,
+      "kakao_place_url": "https://place.map.kakao.com/1899808306"
+    },
+    {
+      "id": "sejong-saerom-pyeonbaekyeonga",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "편백연가 새롬점",
+      "category": "restaurant",
+      "category_name": "맛집",
+      "subcategory": "샤브샤브",
+      "industry": "meat",
+      "address_road": "세종특별자치시 새롬중앙로 34",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-pyeonbaekyeonga/",
+      "verified_blogger_count": 26,
+      "verified_post_count": 26,
+      "latest_post_date": "2026-09-10",
+      "latest_post_label": "2026.09.10",
+      "confidence": {
+        "key": "mostly",
+        "label": "대체로 맞음",
+        "reason": "오래된 객관 정보 재확인 필요 (영업시간, 주차 스펙, 화장실)"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "free",
+        "easy",
+        "quiet",
+        "parking_ok"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 11,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차 가능",
+              "post_month": "2026.07",
+              "source_url": "https://blog.naver.com/choa3187/224335439410",
+              "blog_name": "오늘도 초아 ᰔ",
+              "post_id": "ev_f52765288a37",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차가능",
+              "post_month": "2026.06",
+              "source_url": "https://blog.naver.com/nugu-/224301283327",
+              "blog_name": "누구랑 오디갔게? 누구랑 모했게?",
+              "post_id": "ev_a644adb73e3c",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free_minutes",
+          "label": "2시간 무료",
+          "value": 120,
+          "agree": 5,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "건물 내 지하주차장 2시간 무료",
+              "post_month": "2026.03",
+              "source_url": "https://blog.naver.com/gongdyoo/224223081778",
+              "blog_name": "공듀로그 | 작고 귀여운 하루",
+              "post_id": "ev_c07ffab788b5",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차는 2시간 무료로 카운터에 결제시 말씀하고 차량 등록하시면 됩니다",
+              "post_month": "2026.02",
+              "source_url": "https://blog.naver.com/go83250/224170113536",
+              "blog_name": "아몽하우스 | 육아•집꾸",
+              "post_id": "ev_96e8ca01fd6c",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.free",
+          "label": "무료주차",
+          "value": true,
+          "agree": 6,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "건물 내 지하주차장 2시간 무료",
+              "post_month": "2026.03",
+              "source_url": "https://blog.naver.com/gongdyoo/224223081778",
+              "blog_name": "공듀로그 | 작고 귀여운 하루",
+              "post_id": "ev_c07ffab788b5",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차는 2시간 무료로 카운터에 결제시 말씀하고 차량 등록하시면 됩니다",
+              "post_month": "2026.02",
+              "source_url": "https://blog.naver.com/go83250/224170113536",
+              "blog_name": "아몽하우스 | 육아•집꾸",
+              "post_id": "ev_96e8ca01fd6c",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "parking.difficulty",
+          "label": "주차 쉬움",
+          "value": "easy",
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차장도 여유있어서 편하게 방문할 수 있었어요.",
+              "post_month": "2026.07",
+              "source_url": "https://blog.naver.com/choa3187/224335439410",
+              "blog_name": "오늘도 초아 ᰔ",
+              "post_id": "ev_f52765288a37",
+              "confidence": 0.85
+            },
+            {
+              "quote": "36개월 미만은 무료에다가 가격도 괜찮고 주차도 좋아서 추천드립니다",
+              "post_month": "2026.01",
+              "source_url": "https://blog.naver.com/na_dra_gon/224160175878",
+              "blog_name": "Nadragon",
+              "post_id": "ev_7175bebe9e10",
+              "confidence": 0.85
+            }
+          ]
+        },
+        {
+          "code": "solo.quiet",
+          "label": "조용",
+          "value": true,
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "분위기도 깔끔해서 부모님 모시고 가거나 조용한 식사 자리가 필요할 때 방문하기 딱 좋은 곳이에요.",
+              "post_month": "2026.06",
+              "source_url": "https://blog.naver.com/goppah/224323894438",
+              "blog_name": "goppah님의블로그",
+              "post_id": "ev_aec9a240d855",
+              "confidence": 0.85
+            },
+            {
+              "quote": "이른시간이라 너무 조용해서 문닫은줄",
+              "post_month": "2026.06",
+              "source_url": "https://blog.naver.com/jsa317/224304331751",
+              "blog_name": "먹깨비우비네",
+              "post_id": "ev_f59ee5c2b7cf",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "주차 가능",
+        "post_month": "2026.07",
+        "source_url": "https://blog.naver.com/choa3187/224335439410",
+        "blog_name": "오늘도 초아 ᰔ"
+      },
+      "facts": {
+        "hours": {
+          "value": "11:00~21:00",
+          "quote": "영업시간: 11:00 - 21:00(라스트오더 20:00)",
+          "post_month": "2025.11",
+          "source_url": "https://blog.naver.com/mamihong/224083242795",
+          "blog_name": "Eat, Pray, Jump"
+        },
+        "break_time": {
+          "value": "15:30~17:00",
+          "quote": "브레이크타임 15:30 ~ 17:00 / 라스트오더 20:00",
+          "post_month": "2026.07",
+          "source_url": "https://blog.naver.com/choa3187/224335439410",
+          "blog_name": "오늘도 초아 ᰔ"
+        },
+        "closed_days": {
+          "value": "매주 월요일",
+          "quote": "매주 월요일 정기휴무",
+          "post_month": "2026.07",
+          "source_url": "https://blog.naver.com/choa3187/224335439410",
+          "blog_name": "오늘도 초아 ᰔ"
+        },
+        "parking_spec": {
+          "value": "건물 지하주차장 · 2시간 무료",
+          "quote": "건물 내 지하주차장 2시간 무료",
+          "post_month": "2026.03",
+          "source_url": "https://blog.naver.com/gongdyoo/224223081778",
+          "blog_name": "공듀로그 | 작고 귀여운 하루"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "건물화장실",
+          "quote": "건물화장실 ⭕",
+          "post_month": "2025.08",
+          "source_url": "https://blog.naver.com/rainbi92/223965920685",
+          "blog_name": "행복한 기록로그"
+        }
+      },
+      "parking_summary": "자주식 · 쉬움 · 무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.07",
+      "lat": 36.484591826074265,
+      "lng": 127.25249268191182,
+      "kakao_place_url": "https://place.map.kakao.com/992353043"
+    },
+    {
+      "id": "sejong-saerom-kapehata",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "카페하타 새롬점",
+      "category": "cafe",
+      "category_name": "카페",
+      "subcategory": "카페",
+      "industry": "cafe_brunch",
+      "address_road": "세종특별자치시 새롬남로 17",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-kapehata/",
+      "verified_blogger_count": 5,
+      "verified_post_count": 6,
+      "latest_post_date": "2026-12-24",
+      "latest_post_label": "2026.12.24",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 5명"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "quiet",
+        "parking_ok",
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "solo.quiet",
+          "label": "조용",
+          "value": true,
+          "agree": 3,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "음료값도 3천원대로 비싸지 않아서 조용히 나만의 시간을 갖고 싶을 때",
+              "post_month": "2026.11",
+              "source_url": "https://blog.naver.com/garden_for_wellness/224491705704",
+              "blog_name": "자본마마",
+              "post_id": "ev_022a44ab7ce1",
+              "confidence": 0.85
+            },
+            {
+              "quote": "조용하게 혼자 와서 책 읽기에도 좋은 장소인 것 같았어요.",
+              "post_month": "2025.07",
+              "source_url": "https://blog.naver.com/650primary/223925794920",
+              "blog_name": "정기청소 전문업체 청소스타! 1666-5759",
+              "post_id": "ev_43b771a248dc",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "음료값도 3천원대로 비싸지 않아서 조용히 나만의 시간을 갖고 싶을 때",
+        "post_month": "2026.11",
+        "source_url": "https://blog.naver.com/garden_for_wellness/224491705704",
+        "blog_name": "자본마마"
+      },
+      "facts": {
+        "hours": {
+          "value": "매일 24시간 무인카페 (연중무휴)",
+          "quote": "영업시간: 매일 24시간 무인카페 (연중무휴)",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/sogno767/224457287591",
+          "blog_name": "버배르's 우당탕탕"
+        },
+        "break_time": null,
+        "closed_days": {
+          "value": "연중무휴",
+          "quote": "영업시간: 매일 24시간 무인카페 (연중무휴)",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/sogno767/224457287591",
+          "blog_name": "버배르's 우당탕탕"
+        },
+        "parking_spec": {
+          "value": "무료 주차",
+          "quote": "주차: 무료",
+          "post_month": "2026.10",
+          "source_url": "https://blog.naver.com/sogno767/224457287591",
+          "blog_name": "버배르's 우당탕탕"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": "무료",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.10",
+      "lat": 36.4834428782409,
+      "lng": 127.249048505842,
+      "kakao_place_url": "https://place.map.kakao.com/1991273784"
+    },
+    {
+      "id": "sejong-saerom-seolbing",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "설빙 세종새롬점",
+      "category": "cafe",
+      "category_name": "카페",
+      "subcategory": "디저트카페",
+      "industry": "cafe_brunch",
+      "address_road": "세종특별자치시 새롬중앙로 51",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-seolbing/",
+      "verified_blogger_count": 13,
+      "verified_post_count": 14,
+      "latest_post_date": "2026-12-18",
+      "latest_post_label": "2026.12.18",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 13명"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "parking_ok",
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 6,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차장 : 에스월드빌딩 지하주차장",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/hyesu71/224370922711",
+              "blog_name": "우리의 추억 수첩",
+              "post_id": "ev_2a0f4d0d628f",
+              "confidence": 0.85
+            },
+            {
+              "quote": "덕분에 지하 주차장 이용 후",
+              "post_month": "2026.07",
+              "source_url": "https://blog.naver.com/mimdiary0/224346344605",
+              "blog_name": "Mimdiary_0 일상 :",
+              "post_id": "ev_8834efda2603",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "주차장 : 에스월드빌딩 지하주차장",
+        "post_month": "2026.08",
+        "source_url": "https://blog.naver.com/hyesu71/224370922711",
+        "blog_name": "우리의 추억 수첩"
+      },
+      "facts": {
+        "hours": {
+          "value": "11:00~22:30",
+          "quote": "영업시간 : 오전 11시~ 오후 10시30분",
+          "post_month": "2026.08",
+          "source_url": "https://blog.naver.com/hyesu71/224370922711",
+          "blog_name": "우리의 추억 수첩"
+        },
+        "break_time": null,
+        "closed_days": null,
+        "parking_spec": {
+          "value": "지하주차장",
+          "quote": "주차장 : 에스월드빌딩 지하주차장",
+          "post_month": "2026.08",
+          "source_url": "https://blog.naver.com/hyesu71/224370922711",
+          "blog_name": "우리의 추억 수첩"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": "자주식",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.08",
+      "lat": 36.485508907736,
+      "lng": 127.250495837454,
+      "kakao_place_url": "https://place.map.kakao.com/663398404"
+    },
+    {
+      "id": "sejong-saerom-kekirum",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "케키룸",
+      "category": "cafe",
+      "category_name": "카페",
+      "subcategory": "디저트카페",
+      "industry": "cafe_brunch",
+      "address_road": "세종특별자치시 새롬남로 102",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-kekirum/",
+      "verified_blogger_count": 8,
+      "verified_post_count": 8,
+      "latest_post_date": "2026-12-09",
+      "latest_post_label": "2026.12.09",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 8명"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "parking_ok",
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 5,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차가 꼭 필요하시다면 새뜸마을 12단지 지하주차장으로 들어오셔서 1206동 앞에 주차하신뒤 자전거 보관통로로 나오셔서 우측으로 오시면 됩니다!",
+              "post_month": "2026.12",
+              "source_url": "https://blog.naver.com/mogu_all/224510398306",
+              "blog_name": "모구 | 모든 걸 구경",
+              "post_id": "ev_3831769c3fff",
+              "confidence": 0.85
+            },
+            {
+              "quote": "주차: 아파트 주차장에 편하게 주차 가능",
+              "post_month": "2026.03",
+              "source_url": "https://blog.naver.com/beyondsunday/224223612908",
+              "blog_name": "LOVE WINS ALL",
+              "post_id": "ev_360b5d8b8265",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [],
+      "lead_quote": {
+        "quote": "주차가 꼭 필요하시다면 새뜸마을 12단지 지하주차장으로 들어오셔서 1206동 앞에 주차하신뒤 자전거 보관통로로 나오셔서 우측으로 오시면 됩니다!",
+        "post_month": "2026.12",
+        "source_url": "https://blog.naver.com/mogu_all/224510398306",
+        "blog_name": "모구 | 모든 걸 구경"
+      },
+      "facts": {
+        "hours": {
+          "value": "24시간 영업",
+          "quote": "영업시간 : 24시간 영업",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/mogu_all/224510398306",
+          "blog_name": "모구 | 모든 걸 구경"
+        },
+        "break_time": null,
+        "closed_days": null,
+        "parking_spec": {
+          "value": "지하주차장",
+          "quote": "계단올라가기x, 지하주차장에서 외부로 나가는 문이 있음",
+          "post_month": "2026.12",
+          "source_url": "https://blog.naver.com/mogu_all/224510398306",
+          "blog_name": "모구 | 모든 걸 구경"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "반려동물 동반, 포장, 무선 인터넷, 남/녀 화장실 구분, 예약",
+          "post_month": "2025.05",
+          "source_url": "https://blog.naver.com/ddomorr/223859479128",
+          "blog_name": "또머월드"
+        }
+      },
+      "parking_summary": "자주식",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.12",
+      "lat": 36.4838778389899,
+      "lng": 127.25851090299284,
+      "kakao_place_url": "https://place.map.kakao.com/1223076053"
+    },
+    {
+      "id": "sejong-saerom-kapejandi",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "카페잔디",
+      "category": "cafe",
+      "category_name": "카페",
+      "subcategory": "카페",
+      "industry": "cafe_brunch",
+      "address_road": "세종특별자치시 새롬로 32",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-kapejandi/",
+      "verified_blogger_count": 4,
+      "verified_post_count": 4,
+      "latest_post_date": "2026-09-23",
+      "latest_post_label": "2026.09.23",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 4명"
+      },
+      "solo_label": "정보 없음",
+      "solo_available": false,
+      "parking_available": true,
+      "filters": [
+        "self",
+        "parking_ok",
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "parking.type",
+          "label": "자주식",
+          "value": "self",
+          "agree": 2,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "주차가능",
+              "post_month": "2025.07",
+              "source_url": "https://blog.naver.com/nanksoj/223940106571",
+              "blog_name": "관찰모음.zip",
+              "post_id": "ev_8b47ecb5648c",
+              "confidence": 0.85
+            },
+            {
+              "quote": "건물상가 주차장 이용가능",
+              "post_month": "2025.05",
+              "source_url": "https://blog.naver.com/sujeong55_/223872690736",
+              "blog_name": "aAenglog",
+              "post_id": "ev_e7fb844eb4e4",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "solo.quiet",
+          "title": "조용함",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": true,
+              "label": "조용",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "차분한 분위기, 맛있는 음료, 그리고 편하게 앉아 이야기할 수 있는 공간.",
+                  "post_month": "2026.09",
+                  "source_url": "https://blog.naver.com/air459/224420861627",
+                  "blog_name": "오늘도 둘이서",
+                  "post_id": "ev_4673fd4e6c1a",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": false,
+              "label": "조용하지 않음",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "카페가 너무 시끄럽거나 사람이 계속 오가는 곳에서는 대화에 집중하기 어려울 때가 있는데, 이날 카페 잔디에서는 차분하게 앉아 이야기하기 좋았습니다.",
+                  "post_month": "2026.09",
+                  "source_url": "https://blog.naver.com/air459/224420861627",
+                  "blog_name": "오늘도 둘이서",
+                  "post_id": "ev_4673fd4e6c1a",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "주차가능",
+        "post_month": "2025.07",
+        "source_url": "https://blog.naver.com/nanksoj/223940106571",
+        "blog_name": "관찰모음.zip"
+      },
+      "facts": {
+        "hours": {
+          "value": "10:00~20:00",
+          "quote": "영업시간 10:00 - 20:00",
+          "post_month": "2025.05",
+          "source_url": "https://blog.naver.com/sujeong55_/223872690736",
+          "blog_name": "aAenglog"
+        },
+        "break_time": null,
+        "closed_days": {
+          "value": "수요일, 토요일",
+          "quote": "수요일, 토요일 정기 휴무",
+          "post_month": "2025.09",
+          "source_url": "https://blog.naver.com/pongbin/224010529633",
+          "blog_name": "빈 일상 기록"
+        },
+        "parking_spec": {
+          "value": "상가 주차장",
+          "quote": "건물상가 주차장 이용가능",
+          "post_month": "2025.05",
+          "source_url": "https://blog.naver.com/sujeong55_/223872690736",
+          "blog_name": "aAenglog"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": null
+      },
+      "parking_summary": "자주식",
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2025.09",
+      "lat": 36.487210531130714,
+      "lng": 127.25548423607731,
+      "kakao_place_url": "https://place.map.kakao.com/591928895"
+    },
+    {
+      "id": "sejong-saerom-saendeurum",
+      "area_id": "sejong-saerom",
+      "area_name": "세종 새롬동",
+      "area_short": "새롬동",
+      "name": "샌드룸",
+      "category": "cafe",
+      "category_name": "카페",
+      "subcategory": "카페",
+      "industry": "cafe_brunch",
+      "address_road": "세종특별자치시 새롬중앙1로 13",
+      "address_detail": "",
+      "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-saerom-saendeurum/",
+      "verified_blogger_count": 28,
+      "verified_post_count": 28,
+      "latest_post_date": "2026-09-02",
+      "latest_post_label": "2026.09.02",
+      "confidence": {
+        "key": "low",
+        "label": "정보 부족",
+        "reason": "확인된 항목 1개 · 서로 다른 후기 28명"
+      },
+      "solo_label": "혼밥 가능",
+      "solo_available": true,
+      "parking_available": false,
+      "filters": [
+        "solo_ok",
+        "solo_avail",
+        "low_info"
+      ],
+      "tags": [
+        {
+          "code": "solo.solo_ok",
+          "label": "혼밥 가능",
+          "value": true,
+          "agree": 4,
+          "state": "confirmed",
+          "quotes": [
+            {
+              "quote": "좌석도 꽤 여러 개 마련되어 있어서 혼자 방문해서 간단하게 식사하거나 친구와 함께 세종브런치를 즐기기에도 괜찮아 보였어요.",
+              "post_month": "2026.08",
+              "source_url": "https://blog.naver.com/imas6601/224386912489",
+              "blog_name": "하트하트의 일상블로그",
+              "post_id": "ev_dc5217f00194",
+              "confidence": 0.85
+            },
+            {
+              "quote": "아늑하고 깔끔한 내부 덕분에 혼밥이나 간단한 브런치를 즐기기에도 좋고, 포장 손님들도 꾸준히 방문하는 모습이 보였답니다.",
+              "post_month": "2026.07",
+              "source_url": "https://blog.naver.com/beyondsunday/224336215628",
+              "blog_name": "LOVE WINS ALL",
+              "post_id": "ev_8253a3d4efff",
+              "confidence": 0.85
+            }
+          ]
+        }
+      ],
+      "disputed": [
+        {
+          "code": "parking.type",
+          "title": "주차 유형",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "self",
+              "label": "자주식",
+              "count": 8,
+              "quotes": [
+                {
+                  "quote": "주차: 새뜸마을6단지 주차장 이용",
+                  "post_month": "2026.08",
+                  "source_url": "https://blog.naver.com/eungggg_lee/224388416741",
+                  "blog_name": "인플루언저리은지짱",
+                  "post_id": "ev_e1c0d24970a1",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "none",
+              "label": "주차 불가",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "특히 세종브런치를 먹으러 갈 때 주차가 어려우면 은근히 번거로운데, 여기는 차량으로 방문하기에도 괜찮았답니다.",
+                  "post_month": "2026.08",
+                  "source_url": "https://blog.naver.com/imas6601/224386912489",
+                  "blog_name": "하트하트의 일상블로그",
+                  "post_id": "ev_dc5217f00194",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "public",
+              "label": "공영주차장",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "대중교통이 가능하시다면 이용하시거나 근처 공영주차장에 주차해주세요.",
+                  "post_month": "2026.07",
+                  "source_url": "https://blog.naver.com/lovelyblueocean3/224348946316",
+                  "blog_name": "둘이서 만든 여섯 빛깔 보물",
+                  "post_id": "ev_563f68945a64",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "parking.difficulty",
+          "title": "주차 난이도",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": "hard",
+              "label": "주차 어려움",
+              "count": 2,
+              "quotes": [
+                {
+                  "quote": "특히 세종브런치를 먹으러 갈 때 주차가 어려우면 은근히 번거로운데, 여기는 차량으로 방문하기에도 괜찮았답니다.",
+                  "post_month": "2026.08",
+                  "source_url": "https://blog.naver.com/imas6601/224386912489",
+                  "blog_name": "하트하트의 일상블로그",
+                  "post_id": "ev_dc5217f00194",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": "easy",
+              "label": "주차 쉬움",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "차를 가지고 방문했는데 주차도 편리해서 좋았고, 매장 좌석도 생각보다 꽤 많아서 여유롭게 앉아 시간을 보내기 좋았던 새롬동 샌드위치 카페였답니다.",
+                  "post_month": "2026.08",
+                  "source_url": "https://blog.naver.com/imas6601/224386912489",
+                  "blog_name": "하트하트의 일상블로그",
+                  "post_id": "ev_dc5217f00194",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "code": "solo.quiet",
+          "title": "조용함",
+          "state": "disputed",
+          "sides": [
+            {
+              "value": true,
+              "label": "조용",
+              "count": 10,
+              "quotes": [
+                {
+                  "quote": "신선함 가득한 샌드위치로 완성하는 완벽하게 조용한 브런치.",
+                  "post_month": "2026.09",
+                  "source_url": "https://blog.naver.com/yemin-siblings/224398158218",
+                  "blog_name": "hilaros & yemin-siblings family",
+                  "post_id": "ev_0fe0d498c41d",
+                  "confidence": 0.85
+                }
+              ]
+            },
+            {
+              "value": false,
+              "label": "조용하지 않음",
+              "count": 1,
+              "quotes": [
+                {
+                  "quote": "테이블마다 깔끔하게 세팅되어 있고 아기자기한 소품들 보는 재미도 쏠쏠해서 시끄러운 카페가 부담스러우셨던 분들께 강추해 드려요.",
+                  "post_month": "2026.09",
+                  "source_url": "https://blog.naver.com/yemin-siblings/224398158218",
+                  "blog_name": "hilaros & yemin-siblings family",
+                  "post_id": "ev_0fe0d498c41d",
+                  "confidence": 0.85
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lead_quote": {
+        "quote": "좌석도 꽤 여러 개 마련되어 있어서 혼자 방문해서 간단하게 식사하거나 친구와 함께 세종브런치를 즐기기에도 괜찮아 보였어요.",
+        "post_month": "2026.08",
+        "source_url": "https://blog.naver.com/imas6601/224386912489",
+        "blog_name": "하트하트의 일상블로그"
+      },
+      "facts": {
+        "hours": {
+          "value": "월~금 07:30~19:00",
+          "quote": "영업시간 : 월~금 7:30 ~19:00",
+          "post_month": "2026.09",
+          "source_url": "https://blog.naver.com/yemin-siblings/224398158218",
+          "blog_name": "hilaros & yemin-siblings family"
+        },
+        "break_time": null,
+        "closed_days": {
+          "value": "매주 일요일",
+          "quote": "매주 일요일 정기휴무",
+          "post_month": "2026.08",
+          "source_url": "https://blog.naver.com/eungggg_lee/224388416741",
+          "blog_name": "인플루언저리은지짱"
+        },
+        "parking_spec": {
+          "value": "지하주차장",
+          "quote": "저는 자리가 없어서 후문으로 들어와서 아파트 지하주차장에 주차했어요",
+          "post_month": "2026.08",
+          "source_url": "https://blog.naver.com/eungggg_lee/224388416741",
+          "blog_name": "인플루언저리은지짱"
+        },
+        "counter_seat": {
+          "value": "unknown"
+        },
+        "solo_seat": {
+          "value": "unknown"
+        },
+        "restroom": {
+          "value": "남녀 구분",
+          "quote": "남녀 화장실 구분",
+          "post_month": "2026.07",
+          "source_url": "https://blog.naver.com/beyondsunday/224336215628",
+          "blog_name": "LOVE WINS ALL"
+        }
+      },
+      "parking_summary": null,
+      "youtube": null,
+      "gov_spend": null,
+      "latest_fact_month": "2026.09",
+      "lat": 36.484814414688465,
+      "lng": 127.25035299053644,
+      "kakao_place_url": "https://place.map.kakao.com/1414257338"
+    }
+  ]
+}
