@@ -633,7 +633,8 @@ main { padding-top: 8px; padding-bottom: 24px; }
     align-items: center;
     justify-content: center;
     min-width: 54px;
-    height: 40px;
+    height: 44px;
+    min-height: 44px;
     padding: 0 14px;
     border: 1px solid var(--line-strong);
     border-radius: 999px;
@@ -684,7 +685,7 @@ main { padding-top: 8px; padding-bottom: 24px; }
 
 @media (min-width: 1024px) {
   /* PC: 좌측 목록(2열) + 우측 sticky 지도 */
-  .browse { grid-template-columns: minmax(0, 1fr) clamp(380px, 34vw, 560px); gap: 20px; }
+  .browse { grid-template-columns: minmax(0, 1fr) clamp(380px, 34vw, 560px); gap: 24px; }
   .list-col { grid-column: 1; grid-row: 1; }
   .map-panel { grid-column: 2; grid-row: 1; position: sticky; top: 76px; }
   .places-map { height: calc(100vh - 124px); min-height: 520px; }
@@ -1850,4 +1851,176 @@ main { padding-top: 8px; padding-bottom: 24px; }
   .home-search-input { font-size: 15px; }
   .conf-meta { flex-direction: column; gap: 4px; }
   .source-row { font-size: 12px; }
+}
+
+/* ================= M23.5 — 요소 배치 검토 반영(P1 4 · P2 5 · 표기 통일) ================= */
+/* P2-5/6: 정렬선 1개 — 기본 컨테이너 1040px, 목록 페이지만 넓게(헤더·본문·푸터 같은 규칙) */
+.wrap { max-width: 1040px; padding: 0 24px; }
+.page-list .wrap { max-width: 1680px; }
+.home-wrap, .wrap-narrow { max-width: 1040px; }
+
+/* P1-3: 터치 영역 44px 기준(PC·모바일 공통) */
+.site-nav a { height: 44px; min-height: 44px; padding: 0 14px; border-radius: 10px; }
+.site-nav a[aria-current="page"] {
+  background: transparent;
+  color: var(--accent-ink);
+  font-weight: 800;
+  border-radius: 0;
+  box-shadow: inset 0 -3px 0 0 var(--accent);
+}
+.chip { height: 44px; min-height: 44px; padding: 0 16px; }
+.filter-row .chip { height: 44px; min-height: 44px; padding: 0 12px; font-size: 13px; }
+.vchip { height: 44px; min-height: 44px; padding: 0 14px; font-size: 13px; }
+.btn-reset, .filter-panel .btn-reset { height: 44px; min-height: 44px; padding: 0 14px; font-size: 13px; }
+.saved-chip, .detail-toggle { height: 44px; min-height: 44px; padding: 0 14px; font-size: 13px; }
+.near-btn, .search-box { height: 44px; min-height: 44px; }
+.back-link { height: 44px; min-height: 44px; }
+.cond-pill { height: 44px; min-height: 44px; padding: 0 14px; }
+.hero-bookmark { height: 44px; min-height: 44px; padding: 0 16px; }
+.foot-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; }
+
+/* P2-9: 개수 배지(877곳)는 알약 대신 구분선+보조 텍스트 — 현재 메뉴(밑줄 탭)와 분리 */
+.count-badge {
+  height: auto;
+  padding: 0 0 0 16px;
+  margin-left: 4px;
+  border-left: 1px solid var(--line-strong);
+  border-radius: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 650;
+}
+.count-badge.admin-tag {
+  height: 28px;
+  padding: 0 10px;
+  border-left: 0;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff;
+}
+
+/* P2-9/6: 푸터 — 구분점 제거(flex-wrap+gap), PC 2열(왼쪽 브랜드·안내 / 오른쪽 링크) */
+.site-footer { margin-top: 48px; padding: 24px 0 32px; }
+.footer-in {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 24px;
+  row-gap: 8px;
+}
+.foot-brand { grid-column: 1; grid-row: 1; }
+.foot-note { grid-column: 1; grid-row: 2; }
+.foot-links {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0 16px;
+}
+
+/* P2-7/6: 홈 간격 리듬 8/16/24 · 본문 1040px */
+.page-home .home-hero { padding: 48px 0 24px; }
+.home-search { margin: 24px 0 0; }
+.home-quick { margin: 24px 0 0; padding: 16px 24px; gap: 16px; }
+.quick-btns { gap: 8px; }
+.quick-btn { height: 44px; min-height: 44px; padding: 0 16px; }
+.recent-card { margin-top: 24px; padding: 24px 24px 0; }
+.recent-card .section-title { margin-bottom: 16px; }
+.recent-list { margin: 0 -24px; }
+.recent-list a { padding: 16px 24px; }
+.more-link { margin: 0 -24px; }
+
+/* P2-7: 목록 간격 리듬 · P1-2 스크롤 힌트 · P1-4 방문시각 통합/1칩 행 묶음 */
+.list-head { padding: 24px 0 0; }
+.search-row { margin: 16px 0 0; }
+.filter-panel { margin: 16px 0 8px; padding: 16px; }
+.filter-row { gap: 8px; }
+.filter-row + .filter-row { margin-top: 8px; }
+.filter-row-industry { padding-bottom: 16px; }
+.filter-group-label { width: 44px; }
+.chips-scroller, .visit-chips { gap: 8px; padding: 2px 16px 2px 0; }
+.chips-scroller.chips-wrap { flex-wrap: wrap; overflow: visible; padding-right: 0; }
+.chips-scroller.has-overflow, .visit-chips.has-overflow {
+  -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 28px), transparent 100%);
+  mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 28px), transparent 100%);
+}
+.visit-bar { margin: 8px 0 0; gap: 8px; flex-wrap: wrap; }
+.visit-label { width: 44px; font-size: 12px; font-weight: 750; }
+.filter-toolbar { gap: 8px; margin-top: 16px; }
+.detail-filters { margin-top: 16px; padding-top: 16px; }
+.detail-filters .filter-row + .filter-row { margin-top: 8px; }
+.detail-single-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.detail-filters .detail-single-row .filter-row + .filter-row { margin-top: 0; }
+.filter-row-single { flex-direction: column; align-items: flex-start; gap: 4px; }
+.filter-row-single .filter-group-label { width: auto; font-size: 11.5px; }
+.detail-filters .filter-row-single .chip { padding: 0 10px; }
+.filter-row-single .chips-scroller { flex: 0 1 auto; overflow: visible; padding-right: 0; }
+
+/* P2-8: 결과 수·정렬 한 줄 고정 */
+.meta-row { flex-wrap: nowrap; align-items: center; gap: 8px; margin: 8px 0 16px; }
+.result-count { white-space: nowrap; }
+.sort-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+
+/* P2-8: 카드 — 오른쪽 액션 레일(찜 44×44 + 화살표 같은 축), 밀도 정리 */
+.card-list { gap: 16px; }
+.card-link { padding: 16px 56px 16px 16px; gap: 8px; }
+.card-status-row, .card-top { padding-right: 0; }
+.card-sub { margin: -4px 0 0; }
+.card-facts { gap: 8px; }
+.card-rail {
+  position: absolute;
+  z-index: 2;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  pointer-events: none;
+}
+.card-rail .card-bookmark {
+  position: static;
+  pointer-events: auto;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+}
+.card-rail .card-go {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 40px;
+  color: var(--faint);
+  font-size: 20px;
+  line-height: 1;
+}
+
+@media (max-width: 767px) {
+  .footer-in { grid-template-columns: 1fr; }
+  .foot-links { grid-column: 1; grid-row: auto; justify-content: flex-start; margin-top: 8px; }
+}
+
+@media (max-width: 640px) {
+  .wrap { padding: 0 16px; }
+  .site-nav a { padding: 0 10px; }
+  .header-in { gap: 6px; }
+  .count-badge { padding-left: 8px; margin-left: 0; font-size: 12px; }
+  .page-home .home-hero { padding: 32px 0 16px; }
+  .home-quick { padding: 16px; }
+  .recent-card { padding: 16px 16px 0; }
+  .recent-card .section-title { margin-bottom: 8px; }
+  .recent-list, .more-link { margin-left: -16px; margin-right: -16px; }
+  .recent-list a { padding: 16px; }
+  .filter-panel { padding: 16px; }
+  .filter-group-label, .visit-label { width: 40px; font-size: 11.5px; }
+  .filter-row .chip { padding: 0 12px; font-size: 12.5px; }
+  .card-link { padding: 16px 56px 16px 16px; }
+  .sort-label { order: 0; flex: 0 1 auto; margin: 0 0 0 auto; }
+  .near-btn { padding: 0 12px; }
 }

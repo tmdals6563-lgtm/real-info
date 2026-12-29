@@ -257,11 +257,28 @@
     }
   }
 
+  /* M23.5: 가로 스크롤 칩 행 — 넘칠 때만 오른쪽 페이드 힌트(.has-overflow) 표시 */
+  var chipScrollers = Array.prototype.slice.call(document.querySelectorAll('.chips-scroller, .visit-chips'));
+  function updateChipScroller(el) {
+    if (!el || el.offsetParent === null) return;
+    var overflow = el.scrollWidth - el.clientWidth;
+    var atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 1;
+    el.classList.toggle('has-overflow', overflow > 1 && !atEnd);
+  }
+  function updateChipScrollers() {
+    chipScrollers.forEach(updateChipScroller);
+  }
+  chipScrollers.forEach(function (el) {
+    el.addEventListener('scroll', function () { updateChipScroller(el); }, { passive: true });
+  });
+  window.addEventListener('resize', updateChipScrollers);
+
   function setDetailOpen(open) {
     if (!detailToggle || !detailFilters) return;
     detailFilters.hidden = !open;
     detailToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     detailToggle.classList.toggle('is-open', open);
+    updateChipScrollers();
   }
 
   function showToast(message) {
@@ -1065,6 +1082,7 @@
 
     lastVisible = visible;
     syncMap(visible);
+    updateChipScrollers();
   }
 
   chipButtons.forEach(function (btn) {
@@ -1277,6 +1295,10 @@
   setDetailOpen(selected.length > 0);
   syncMapControls();
   apply();
+  updateChipScrollers();
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(updateChipScrollers);
+  }
   /* M23: 지도는 항상 화면에 보인다(PC 우측 고정 / 모바일 상단 컴팩트) — 목록 렌더 뒤 바로 초기화 */
   initMap();
 })();
