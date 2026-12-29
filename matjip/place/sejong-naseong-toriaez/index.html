@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#F6F7F9">
 <link rel="stylesheet" href="/real-info/assets/fonts/pretendard/pretendard-dynamic-subset.css">
-<link rel="stylesheet" href="/real-info/assets/style.css?v=20261229m19">
+<link rel="stylesheet" href="/real-info/assets/style.css?v=20261229m20">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Restaurant", "@id": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-toriaez/#place", "name": "토리아에즈 세종점", "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-toriaez/", "parentOrganization": {"@type": "WebSite", "name": "진짜 정보", "url": "https://tmdals6563-lgtm.github.io/real-info/"}, "geo": {"@type": "GeoCoordinates", "latitude": 36.4900929439966, "longitude": 127.257760372507}, "hasMap": "https://place.map.kakao.com/1554850295", "address": {"@type": "PostalAddress", "streetAddress": "세종특별자치시 나성로 125-16 스타타워 1층 102호", "addressLocality": "세종특별자치시", "addressCountry": "KR"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "진짜 정보", "item": "https://tmdals6563-lgtm.github.io/real-info/"}, {"@type": "ListItem", "position": 2, "name": "진짜 맛집", "item": "https://tmdals6563-lgtm.github.io/real-info/matjip/"}, {"@type": "ListItem", "position": 3, "name": "세종 나성동", "item": "https://tmdals6563-lgtm.github.io/real-info/matjip/area/sejong-naseong/"}, {"@type": "ListItem", "position": 4, "name": "토리아에즈 세종점", "item": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-naseong-toriaez/"}]}]}</script>
 </head>
 <body class="page-place">
@@ -27,7 +27,7 @@
       <span class="brand-en">real-info</span><span class="brand-dot" aria-hidden="true">·</span><span class="brand-ko">진짜 정보</span>
     </a>
     <nav class="site-nav" aria-label="주 메뉴">
-      <a href="/real-info/matjip/" aria-current="page">진짜 맛집</a>
+      <a href="/real-info/matjip/" aria-current="page">맛집·카페</a>
       <a href="/real-info/cafe/">진짜 카페</a>
     </nav>
   </div>
@@ -73,7 +73,12 @@
   </header>
 
   <section class="map-card" aria-label="위치 지도">
-    <div id="place-map" class="place-map" data-lat="36.4900929439966" data-lng="127.257760372507" data-name="토리아에즈 세종점" data-url="/real-info/matjip/place/sejong-naseong-toriaez/"></div>
+    <div class="map-frame">
+      <div class="map-loading" id="place-map-loading">
+        <p class="map-loading-msg" role="status">지도를 불러오는 중…</p>
+      </div>
+      <div id="place-map" class="place-map" data-lat="36.4900929439966" data-lng="127.257760372507" data-name="토리아에즈 세종점" data-url="/real-info/matjip/place/sejong-naseong-toriaez/"></div>
+    </div>
     <p class="map-fallback" id="place-map-fallback" hidden>지도 미리보기를 불러오지 못했습니다. 위 ‘카카오맵 길찾기’로 위치를 확인하세요.</p>
   </section>
 
@@ -92,8 +97,8 @@
     </div>
 <div class="spec-vote" data-vote-group="hours">
   <span class="vote-recheck" data-recheck-for="hours" hidden>재확인 필요</span>
-  <button type="button" class="thumb-btn thumb-yes" data-vote="yes" data-target-key="hours" aria-label="맞아요" aria-pressed="false" title="영업시간 맞아요"><span class="thumb-ico" aria-hidden="true">👍</span><span class="thumb-count" data-count="yes"></span></button>
-  <button type="button" class="thumb-btn thumb-no" data-vote="no" data-target-key="hours" aria-label="달라요" aria-pressed="false" title="영업시간 달라요"><span class="thumb-ico" aria-hidden="true">👎</span><span class="thumb-count" data-count="no"></span></button>
+  <button type="button" class="thumb-btn thumb-yes" data-vote="yes" data-target-key="hours" aria-label="영업시간 맞아요" aria-pressed="false" title="영업시간 맞아요"><span class="thumb-ico" aria-hidden="true">👍</span><span class="thumb-count" data-count="yes"></span></button>
+  <button type="button" class="thumb-btn thumb-no" data-vote="no" data-target-key="hours" aria-label="영업시간 달라요" aria-pressed="false" title="영업시간 달라요"><span class="thumb-ico" aria-hidden="true">👎</span><span class="thumb-count" data-count="no"></span></button>
   <span class="vote-msg" data-vote-msg="hours" role="status" aria-live="polite"></span>
 </div>  </div>
   <blockquote class="spec-quote">영업시간 : 월~목 17:30 ~ 02:00 / 금·토 17:30 ~ 02:30 / 일 17:30 ~ 01:00</blockquote>
@@ -130,8 +135,8 @@
     </div>
 <div class="spec-vote" data-vote-group="parking_spec">
   <span class="vote-recheck" data-recheck-for="parking_spec" hidden>재확인 필요</span>
-  <button type="button" class="thumb-btn thumb-yes" data-vote="yes" data-target-key="parking_spec" aria-label="맞아요" aria-pressed="false" title="주차 스펙 맞아요"><span class="thumb-ico" aria-hidden="true">👍</span><span class="thumb-count" data-count="yes"></span></button>
-  <button type="button" class="thumb-btn thumb-no" data-vote="no" data-target-key="parking_spec" aria-label="달라요" aria-pressed="false" title="주차 스펙 달라요"><span class="thumb-ico" aria-hidden="true">👎</span><span class="thumb-count" data-count="no"></span></button>
+  <button type="button" class="thumb-btn thumb-yes" data-vote="yes" data-target-key="parking_spec" aria-label="주차 스펙 맞아요" aria-pressed="false" title="주차 스펙 맞아요"><span class="thumb-ico" aria-hidden="true">👍</span><span class="thumb-count" data-count="yes"></span></button>
+  <button type="button" class="thumb-btn thumb-no" data-vote="no" data-target-key="parking_spec" aria-label="주차 스펙 달라요" aria-pressed="false" title="주차 스펙 달라요"><span class="thumb-ico" aria-hidden="true">👎</span><span class="thumb-count" data-count="no"></span></button>
   <span class="vote-msg" data-vote-msg="parking_spec" role="status" aria-live="polite"></span>
 </div>  </div>
   <blockquote class="spec-quote">주차: 건물 지하 주차장 또는 인근 공영주차장 이용 가능하다는 후기가 있어요.</blockquote>
@@ -212,8 +217,8 @@
     </div>
 <div class="spec-vote" data-vote-group="counter_seat">
   <span class="vote-recheck" data-recheck-for="counter_seat" hidden>재확인 필요</span>
-  <button type="button" class="thumb-btn thumb-yes" data-vote="yes" data-target-key="counter_seat" aria-label="맞아요" aria-pressed="false" title="다찌·카운터석 맞아요"><span class="thumb-ico" aria-hidden="true">👍</span><span class="thumb-count" data-count="yes"></span></button>
-  <button type="button" class="thumb-btn thumb-no" data-vote="no" data-target-key="counter_seat" aria-label="달라요" aria-pressed="false" title="다찌·카운터석 달라요"><span class="thumb-ico" aria-hidden="true">👎</span><span class="thumb-count" data-count="no"></span></button>
+  <button type="button" class="thumb-btn thumb-yes" data-vote="yes" data-target-key="counter_seat" aria-label="다찌·카운터석 맞아요" aria-pressed="false" title="다찌·카운터석 맞아요"><span class="thumb-ico" aria-hidden="true">👍</span><span class="thumb-count" data-count="yes"></span></button>
+  <button type="button" class="thumb-btn thumb-no" data-vote="no" data-target-key="counter_seat" aria-label="다찌·카운터석 달라요" aria-pressed="false" title="다찌·카운터석 달라요"><span class="thumb-ico" aria-hidden="true">👎</span><span class="thumb-count" data-count="no"></span></button>
   <span class="vote-msg" data-vote-msg="counter_seat" role="status" aria-live="polite"></span>
 </div>  </div>
   <blockquote class="spec-quote">전구 조명과 다찌석</blockquote>
@@ -262,8 +267,8 @@
       <span class="tag-votes-title">태그 평가</span>
 <div class="tag-vote" data-vote-group="solo_ok">
 <span class="tag-vote-label">혼밥 가능</span>  <span class="vote-recheck" data-recheck-for="solo_ok" hidden>재확인 필요</span>
-  <button type="button" class="thumb-btn thumb-yes" data-vote="yes" data-target-key="solo_ok" aria-label="맞아요" aria-pressed="false" title="혼밥 가능 맞아요"><span class="thumb-ico" aria-hidden="true">👍</span><span class="thumb-count" data-count="yes"></span></button>
-  <button type="button" class="thumb-btn thumb-no" data-vote="no" data-target-key="solo_ok" aria-label="달라요" aria-pressed="false" title="혼밥 가능 달라요"><span class="thumb-ico" aria-hidden="true">👎</span><span class="thumb-count" data-count="no"></span></button>
+  <button type="button" class="thumb-btn thumb-yes" data-vote="yes" data-target-key="solo_ok" aria-label="혼밥 가능 맞아요" aria-pressed="false" title="혼밥 가능 맞아요"><span class="thumb-ico" aria-hidden="true">👍</span><span class="thumb-count" data-count="yes"></span></button>
+  <button type="button" class="thumb-btn thumb-no" data-vote="no" data-target-key="solo_ok" aria-label="혼밥 가능 달라요" aria-pressed="false" title="혼밥 가능 달라요"><span class="thumb-ico" aria-hidden="true">👎</span><span class="thumb-count" data-count="no"></span></button>
   <span class="vote-msg" data-vote-msg="solo_ok" role="status" aria-live="polite"></span>
 </div>    </div>
     <p class="community-fallback" id="community-fallback" hidden>커뮤니티 정보를 불러오지 못했어요. 잠시 후 다시 시도해 주세요.</p>
@@ -516,16 +521,16 @@
   <div class="wrap footer-in">
     <p class="foot-brand"><span class="brand-en">real-info</span><span class="brand-dot" aria-hidden="true">·</span>진짜 정보</p>
     <p class="foot-note">블로그 후기를 교차 확인한 요약입니다. 방문 전 실제 운영·주차 조건을 확인하세요.</p>
-    <p class="foot-links"><a href="/real-info/">홈</a><span aria-hidden="true">·</span><a href="/real-info/matjip/">진짜 맛집</a><span aria-hidden="true">·</span><a href="/real-info/cafe/">진짜 카페</a><span aria-hidden="true">·</span><a href="/real-info/report/">제보·정정</a></p>
+    <p class="foot-links"><a href="/real-info/">홈</a><span aria-hidden="true">·</span><a href="/real-info/matjip/">진짜 맛집</a><span aria-hidden="true">·</span><a href="/real-info/cafe/">진짜 카페</a><span aria-hidden="true">·</span><a href="/real-info/report/">제보·정정</a><span aria-hidden="true">·</span><a href="/real-info/privacy/">개인정보처리방침</a><span aria-hidden="true">·</span><a href="/real-info/privacy/#sources">데이터 출처 안내</a></p>
   </div>
 </footer>
-<script src="/real-info/assets/foot-tap.js?v=20261229m19" defer></script>
+<script src="/real-info/assets/foot-tap.js?v=20261229m20" defer></script>
 <script id="community-config" type="application/json">{"api_base": "https://real-info-api.smcom12.workers.dev", "mode": "place", "place_id": "sejong-naseong-toriaez", "vote_targets": ["solo_ok", "counter_seat", "parking_spec", "hours"]}</script>
 <script id="place-hours" type="application/json">{"id": "sejong-naseong-toriaez", "hours": {"hours_known": true, "break_known": false, "closed_known": false, "days": {"mon": {"closed": false, "intervals": [["17:30", "26:00"]], "breaks": [], "note": ""}, "tue": {"closed": false, "intervals": [["17:30", "26:00"]], "breaks": [], "note": ""}, "wed": {"closed": false, "intervals": [["17:30", "26:00"]], "breaks": [], "note": ""}, "thu": {"closed": false, "intervals": [["17:30", "26:00"]], "breaks": [], "note": ""}, "fri": {"closed": false, "intervals": [["17:30", "26:30"]], "breaks": [], "note": ""}, "sat": {"closed": false, "intervals": [["17:30", "26:30"]], "breaks": [], "note": ""}, "sun": {"closed": false, "intervals": [["17:30", "25:00"]], "breaks": [], "note": ""}}, "exceptions": {}}}</script>
 <script src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=0ba64d3fdb9507009da918985d34dae3&amp;autoload=false"></script>
-<script src="/real-info/assets/place-map.js?v=20261229m19" defer></script>
-<script src="/real-info/assets/bookmarks.js?v=20261229m19" defer></script>
-<script src="/real-info/assets/hours.js?v=20261229m19" defer></script>
-<script src="/real-info/assets/community.js?v=20261229m19" defer></script>
+<script src="/real-info/assets/place-map.js?v=20261229m20" defer></script>
+<script src="/real-info/assets/bookmarks.js?v=20261229m20" defer></script>
+<script src="/real-info/assets/hours.js?v=20261229m20" defer></script>
+<script src="/real-info/assets/community.js?v=20261229m20" defer></script>
 </body>
 </html>

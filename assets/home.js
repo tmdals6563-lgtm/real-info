@@ -51,8 +51,8 @@
       resultsEl.hidden = true;
       emptyEl.hidden = false;
       if (countEl) {
-        countEl.textContent = '검색 결과가 없어요';
-        countEl.hidden = false;
+        countEl.textContent = '';
+        countEl.hidden = true;
       }
       return;
     }

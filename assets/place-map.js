@@ -3,9 +3,15 @@
 
   var el = document.getElementById('place-map');
   var fb = document.getElementById('place-map-fallback');
+  var loading = document.getElementById('place-map-loading');
   if (!el) return;
 
+  function hideLoading() {
+    if (loading) loading.hidden = true;
+  }
+
   function fallback() {
+    hideLoading();
     el.hidden = true;
     if (fb) fb.hidden = false;
   }
@@ -28,6 +34,7 @@
         var map = new window.kakao.maps.Map(el, { center: center, level: 3 });
         var marker = new window.kakao.maps.Marker({ position: center, title: name });
         marker.setMap(map);
+        hideLoading();
         el.hidden = false;
         if (fb) fb.hidden = true;
       } catch (e) {

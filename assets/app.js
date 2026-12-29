@@ -52,7 +52,6 @@
   var browse = document.getElementById('browse');
   var viewToggle = document.getElementById('view-toggle');
   var categoryButtons = Array.prototype.slice.call(document.querySelectorAll('.cchip[data-category]'));
-  var quickOpenBtn = document.getElementById('quick-open');
   var quickParkingBtn = document.getElementById('quick-parking');
   var quickSoloBtn = document.getElementById('quick-solo');
   var quickLowBtn = document.getElementById('quick-low-exclude');
@@ -62,6 +61,7 @@
   var mapEl = document.getElementById('places-map');
   var mapFallback = document.getElementById('map-fallback');
   var mapNote = document.getElementById('map-note');
+  var mapLoading = document.getElementById('places-map-loading');
   var distanceEls = {};
   Array.prototype.forEach.call(document.querySelectorAll('[data-distance-for]'), function (el) {
     distanceEls[el.getAttribute('data-distance-for')] = el;
@@ -216,11 +216,6 @@
   }
 
   function syncQuickButtons() {
-    if (quickOpenBtn) {
-      var on = visitMode === 'now';
-      quickOpenBtn.classList.toggle('is-active', on);
-      quickOpenBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
-    }
     if (quickParkingBtn) {
       quickParkingBtn.classList.toggle('is-active', quickParking);
       quickParkingBtn.setAttribute('aria-pressed', quickParking ? 'true' : 'false');
@@ -524,7 +519,12 @@
 
   /* ---------------- 카카오맵 ---------------- */
 
+  function hideMapLoading() {
+    if (mapLoading) mapLoading.hidden = true;
+  }
+
   function useMapFallback() {
+    hideMapLoading();
     if (mapEl) mapEl.hidden = true;
     if (mapFallback) mapFallback.hidden = false;
     if (mapNote) mapNote.hidden = true;
@@ -569,6 +569,7 @@
       setActiveCard(null);
     });
 
+    hideMapLoading();
     mapEl.hidden = false;
     if (mapFallback) mapFallback.hidden = true;
     if (mapPanel) mapPanel.classList.remove('is-fallback');
@@ -873,7 +874,7 @@
     function passesQuick(p) {
       if (categoryActive && p.category !== category) return false;
       if (quickParking && p.filters.indexOf('parking_ok') === -1) return false;
-      if (quickSolo && p.filters.indexOf('solo_avail') === -1) return false;
+      if (quickSolo && p.filters.indexOf('solo_ok') === -1) return false;
       if (excludeLow && p.confidence === 'low') return false;
       return true;
     }
@@ -967,7 +968,7 @@
         if (id !== 'all' && p.category !== id) return false;
         if (industryActive && p.industry !== industry) return false;
         if (quickParking && p.filters.indexOf('parking_ok') === -1) return false;
-        if (quickSolo && p.filters.indexOf('solo_avail') === -1) return false;
+        if (quickSolo && p.filters.indexOf('solo_ok') === -1) return false;
         if (excludeLow && p.confidence === 'low') return false;
         if (bookmarkOnly && !isBookmarked(p.id)) return false;
         if (!matches(p, byGroup, null)) return false;
@@ -1052,12 +1053,6 @@
     });
   });
 
-  if (quickOpenBtn) {
-    quickOpenBtn.addEventListener('click', function () {
-      if (visitMode === 'now') setVisit('all', null);
-      else setVisit('now', null);
-    });
-  }
   if (quickParkingBtn) {
     quickParkingBtn.addEventListener('click', function () {
       quickParking = !quickParking;
