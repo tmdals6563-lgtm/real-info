@@ -2122,3 +2122,12 @@ main { padding-top: 8px; padding-bottom: 24px; }
   .brand-ko, .brand-dot { display: none; }
   .count-badge { padding-left: 8px; font-size: 11.5px; }
 }
+
+/* M25 실브라우저 감사 보정: 목록 검색 입력 44px · 짧은 메뉴/푸터 링크 최소 폭 44px · 360px 분야 칩 3개 맞춤 */
+.search-input { height: 44px; min-height: 44px; }
+.site-nav a { justify-content: center; min-width: 44px; }
+.foot-links a { justify-content: center; min-width: 44px; }
+@media (max-width: 380px) {
+  .filter-row .chips-scroller { gap: 5px; }
+  .filter-row .chip { padding: 0 9px; font-size: 11.5px; }
+}
