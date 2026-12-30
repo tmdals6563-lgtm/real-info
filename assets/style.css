@@ -3174,3 +3174,21 @@ body { background: var(--bg); color: var(--ink); }
 .pin-link:hover { text-decoration: underline; }
 .pin-close { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; min-width: 44px; min-height: 44px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--muted); font-size: 20px; line-height: 1; cursor: pointer; flex: none; }
 .pin-close:hover { background: var(--surface-soft); color: var(--ink); }
+
+/* ================= M31.1 — 통계 확장(시간대·요일·체류 시간·스크롤 깊이·0건 검색어·브라우저/인앱·첫 진입·UTM 캠페인·세부 UI 클릭) ================= */
+.an-bars-24 { gap: 2px; }
+.an-bars-24 .an-col { min-width: 14px; }
+.an-bars-24 .an-col-lab { font-size: 9.5px; }
+.an-bars-dow .an-col { min-width: 28px; }
+.an-bars-dow .an-col-lab { font-size: 11px; font-weight: 700; }
+.an-eng-sum { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 4px; }
+.an-eng-tile { display: grid; gap: 2px; padding: 10px 10px 8px; background: var(--surface-soft); border: 1px solid var(--line); border-radius: var(--radius-sm); min-width: 0; }
+.an-eng-label { font-size: 11px; font-weight: 700; color: var(--muted); }
+.an-eng-val { font-size: 17px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; line-height: 1.25; }
+@media (max-width: 860px) {
+  .an-bars-24 .an-col { min-width: 16px; }
+}
+@media (max-width: 480px) {
+  .an-eng-sum { grid-template-columns: 1fr; }
+  .an-eng-val { font-size: 16px; }
+}

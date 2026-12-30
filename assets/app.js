@@ -170,6 +170,13 @@
     return Object.prototype.hasOwnProperty.call(obj, key);
   }
 
+  /* M31.1: 익명 UI 클릭 추적 훅 — analytics.js(realInfoTrack) 가 있으면 action 이벤트 1건을 보낸다(없으면 조용히 무시) */
+  function trackUi(actionKey) {
+    try {
+      if (typeof window.realInfoTrack === 'function') window.realInfoTrack('action', { action_key: actionKey });
+    } catch (e) { /* noop */ }
+  }
+
   function hasGeo(p) {
     return p && typeof p.lat === 'number' && typeof p.lng === 'number' &&
       isFinite(p.lat) && isFinite(p.lng);
@@ -1043,6 +1050,7 @@
       markers[p.id] = { marker: marker, place: p, kind: kind, selected: false };
       kakao.maps.event.addListener(marker, 'click', function () {
         markerClickAt = Date.now();
+        trackUi('marker_click');
         selectPicked({ mode: 'single', id: p.id, ids: [p.id], label: '지도에서 고른 곳 · ' + p.name });
         showOverlay(p);
         mapApi.currentId = p.id;
@@ -1354,7 +1362,10 @@
 
   function setSheetStep(step) {
     if (step !== 'collapsed' && step !== 'half' && step !== 'full') step = 'half';
+    var prevStep = sheetStep;
     sheetStep = step;
+    /* M31.1: 바텀시트가 목록 전체(full)로 확장될 때만 1회 기록(드래그·탭 공통 진입점) */
+    if (step === 'full' && prevStep !== 'full') trackUi('sheet_expand');
     syncSheetSteps();
     relayoutMap();
   }
@@ -1891,6 +1902,7 @@
     var baseVis = {};
     var visibleCount = 0;
     var visibleUnconfirmed = 0;
+    var searchHitCount = 0; /* M31.1: 검색어에 맞는 곳 수(다른 필터와 무관) — 통계 result_count */
     var pickMap = null;
     if (picked && picked.ids) {
       pickMap = {};
@@ -1903,7 +1915,9 @@
       if (show && !passesQuick(place)) show = false;
       if (show && bookmarkOnly && !isBookmarked(place.id)) show = false;
       if (show && selected.length) show = matches(place, byGroup, null);
-      if (show && searchActive) show = searchMatches(place, searchPlan);
+      var searchHit = searchActive ? searchMatches(place, searchPlan) : false;
+      if (show && searchActive && !searchHit) show = false;
+      if (searchHit) searchHitCount += 1;
       if (show && visitActive) show = RH ? RH.isOpenState(statusFor(place).st) : true;
       if (show) {
         baseVis[place.id] = true;
@@ -1914,6 +1928,12 @@
         visibleCount += 1;
         if (place.confidence === 'low') visibleUnconfirmed += 1;
       }
+    }
+
+    /* M31.1: 익명 통계용 검색 결과 수 노출 — analytics.js 가 검색 이벤트 result_count 로 보낸다 */
+    if (searchActive) {
+      window.__riSearchQuery = query;
+      window.__riSearchCount = searchHitCount;
     }
 
     /* 2) 조건 칩 건수·가능 여부 — M29(P1-5): 목록 필터와 '같은 조건'으로 센다(정보 부족 포함) */

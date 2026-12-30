@@ -121,11 +121,16 @@
       emptyEl.hidden = true;
       if (countEl) countEl.hidden = true;
       if (clearBtn) clearBtn.hidden = true;
+      window.__riHomeSearchQuery = '';
+      window.__riHomeSearchCount = -1;
       return;
     }
     if (clearBtn) clearBtn.hidden = false;
     var matches = findMatches(q);
     lastMatches = matches;
+    /* M31.1: 익명 통계용 검색 결과 수 노출(0 포함) — analytics.js 가 검색 이벤트 result_count 로 보낸다 */
+    window.__riHomeSearchQuery = q;
+    window.__riHomeSearchCount = matches.length;
     if (!matches.length) {
       resultsEl.hidden = true;
       emptyEl.hidden = false;

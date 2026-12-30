@@ -44,6 +44,17 @@
     directions: '길찾기', copy_address: '주소 복사', share: '공유',
     bookmark: '찜', youtube_ts: '유튜브 타임스탬프', report_submit: '제보 제출'
   };
+  /* M31.1: 통계 확장 라벨 — 브라우저/인앱 환경 · 세부 UI 클릭 · 요일 (서버 코드만 매핑) */
+  var ENV_LABELS = {
+    kakao_inapp: '카톡 인앱', naver_inapp: '네이버 인앱', insta_inapp: '인스타 인앱',
+    ios_safari: 'iOS Safari', android_chrome: '안드로이드 Chrome',
+    desktop_chrome: 'PC Chrome', desktop_safari: 'PC Safari', other: '기타'
+  };
+  var UI_ACTION_LABELS = {
+    marker_click: '마커 클릭', area_search: '이 지역 보기', review_more: '후기 더 보기',
+    gov_tooltip: '업추비 툴팁', yt_sponsor_drawer: '유튜브 광고 서랍', sheet_expand: '바텀시트 확장'
+  };
+  var DOW_LABELS = ['일', '월', '화', '수', '목', '금', '토'];
   var FILTER_LABELS = {
     solo: '혼밥 가능', free: '무료 주차', quiet: '조용한 곳', clean: '화장실 쾌적',
     parking: '주차 가능', low_exclude: '정보 부족 제외', saved: '찜한 곳만 보기',
@@ -108,6 +119,18 @@
   var anFilters = document.getElementById('an-filters');
   var anActions = document.getElementById('an-actions');
   var anNote = document.getElementById('an-note');
+  /* M31.1: 확장 통계 요소 */
+  var anHourlyBars = document.getElementById('an-hourly-bars');
+  var anHourlyEmpty = document.getElementById('an-hourly-empty');
+  var anDowBars = document.getElementById('an-dow-bars');
+  var anDowEmpty = document.getElementById('an-dow-empty');
+  var anEngSum = document.getElementById('an-eng-sum');
+  var anScrollBuckets = document.getElementById('an-scroll-buckets');
+  var anBrowsers = document.getElementById('an-browsers');
+  var anZeroSearches = document.getElementById('an-zero-searches');
+  var anLandings = document.getElementById('an-landings');
+  var anUtmCampaigns = document.getElementById('an-utm-campaigns');
+  var anUiActions = document.getElementById('an-ui-actions');
   var anKpi = {
     uv: document.getElementById('an-kpi-uv'),
     uvSub: document.getElementById('an-kpi-uv-sub'),
@@ -703,6 +726,127 @@
     anDailyBars.hidden = !any;
     if (anDailyEmpty) anDailyEmpty.hidden = any;
   }
+  /* M31.1: 시간대(24칸)·요일(7칸) CSS 막대 — 기록 없는 칸도 0 으로 그린다 */
+  function renderTimeBars(barsEl, emptyEl, list, labelFn, titleFn) {
+    if (!barsEl) return;
+    clearChildren(barsEl);
+    var items = list || [];
+    var maxVal = 0;
+    items.forEach(function (d) {
+      var uv = Number(d.uv) || 0;
+      var pv = Number(d.pv) || 0;
+      if (uv > maxVal) maxVal = uv;
+      if (pv > maxVal) maxVal = pv;
+    });
+    var any = false;
+    items.forEach(function (d, idx) {
+      var uv = Number(d.uv) || 0;
+      var pv = Number(d.pv) || 0;
+      if (uv > 0 || pv > 0) any = true;
+      var col = el('div', 'an-col');
+      col.setAttribute('data-key', String(idx));
+      col.setAttribute('title', titleFn(d));
+      var bars = el('div', 'an-col-bars');
+      bars.appendChild(setBarHeight(el('span', 'an-bar an-bar-uv'), (maxVal > 0 && uv > 0) ? Math.max(4, (uv / maxVal) * 100) : 0));
+      bars.appendChild(setBarHeight(el('span', 'an-bar an-bar-pv'), (maxVal > 0 && pv > 0) ? Math.max(4, (pv / maxVal) * 100) : 0));
+      col.appendChild(bars);
+      col.appendChild(el('span', 'an-col-lab', labelFn(d, idx)));
+      barsEl.appendChild(col);
+    });
+    barsEl.hidden = !any;
+    if (emptyEl) emptyEl.hidden = any;
+  }
+  function renderHourly(hourly) {
+    renderTimeBars(anHourlyBars, anHourlyEmpty, hourly, function (d, idx) {
+      var h = Number(d.hour);
+      if (!isFinite(h)) h = idx;
+      return h % 3 === 0 ? String(h) : '';
+    }, function (d) {
+      var h = Number(d.hour) || 0;
+      return h + '시 · UV ' + fmtNum(d.uv) + ' · PV ' + fmtNum(d.pv);
+    });
+  }
+  function renderDow(dow) {
+    renderTimeBars(anDowBars, anDowEmpty, dow, function (d, idx) {
+      var k = Number(d.dow);
+      if (!isFinite(k)) k = idx;
+      return hasOwn(DOW_LABELS, k) ? DOW_LABELS[k] : '';
+    }, function (d) {
+      var k = Number(d.dow) || 0;
+      var lab = hasOwn(DOW_LABELS, k) ? DOW_LABELS[k] + '요일' : '';
+      return lab + ' · UV ' + fmtNum(d.uv) + ' · PV ' + fmtNum(d.pv);
+    });
+  }
+  function fmtDuration(sec) {
+    var s = Math.max(0, Math.round(Number(sec) || 0));
+    if (s >= 60) return Math.floor(s / 60) + '분 ' + (s % 60) + '초';
+    return s + '초';
+  }
+  function renderEngagement(eng) {
+    var e = eng || {};
+    if (anEngSum) {
+      clearChildren(anEngSum);
+      var tiles = [
+        ['평균 체류 시간', fmtDuration(e.avg_duration_sec)],
+        ['평균 스크롤 깊이', fmtNum(e.avg_scroll_pct) + '%'],
+        ['이탈 기록', fmtNum(e.leave_count) + '건']
+      ];
+      tiles.forEach(function (t) {
+        var box = el('div', 'an-eng-tile');
+        box.appendChild(el('span', 'an-eng-label', t[0]));
+        box.appendChild(el('strong', 'an-eng-val', t[1]));
+        anEngSum.appendChild(box);
+      });
+    }
+    if (anScrollBuckets) {
+      clearChildren(anScrollBuckets);
+      var buckets = e.scroll_buckets || {};
+      var keys = ['25', '50', '75', '100'];
+      var total = 0;
+      keys.forEach(function (k) { total += Number(buckets[k]) || 0; });
+      if (total <= 0) {
+        anScrollBuckets.appendChild(emptyRow('아직 스크롤 기록이 없어요.'));
+      } else {
+        keys.forEach(function (k) {
+          var v = Number(buckets[k]) || 0;
+          anScrollBuckets.appendChild(rowWithBar('최대 ' + k + '% 구간', fmtNum(v) + '건 · ' + fmtPct(v, total), total > 0 ? (v / total) * 100 : 0, null));
+        });
+      }
+    }
+  }
+  function renderUiActions(actions) {
+    if (!anUiActions) return;
+    clearChildren(anUiActions);
+    (actions || []).forEach(function (a) {
+      var key = String(a.action_key || '');
+      var tile = el('div', 'an-action');
+      tile.setAttribute('data-action-key', key);
+      tile.appendChild(el('span', 'an-action-label', hasOwn(UI_ACTION_LABELS, key) ? UI_ACTION_LABELS[key] : key));
+      tile.appendChild(el('strong', 'an-action-val', fmtNum(a.count)));
+      tile.appendChild(el('span', 'an-action-unit', '회'));
+      anUiActions.appendChild(tile);
+    });
+  }
+  function landingLabel(path) {
+    var p = String(path || '');
+    var rel = (p.indexOf(BASE) === 0) ? (p.slice(BASE.length) || '/') : p;
+    if (rel === '/' || rel === '/index.html') return '홈';
+    if (rel === '/matjip/' || rel === '/matjip') return '맛집·카페 목록';
+    if (rel === '/cafe/' || rel === '/cafe') return '진짜 카페 목록';
+    if (rel === '/report/' || rel === '/report') return '제보·정정';
+    if (rel === '/privacy/' || rel === '/privacy') return '개인정보처리방침';
+    var mp = /^\/matjip\/place\/([a-z0-9]+(?:-[a-z0-9]+)*)\/?$/.exec(rel);
+    if (mp) {
+      var pid = mp[1];
+      return (hasOwn(placeNames, pid) && placeNames[pid] ? placeNames[pid] : pid) + ' (상세)';
+    }
+    var ma = /^\/matjip\/area\/([a-z0-9-]+)\/?/.exec(rel);
+    if (ma) {
+      var aid = ma[1];
+      return (hasOwn(areaNames, aid) && areaNames[aid] ? areaNames[aid] : aid) + ' (동네)';
+    }
+    return rel;
+  }
   function renderActions(actions) {
     if (!anActions) return;
     clearChildren(anActions);
@@ -814,6 +958,52 @@
       empty: '아직 필터 기록이 없어요.'
     });
     renderActions(data.actions || []);
+
+    /* M31.1: 확장 통계 카드 */
+    renderHourly(data.hourly || []);
+    renderDow(data.dow || []);
+    renderEngagement(data.engagement || {});
+    renderUiActions(data.ui_actions || []);
+    renderRank(anBrowsers, data.browsers || [], {
+      label: function (r) {
+        var k = String(r.env_browser || 'other');
+        return hasOwn(ENV_LABELS, k) ? ENV_LABELS[k] : k;
+      },
+      value: function (r) { return r.count; },
+      text: function (r) { return fmtNum(r.count) + '회 · ' + fmtNum(r.uv) + '명'; },
+      empty: '아직 브라우저 기록이 없어요.'
+    });
+    renderRank(anZeroSearches, data.zero_searches || [], {
+      label: function (r) { return String(r.query || ''); },
+      value: function (r) { return r.count; },
+      text: function (r) { return fmtNum(r.count) + '회'; },
+      empty: '결과 0건으로 끝난 검색이 없어요.'
+    });
+    renderRank(anLandings, data.landings || [], {
+      label: function (r) { return landingLabel(r.landing_path); },
+      value: function (r) { return r.count; },
+      text: function (r) { return fmtNum(r.count) + '회 · ' + fmtNum(r.uv) + '명'; },
+      link: function (r) {
+        var p = String(r.landing_path || '');
+        var rel = (p.indexOf(BASE) === 0) ? p.slice(BASE.length) : '';
+        if (!/^\/matjip\/place\/[a-z0-9]+(?:-[a-z0-9]+)*\/?$/.test(rel)) return null;
+        return { href: p };
+      },
+      empty: '아직 첫 진입 페이지 기록이 없어요.'
+    });
+    var utmCamps = data.utm_campaigns || [];
+    renderRank(anUtmCampaigns, utmCamps, {
+      label: function (r) {
+        var parts = [];
+        if (r.utm_source) parts.push('소스 ' + String(r.utm_source));
+        if (r.utm_medium) parts.push('매체 ' + String(r.utm_medium));
+        if (r.utm_campaign) parts.push('캠페인 ' + String(r.utm_campaign));
+        return parts.join(' · ') || '(구분 없음)';
+      },
+      value: function (r) { return r.count; },
+      text: function (r) { return fmtNum(r.count) + '회'; },
+      empty: 'UTM 캠페인 기록이 없어요.'
+    });
   }
   function loadAnalytics() {
     if (state.an.loading) return;
