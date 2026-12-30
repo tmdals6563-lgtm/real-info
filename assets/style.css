@@ -2782,7 +2782,7 @@ body { background: var(--bg); color: var(--ink); }
 
 /* 후기 카드 — 인용 카드 */
 .page-place .review-promo-count { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink-2); font-size: 12.5px; font-weight: 700; margin: 0 0 10px; }
-.page-place .review-chip { height: 40px; min-height: 40px; border-radius: 999px; border-color: var(--line); background: var(--surface); font-size: 12.5px; font-weight: 700; }
+.page-place .review-chip { height: 44px; min-height: 44px; border-radius: 999px; border-color: var(--line); background: var(--surface); font-size: 12.5px; font-weight: 700; }
 .page-place .review-chip.is-active { background: var(--ink); border-color: var(--ink); color: #FFFFFF; }
 .page-place .review-list { gap: 9px; }
 .page-place .review-card { padding: 14px 16px 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: none; }
@@ -2799,7 +2799,7 @@ body { background: var(--bg); color: var(--ink); }
 .page-place .yt-thumb { width: 116px; height: 66px; border-radius: 12px; background: #EDEAE6; }
 .page-place .yt-title { font-size: 14px; font-weight: 750; color: var(--ink); line-height: 1.42; }
 .page-place .yt-meta { font-size: 12px; color: var(--muted); }
-.page-place .yt-jump { min-height: 40px; padding: 0 14px; border-radius: 999px; background: var(--ink); color: #FFFFFF; font-size: 12.5px; font-weight: 800; }
+.page-place .yt-jump { min-height: 44px; padding: 0 14px; border-radius: 999px; background: var(--ink); color: #FFFFFF; font-size: 12.5px; font-weight: 800; }
 .page-place .yt-jump:hover { background: #292524; color: #FFFFFF; }
 .page-place .yt-chip-multi { background: var(--m-clay-50); color: var(--m-clay-700); border-radius: 999px; }
 .page-place .yt-sponsored { border-radius: 16px; border-style: dashed; }
