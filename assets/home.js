@@ -206,6 +206,24 @@
   /* M24: 홈 도시 탭(전체 · 세종 · 서울) — 고른 도시의 지역 칩 묶음만 보여 준다 */
   var cityTabs = document.querySelectorAll ? Array.prototype.slice.call(document.querySelectorAll('.city-tab[data-home-city]')) : [];
   var cityGroups = document.querySelectorAll ? Array.prototype.slice.call(document.querySelectorAll('.home-area-group[data-home-city-group]')) : [];
+  var areaGroupsEl = document.getElementById('home-area-groups');
+  var regionToggle = document.getElementById('home-region-toggle');
+  var regionSection = areaGroupsEl && areaGroupsEl.closest ? areaGroupsEl.closest('.m301-region') : null;
+
+  /* M30.1: 컴팩트 지역 스크롤 행 — 넘칠 때만 오른쪽 페이드 힌트(.has-overflow) */
+  function updateHomeScroller() {
+    if (!areaGroupsEl || !areaGroupsEl.classList) return;
+    var compact = areaGroupsEl.classList.contains('is-compact');
+    if (!compact) { areaGroupsEl.classList.remove('has-overflow'); return; }
+    var padR = 0;
+    try {
+      if (window.getComputedStyle) padR = parseFloat(window.getComputedStyle(areaGroupsEl).paddingRight) || 0;
+    } catch (e) { padR = 0; }
+    var overflow = areaGroupsEl.scrollWidth - areaGroupsEl.clientWidth - padR;
+    var atEnd = areaGroupsEl.scrollLeft + areaGroupsEl.clientWidth >= areaGroupsEl.scrollWidth - padR - 1;
+    areaGroupsEl.classList.toggle('has-overflow', overflow > 1 && !atEnd);
+  }
+
   function applyHomeCity(city) {
     cityTabs.forEach(function (tab) {
       var on = tab.getAttribute('data-home-city') === city;
@@ -216,6 +234,8 @@
       var gid = group.getAttribute('data-home-city-group');
       group.hidden = city !== 'all' && gid !== city;
     });
+    if (areaGroupsEl && areaGroupsEl.scrollLeft) areaGroupsEl.scrollLeft = 0;
+    updateHomeScroller();
   }
   cityTabs.forEach(function (tab) {
     tab.addEventListener('click', function () {
@@ -224,20 +244,22 @@
   });
   applyHomeCity('all');
 
-  /* M30: 25개 지역 그리드 접기/펼치기 — 기본은 도시별 앞 8개 + 전체만 보이는 컴팩트 상태 */
-  var areaGroupsEl = document.getElementById('home-area-groups');
-  var regionToggle = document.getElementById('home-region-toggle');
+  /* M30: 25개 지역 그리드 접기/펼치기 — 기본은 도시별 앞 6개 + 전체만 보이는 컴팩트 한 줄 스크롤 */
   if (areaGroupsEl && regionToggle) {
     var regionTotal = regionToggle.getAttribute('data-total') || '';
     var setRegionOpen = function (open) {
       if (areaGroupsEl.classList) areaGroupsEl.classList.toggle('is-compact', !open);
+      if (regionSection && regionSection.classList) regionSection.classList.toggle('is-open', !!open);
       regionToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      regionToggle.textContent = open ? '지역 접기 ▴' : '전체 ' + regionTotal + '개 지역 펼치기 ▾';
+      regionToggle.textContent = open ? '지역 접기 ▴' : '전체 ' + regionTotal + '개 보기 ▾';
+      updateHomeScroller();
     };
     regionToggle.addEventListener('click', function () {
       var open = areaGroupsEl.classList && areaGroupsEl.classList.contains('is-compact');
       setRegionOpen(!!open);
     });
+    areaGroupsEl.addEventListener('scroll', updateHomeScroller, { passive: true });
+    window.addEventListener('resize', updateHomeScroller);
     setRegionOpen(false);
   }
 
