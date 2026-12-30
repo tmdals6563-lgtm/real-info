@@ -1044,6 +1044,33 @@
     }
   }
 
+  /* M29(P1-1): 필터 1탭 반응 — 바뀐 마커가 많을 때(>150)는 카드·결과 수 렌더 뒤(다음 페인트 후)로
+     클러스터 재계산을 미뤄 클릭 핸들러를 가볍게 유지한다. 작은 변화는 그 자리에서 갱신. */
+  var mapSyncTimer = null;
+  var pendingMapVisible = null;
+  function scheduleMapSync(visible) {
+    if (!mapApi || !mapApi.map) { syncMap(visible); return; }
+    var prev = mapApi.shownSet || {};
+    var changed = 0;
+    Object.keys(mapApi.markers).forEach(function (id) {
+      if (!!visible[id] !== !!prev[id]) changed += 1;
+    });
+    if (changed <= 150) { syncMap(visible); return; }
+    pendingMapVisible = visible;
+    if (mapSyncTimer) window.clearTimeout(mapSyncTimer);
+    var runSync = function () {
+      mapSyncTimer = null;
+      var v = pendingMapVisible;
+      pendingMapVisible = null;
+      if (v) syncMap(v);
+    };
+    if (typeof window.requestAnimationFrame === 'function') {
+      window.requestAnimationFrame(function () { mapSyncTimer = window.setTimeout(runSync, 0); });
+    } else {
+      mapSyncTimer = window.setTimeout(runSync, 0);
+    }
+  }
+
   /* M27: 지도 뷰포트 맞춤은 사용자가 도시·지역·필터·검색을 바꿀 때 한 번만 부른다 */
   function fitMapToVisible(visible) {
     if (!mapApi || !mapApi.map || !visible) return;
@@ -1753,7 +1780,7 @@
 
     lastVisible = visible;
     baseVisible = baseVis;
-    syncMap(visible);
+    scheduleMapSync(visible);
     setPickBar();
     syncFilterToggleLabel();
     syncRegionChips();
