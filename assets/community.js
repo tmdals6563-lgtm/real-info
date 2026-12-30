@@ -380,6 +380,8 @@
         if (r.status === 201 && data.ok !== false) {
           currentReportId = data.id || null;
           currentDeleteCode = data.delete_code || '';
+          /* M31: 익명 이용 통계 — 제보 접수 성공 1건 */
+          if (window.realInfoTrack) window.realInfoTrack('action', { action_key: 'report_submit' });
           if (doneMsg) doneMsg.textContent = data.message || '제보가 접수됐어요. 검수 후 반영됩니다.';
           if (deleteCodeEl) deleteCodeEl.textContent = currentDeleteCode;
           form.hidden = true;
