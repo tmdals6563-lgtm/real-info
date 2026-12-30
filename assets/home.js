@@ -1,7 +1,8 @@
-/* real-info · 홈 가게명 즉시 검색 (M16 · M25 동네·도시명 매칭 + Enter)
-   - 공개 장소 목록(home-search-data)에서 상호·동네(area_name·area_short)·도시명(city_name) 부분일치로 바로 찾는다.
-   - 결과가 없으면 "검색 결과가 없어요" + 맛집·카페 목록 버튼을 보여 준다.
-   - Enter 키: 첫 결과가 있으면 그 곳으로, 없으면 /matjip/?q= 목록 검색으로 이동한다.
+/* real-info · 홈 가게명 즉시 검색 (M16 · M25 동네·도시명 매칭 + Enter · M29 목록과 같은 검색 인덱스)
+   - M29(P1-2): 목록(/matjip/)과 같은 search-core 매처 + 같은 검색 텍스트(data/search-index.json)를 쓴다.
+     검색 텍스트는 첫 입력 때 지연 로드하고, 그 전에는 이름·동네·도시명으로 먼저 보여 준다.
+   - 상위 8곳 + "목록에서 N곳 보기" 링크(/matjip/?q=...) → 홈 결과 수 = 목록 결과 수.
+   - Enter 키: 결과가 1곳이면 그 곳으로, 아니면 /matjip/?q= 목록 검색으로 이동한다.
    - 모든 텍스트는 textContent 로만 렌더링한다. */
 (function () {
   'use strict';
@@ -23,16 +24,35 @@
   var emptyEl = document.getElementById('home-search-empty');
   var countEl = document.getElementById('home-search-count');
   var clearBtn = document.getElementById('home-search-clear');
+  var moreEl = document.getElementById('home-search-more');
   if (!resultsEl || !emptyEl) return;
+
+  var MAX_RESULTS = 8;
+  var cfgEl = document.getElementById('search-config');
+  var cfgData = {};
+  try { if (cfgEl) cfgData = JSON.parse(cfgEl.textContent || '{}') || {}; } catch (e) { cfgData = {}; }
+  var Searcher = (window.RealInfoSearch && typeof window.RealInfoSearch.create === 'function')
+    ? window.RealInfoSearch.create(cfgData, places)
+    : null;
+  var hasFetch = (typeof window.fetch === 'function');
+  var indexById = null;
+  var indexLoading = false;
+  var compactCache = {};
 
   function norm(s) {
     return String(s == null ? '' : s).toLowerCase().replace(/\s+/g, '');
+  }
+
+  function compact(s) {
+    if (Searcher) return Searcher.compact(s);
+    return norm(s);
   }
 
   function clearChildren(el) {
     while (el.firstChild) el.removeChild(el.firstChild);
   }
 
+  /* M16/M25 호환: search-core 가 없을 때의 이름·동네·도시명 부분일치 */
   function matchesPlace(p, nq) {
     if (!p) return false;
     var fields = [p.name, p.area_name, p.area_short, p.city_name];
@@ -42,8 +62,51 @@
     return false;
   }
 
+  function haystack(p) {
+    if (indexById && Object.prototype.hasOwnProperty.call(indexById, p.id)) return indexById[p.id];
+    var key = p.id || ('k:' + p.name);
+    if (!Object.prototype.hasOwnProperty.call(compactCache, key)) {
+      compactCache[key] = compact([p.name, p.area_name, p.area_short, p.city_name, p.category_name].join(' '));
+    }
+    return compactCache[key];
+  }
+
+  function findMatches(q) {
+    if (Searcher) {
+      var plan = Searcher.buildPlan(q);
+      if (!plan.active) return places.slice();
+      return places.filter(function (p) {
+        return Searcher.matchesCompacted(haystack(p), plan);
+      });
+    }
+    var nq = norm(q);
+    return places.filter(function (p) { return matchesPlace(p, nq); });
+  }
+
+  function ensureIndex(onReady) {
+    if (indexById || indexLoading || !hasFetch || !Searcher) return;
+    indexLoading = true;
+    fetch(base + '/data/search-index.json', { cache: 'force-cache' })
+      .then(function (res) { return res.json(); })
+      .then(function (doc) {
+        var ids = (doc && doc.ids) || [];
+        var texts = (doc && doc.texts) || [];
+        var map = {};
+        for (var i = 0; i < ids.length; i++) map[ids[i]] = compact(texts[i] || '');
+        indexById = map;
+        compactCache = {};
+        indexLoading = false;
+        if (onReady) onReady();
+      })
+      .catch(function () { indexLoading = false; });
+  }
+
   function placeHref(p) {
     return base + (p.url || ('/matjip/place/' + p.id + '/'));
+  }
+
+  function listHref(q) {
+    return base + '/matjip/?q=' + encodeURIComponent(q);
   }
 
   var lastMatches = [];
@@ -52,6 +115,7 @@
     var q = (input.value || '').trim();
     clearChildren(resultsEl);
     lastMatches = [];
+    if (moreEl) { moreEl.hidden = true; moreEl.textContent = ''; }
     if (!q) {
       resultsEl.hidden = true;
       emptyEl.hidden = true;
@@ -60,10 +124,7 @@
       return;
     }
     if (clearBtn) clearBtn.hidden = false;
-    var nq = norm(q);
-    var matches = places.filter(function (p) {
-      return matchesPlace(p, nq);
-    });
+    var matches = findMatches(q);
     lastMatches = matches;
     if (!matches.length) {
       resultsEl.hidden = true;
@@ -79,7 +140,8 @@
       countEl.textContent = '검색 결과 ' + matches.length + '곳';
       countEl.hidden = false;
     }
-    matches.forEach(function (p) {
+    var shown = matches.slice(0, MAX_RESULTS);
+    shown.forEach(function (p) {
       var li = document.createElement('li');
       var a = document.createElement('a');
       a.className = 'home-search-item';
@@ -96,19 +158,34 @@
       resultsEl.appendChild(li);
     });
     resultsEl.hidden = false;
+    if (moreEl && matches.length > MAX_RESULTS) {
+      moreEl.textContent = '목록에서 ' + matches.length + '곳 보기 →';
+      moreEl.href = listHref(q);
+      moreEl.hidden = false;
+    }
+  }
+
+  function refreshAfterIndex() {
+    render();
   }
 
   function goOnEnter() {
     var q = (input.value || '').trim();
     if (!q) return;
-    if (lastMatches.length) {
+    if (lastMatches.length === 1) {
       window.location.href = placeHref(lastMatches[0]);
       return;
     }
-    window.location.href = base + '/matjip/?q=' + encodeURIComponent(q);
+    window.location.href = listHref(q);
   }
 
-  input.addEventListener('input', render);
+  input.addEventListener('focus', function () {
+    ensureIndex(refreshAfterIndex);
+  });
+  input.addEventListener('input', function () {
+    render();
+    if ((input.value || '').trim()) ensureIndex(refreshAfterIndex);
+  });
   input.addEventListener('keydown', function (ev) {
     if (ev.key === 'Escape' && input.value) {
       input.value = '';

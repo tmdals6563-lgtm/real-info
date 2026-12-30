@@ -433,5 +433,99 @@
     withdrawCode.addEventListener('input', function () { if (withdrawBtn) withdrawBtn.disabled = false; });
   }
 
+  /* ---------------- M29(P1-7): 장소 검색 입력 — 2,561개 <select> 옵션을 이름·동네로 좄힌다 ---------------- */
+  var placeSearchInput = document.getElementById('report-place-search');
+  var placeSearchClear = document.getElementById('report-place-search-clear');
+  var placeSearchCount = document.getElementById('report-place-search-count');
+
+  function compactPlaceQuery(s) {
+    return String(s == null ? '' : s).toLowerCase().replace(/\s+/g, '');
+  }
+
+  function allOptgroups() {
+    if (!placeSelect) return [];
+    return toArray(placeSelect.querySelectorAll ? placeSelect.querySelectorAll('optgroup') : []);
+  }
+
+  function filterPlaceOptions() {
+    if (!placeSelect || !placeSearchInput) return;
+    var q = compactPlaceQuery(placeSearchInput.value || '');
+    if (placeSearchClear) placeSearchClear.hidden = !placeSearchInput.value;
+    var opts = selectOptions();
+    var selectedVal = String(placeSelect.value || '');
+    var shown = 0;
+    for (var i = 0; i < opts.length; i++) {
+      var opt = opts[i];
+      if (!opt) continue;
+      var val = String(opt.value || '');
+      if (val === '' || val === NEW_PLACE_SLUG) {
+        if (opt.hidden) opt.hidden = false;
+        continue;
+      }
+      var text = compactPlaceQuery(opt.textContent || '');
+      var match = !q || text.indexOf(q) !== -1 || val === selectedVal;
+      opt.hidden = !match;
+      if (match) shown++;
+    }
+    var groups = allOptgroups();
+    for (var g = 0; g < groups.length; g++) {
+      var grp = groups[g];
+      var hasVisible = false;
+      var gKids = toArray(grp.children || grp.querySelectorAll ? grp.querySelectorAll('option') : []);
+      for (var c = 0; c < gKids.length; c++) {
+        if (!gKids[c].hidden) { hasVisible = true; break; }
+      }
+      grp.hidden = !hasVisible;
+    }
+    if (placeSearchCount) {
+      if (!q) {
+        placeSearchCount.textContent = '';
+        placeSearchCount.hidden = true;
+      } else if (shown > 0) {
+        placeSearchCount.textContent = '검색된 장소 ' + shown + '곳';
+        placeSearchCount.hidden = false;
+      } else {
+        placeSearchCount.textContent = '검색 결과가 없어요 — 다른 가게 이름·동네로 찾아보세요.';
+        placeSearchCount.hidden = false;
+      }
+    }
+  }
+
+  function pickFirstVisiblePlace() {
+    var opts = selectOptions();
+    for (var i = 0; i < opts.length; i++) {
+      var opt = opts[i];
+      if (!opt || opt.hidden) continue;
+      var val = String(opt.value || '');
+      if (val === '' || val === NEW_PLACE_SLUG) continue;
+      placeSelect.value = val;
+      syncPlaceUI();
+      return true;
+    }
+    return false;
+  }
+
+  if (placeSearchInput) {
+    placeSearchInput.addEventListener('input', filterPlaceOptions);
+    placeSearchInput.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape' && placeSearchInput.value) {
+        placeSearchInput.value = '';
+        filterPlaceOptions();
+      } else if (ev.key === 'Enter') {
+        ev.preventDefault();
+        pickFirstVisiblePlace();
+      }
+    });
+  }
+  if (placeSearchClear) {
+    placeSearchClear.addEventListener('click', function () {
+      if (!placeSearchInput) return;
+      placeSearchInput.value = '';
+      placeSearchInput.focus();
+      filterPlaceOptions();
+    });
+  }
+
   applyPrefill();
+  filterPlaceOptions();
 })();

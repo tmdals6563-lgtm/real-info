@@ -14,11 +14,15 @@
 <meta property="og:url" content="https://tmdals6563-lgtm.github.io/real-info/matjip/area/sejong-daepyeong/counter/">
 <meta property="og:site_name" content="진짜 정보">
 <meta property="og:locale" content="ko_KR">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://tmdals6563-lgtm.github.io/real-info/assets/og-image.png?v=20261230m29">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="real-info · 진짜 정보 — 협찬·체험단이 아닌 후기만 모은 지도">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#F6F7F9">
 <link rel="stylesheet" href="/real-info/assets/fonts/pretendard/pretendard-dynamic-subset.css">
-<link rel="stylesheet" href="/real-info/assets/style.css?v=20261230m28">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ItemList", "name": "대평동 다찌·카운터석 진짜 맛집", "numberOfItems": 3, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-daepyeong-eeopoteu327/", "name": "에어포트327"}, {"@type": "ListItem", "position": 2, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-daepyeong-entikbokko/", "name": "엔틱보꼬"}, {"@type": "ListItem", "position": 3, "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-daepyeong-haedeulkkomagimbap/", "name": "해들꼬마김밥"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "진짜 정보", "item": "https://tmdals6563-lgtm.github.io/real-info/"}, {"@type": "ListItem", "position": 2, "name": "진짜 맛집", "item": "https://tmdals6563-lgtm.github.io/real-info/matjip/"}, {"@type": "ListItem", "position": 3, "name": "세종 대평동", "item": "https://tmdals6563-lgtm.github.io/real-info/matjip/area/sejong-daepyeong/"}, {"@type": "ListItem", "position": 4, "name": "다찌·카운터석", "item": "https://tmdals6563-lgtm.github.io/real-info/matjip/area/sejong-daepyeong/counter/"}]}]}</script>
+<link rel="stylesheet" href="/real-info/assets/style.css?v=20261230m29">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ItemList","name":"대평동 다찌·카운터석 진짜 맛집","numberOfItems":3,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-daepyeong-eeopoteu327/","name":"에어포트327"},{"@type":"ListItem","position":2,"url":"https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-daepyeong-entikbokko/","name":"엔틱보꼬"},{"@type":"ListItem","position":3,"url":"https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-daepyeong-haedeulkkomagimbap/","name":"해들꼬마김밥"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"진짜 정보","item":"https://tmdals6563-lgtm.github.io/real-info/"},{"@type":"ListItem","position":2,"name":"진짜 맛집","item":"https://tmdals6563-lgtm.github.io/real-info/matjip/"},{"@type":"ListItem","position":3,"name":"세종 대평동","item":"https://tmdals6563-lgtm.github.io/real-info/matjip/area/sejong-daepyeong/"},{"@type":"ListItem","position":4,"name":"다찌·카운터석","item":"https://tmdals6563-lgtm.github.io/real-info/matjip/area/sejong-daepyeong/counter/"}]}]}</script>
 </head>
 <body class="page-list">
 <header class="site-header">
@@ -174,13 +178,14 @@
         <button type="button" class="chip dchip" data-chip="free" data-group="parking" aria-pressed="false">무료주차<span class="chip-count" data-count-for="free">2</span></button>
       </div>
     </div>
-    <div class="detail-single-row">
-      <div class="filter-row filter-row-single" data-filter-group="solo">
-        <span class="filter-group-label">좌석</span>
-        <div class="chips-scroller chips-wrap" role="group" aria-label="좌석 필터">
-          <button type="button" class="chip dchip" data-chip="counter" data-group="solo" aria-pressed="false">다찌/카운터석<span class="chip-count" data-count-for="counter">2</span></button>
-        </div>
+    <div class="filter-row" data-filter-group="solo">
+      <span class="filter-group-label">좌석</span>
+      <div class="chips-scroller" role="group" aria-label="좌석 필터">
+        <button type="button" class="chip dchip" data-chip="solo_ok" data-group="solo" aria-pressed="false">혼밥 가능<span class="chip-count" data-count-for="solo_ok">1</span></button>
+        <button type="button" class="chip dchip" data-chip="counter" data-group="solo" aria-pressed="false">다찌/카운터석<span class="chip-count" data-count-for="counter">3</span></button>
       </div>
+    </div>
+    <div class="detail-single-row">
       <div class="filter-row filter-row-single" data-filter-group="break">
         <span class="filter-group-label">운영</span>
         <div class="chips-scroller chips-wrap" role="group" aria-label="운영 필터">
@@ -224,74 +229,18 @@
       <span class="pick-bar-text" id="pick-bar-text"></span>
       <button type="button" class="pick-bar-clear" id="pick-bar-clear" aria-label="선택을 풀고 전체 목록 보기">전체 목록 <span aria-hidden="true">×</span></button>
     </div>
-    <div class="card-list" id="card-list">
-<article class="card" data-place-id="sejong-daepyeong-eeopoteu327" data-city="sejong" data-confirmed="true" data-confidence="mixed" data-category="restaurant" data-filters="self free counter no_break solo_avail parking_ok" data-latest="2026-12-29">
-  <a class="card-link" href="/real-info/matjip/place/sejong-daepyeong-eeopoteu327/">
-    <div class="card-status-row">
-      <span class="status-badge" data-status-for="sejong-daepyeong-eeopoteu327"></span>
-      <span class="distance-badge" data-distance-for="sejong-daepyeong-eeopoteu327" hidden></span>
+    <div class="card-list" id="card-list" aria-live="off"></div>
+    <div class="list-more-wrap" id="list-more-wrap" hidden>
+      <button type="button" class="btn btn-outline list-more" id="list-more">더 보기</button>
     </div>
-    <div class="card-top">
-      <h3 class="card-name">에어포트327</h3>
-    </div>
-    <p class="card-sub">맛집 · 대평동</p>
-    <ul class="card-facts">
-<li class="tag badge-pos badge-counter" data-badge="counter">다찌석</li><li class="tag badge-pos badge-free_parking" data-badge="free_parking">무료주차</li>      <li class="card-fact"><span class="card-fact-label">확인</span> <span class="card-fact-value">2026.12.29</span></li>
-    </ul>
-  </a>
-  <div class="card-rail">
-    <button type="button" class="card-bookmark bookmark-btn" data-bookmark-id="sejong-daepyeong-eeopoteu327" data-bookmark-name="에어포트327" aria-pressed="false" aria-label="에어포트327 찜하기">
-      <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M10 16.8s-6-3.7-6-8.2A3.4 3.4 0 0 1 10 6.2a3.4 3.4 0 0 1 6 2.4c0 4.5-6 8.2-6 8.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
-    </button>
-    <span class="card-go" aria-hidden="true">›</span>
-  </div>
-</article><article class="card" data-place-id="sejong-daepyeong-entikbokko" data-city="sejong" data-confirmed="true" data-confidence="mixed" data-category="cafe" data-filters="free counter solo_avail parking_ok" data-latest="2026-10-10">
-  <a class="card-link" href="/real-info/matjip/place/sejong-daepyeong-entikbokko/">
-    <div class="card-status-row">
-      <span class="status-badge" data-status-for="sejong-daepyeong-entikbokko"></span>
-      <span class="distance-badge" data-distance-for="sejong-daepyeong-entikbokko" hidden></span>
-    </div>
-    <div class="card-top">
-      <h3 class="card-name">엔틱보꼬</h3>
-    </div>
-    <p class="card-sub">카페 · 대평동</p>
-    <ul class="card-facts">
-<li class="tag badge-pos badge-counter" data-badge="counter">다찌석</li><li class="tag badge-pos badge-free_parking" data-badge="free_parking">무료주차</li>      <li class="card-fact"><span class="card-fact-label">확인</span> <span class="card-fact-value">2026.10.10</span></li>
-    </ul>
-  </a>
-  <div class="card-rail">
-    <button type="button" class="card-bookmark bookmark-btn" data-bookmark-id="sejong-daepyeong-entikbokko" data-bookmark-name="엔틱보꼬" aria-pressed="false" aria-label="엔틱보꼬 찜하기">
-      <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M10 16.8s-6-3.7-6-8.2A3.4 3.4 0 0 1 10 6.2a3.4 3.4 0 0 1 6 2.4c0 4.5-6 8.2-6 8.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
-    </button>
-    <span class="card-go" aria-hidden="true">›</span>
-  </div>
-</article>    </div>
 
     <section class="unconfirmed" id="unconfirmed-section" aria-labelledby="low-title">
       <h2 class="sub-head" id="low-title">정보 부족 <span class="muted">· 근거가 부족한 곳 <span id="low-count">1</span>곳</span></h2>
       <p class="sub-note">서로 다른 후기가 부족하거나 핵심 정보가 엇갈린 곳입니다. 참고용으로만 보고, 방문 전 꼭 확인하세요.</p>
-      <div class="card-list">
-<article class="card card-unconfirmed card-low" data-place-id="sejong-daepyeong-haedeulkkomagimbap" data-city="sejong" data-confirmed="false" data-confidence="low" data-category="restaurant" data-filters="solo_ok counter solo_avail low_info" data-latest="2026-07-19">
-  <a class="card-link" href="/real-info/matjip/place/sejong-daepyeong-haedeulkkomagimbap/">
-    <div class="card-status-row">
-      <span class="status-badge" data-status-for="sejong-daepyeong-haedeulkkomagimbap"></span>
-      <span class="distance-badge" data-distance-for="sejong-daepyeong-haedeulkkomagimbap" hidden></span>
-    </div>
-    <div class="card-top">
-      <h3 class="card-name">해들꼬마김밥</h3>
-    </div>
-    <p class="card-sub">맛집 · 대평동</p>
-    <ul class="card-facts">
-<li class="tag badge-pos badge-solo" data-badge="solo">혼밥</li><li class="tag badge-pos badge-counter" data-badge="counter">다찌석</li><li class="card-fact card-fact-low"><span class="conf-badge conf-low">정보 부족</span></li>      <li class="card-fact"><span class="card-fact-label">확인</span> <span class="card-fact-value">2026.07.19</span></li>
-    </ul>
-<p class="card-note">확인된 항목 1개 · 서로 다른 후기 4명</p>  </a>
-  <div class="card-rail">
-    <button type="button" class="card-bookmark bookmark-btn" data-bookmark-id="sejong-daepyeong-haedeulkkomagimbap" data-bookmark-name="해들꼬마김밥" aria-pressed="false" aria-label="해들꼬마김밥 찜하기">
-      <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M10 16.8s-6-3.7-6-8.2A3.4 3.4 0 0 1 10 6.2a3.4 3.4 0 0 1 6 2.4c0 4.5-6 8.2-6 8.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
-    </button>
-    <span class="card-go" aria-hidden="true">›</span>
-  </div>
-</article>      </div>
+      <div class="card-list" id="low-card-list"></div>
+      <div class="list-more-wrap" id="low-more-wrap" hidden>
+        <button type="button" class="btn btn-outline list-more" id="low-more">더 보기</button>
+      </div>
     </section>
 
     <p class="list-note">목록 카드는 이름·분야·동네·지금 영업 중인지·확인된 가능 항목 배지·마지막 확인일만 보여 줍니다. 기본 정렬은 최근 확인일 순이며 광고나 임의의 맛 점수는 쓰지 않습니다. 배지는 실제로 확인된 긍정 항목(혼밥·다찌석·1인석·무료주차·주차 쉬움·조용·유튜브·공공기관 이용)만 표시하고, 불가·미확인·엇갈린 항목은 띄우지 않습니다. ‘정보 부족’은 확정된 공통 정보가 거의 없거나 핵심 정보가 1:1로 엇갈린 곳입니다. 영업 상태 배지는 저장된 영업시간을 바탕으로 계산한 참고값이니 방문 전 실제 운영 여부를 확인하세요.</p>
@@ -300,8 +249,9 @@
 </div>
 
 
-<script id="search-config" type="application/json">{"stopwords": ["맛집", "맛집추천", "식당", "가게", "곳", "추천", "근처", "주변", "세종시", "세종", "세종특별자치시", "맛있는", "유명한", "인기", "동네", "밥집", "먹을곳", "먹을만한곳", "갈곳", "갈만한곳", "맛있는집"], "particles": ["에서는", "으로는", "에서", "으로", "부터", "까지", "처럼", "보다", "이나", "이랑", "하고", "이다", "입니다", "은", "는", "이", "가", "을", "를", "에", "의", "도", "만", "와", "과", "로", "랑", "나"], "concepts": [{"id": "meat", "aliases": ["삼겹살", "삼겹살집", "목살", "돼지고기", "돼지", "고기집", "고깃집", "고기", "구이", "고기구이", "한돈", "흑돼지", "오겹살"], "targets": ["고깃집", "고기", "흑돼지", "돼지", "한돈", "삼겹살", "목살", "오겹살", "소금구이"]}, {"id": "izakaya", "aliases": ["술집", "이자카야", "꼬치", "꼬치구이", "야키토리", "혼술"], "targets": ["이자카야", "야키토리", "술집", "참치", "사시미", "꼬치"]}, {"id": "cafe", "aliases": ["카페", "카페집", "커피", "커피숍", "디저트"], "targets": ["카페", "커피", "디저트", "브런치"]}, {"id": "curry", "aliases": ["카레", "카레집", "커리", "커리집", "일본카레"], "targets": ["카레", "커리"]}, {"id": "pasta", "aliases": ["파스타", "파스타집", "생면파스타", "이탈리안", "양식"], "targets": ["파스타", "양식", "이탈리안"]}, {"id": "noodle", "aliases": ["국수", "국수집", "칼국수", "칼국수집", "수제비", "면요리"], "targets": ["칼국수", "수제비", "국수"]}, {"id": "dacham", "aliases": ["다찌", "다찌석", "카운터", "카운터석", "카운터자리", "바좌석", "바자리", "바테이블", "바 테이블"], "targets": ["다찌", "다찌석", "카운터", "카운터석", "바테이블", "바 테이블"]}, {"id": "solo", "aliases": ["혼밥", "혼밥가능", "혼밥 가능", "혼밥집", "혼자밥", "1인", "1인석", "1인좌석", "혼자"], "targets": ["혼밥", "1인", "1인석", "혼자"]}, {"id": "parking", "aliases": ["주차", "주차장", "주차가능", "주차 가능", "주차할곳", "주차되는"], "targets": ["주차", "자주식", "기계식", "발렛", "공영", "무료", "쉬움"]}, {"id": "free_parking", "aliases": ["무료주차", "무료 주차", "주차무료", "무료주차장", "공짜주차", "주차공짜", "무료"], "targets": ["무료"]}, {"id": "self_parking", "aliases": ["자주식", "자주식주차"], "targets": ["자주식"]}, {"id": "easy_parking", "aliases": ["주차쉬움", "주차 쉬움", "쉬움", "주차편한", "주차 편한", "주차편해", "주차하기편한", "주차하기편해", "주차쉽게"], "targets": ["쉬움", "주차쉬움"]}, {"id": "no_parking", "aliases": ["주차불가", "주차 불가", "주차불가능", "주차없음", "주차안됨", "주차안돼"], "targets": ["주차불가", "주차 불가"]}, {"id": "mechanical", "aliases": ["기계식", "기계주차", "기계주차장"], "targets": ["기계식"]}, {"id": "valet", "aliases": ["발렛", "발렛주차", "발렛파킹"], "targets": ["발렛"]}, {"id": "public_parking", "aliases": ["공영주차장", "공영주차", "공영"], "targets": ["공영"]}, {"id": "wide_slot", "aliases": ["주차칸넓음", "주차칸 넓음", "주차넓음", "주차장넓음", "넓은주차장"], "targets": ["주차칸넓음", "주차칸 넓음", "넓"]}, {"id": "donkatsu", "aliases": ["돈까스", "돈가스", "수제돈까스", "수제돈가스", "왕돈까스"], "targets": ["돈가스", "돈까스"]}]}</script>
-<script id="place-data" type="application/json" data-base="/real-info">[{"id": "sejong-daepyeong-eeopoteu327", "city": "sejong", "name": "에어포트327", "confirmed": true, "confidence": "mixed", "category": "restaurant", "category_name": "맛집", "industry": "western", "filters": ["self", "free", "counter", "no_break", "solo_avail", "parking_ok"], "parking_summary": "자주식 · 무료", "latest_post_date": "2026-12-29", "latest_post_label": "2026.12.29", "solo_label": "다찌석", "tags": ["다찌석", "후기 엇갈림"], "lat": 36.4736877776628, "lng": 127.274934011671, "url": "/matjip/place/sejong-daepyeong-eeopoteu327/", "area_short": "대평동", "search": "에어포트327 세종 대평동 대평동 대평 양식·파스타 restaurant 세종특별자치시 대평3길 18 자주식 3시간 무료 무료주차 다찌석 주차 난이도 조용함 영업 11:00~22:00 자주식 · 무료 11:00~22:00 영업 시간 까페 11:00 ~ 22:00, 브런치 11:00 ~ 16:00 없음 브레이크타임 : 없음 정기 휴무 없음 (네이버 공지 또는 인스타 참고) 건물 지하주차장 · 3시간 무료 · 매장 앞 태블릿 주차 등록 주차: 건물 지하주차장 이용 (태블릿 등록 시 최대 3시간 무료) 바테이블도 있어요! 건물 지하주차장에 주차하고 7층으로 올라갑니다. 에어포트 327카페는 3시간 주차지원을 해줍니다! 주차는 카페에서 정산하면 3시간 무료에요 카페 이용시 이 태블릿에 등록하면 3시간 무료 주차 등록이 가능합니다. 바 테이블부터 시작해서 8인이상 단체 테이블까지..! 세종 에어포트 327 | 금강뷰 대형브런치카페·미니 슈퍼카 존, 언니·.... 세종_ 포토존부터 키즈모터쇼 까지 다양한 놀거리 에어포트 327(2026.1.... [세종시 카페 | 에어포트 327] 금강뷰, 대형카페, 내돈내산 솔직후기 세종 대평동 야경 트리 예쁜 카페 에어포트327 세종 대평동 뷰맛집 대형카페 에어포트327 브런치와 아이와 함께 가.... [세종/대평동] 에어포트 327 아이와 함께 가기 좋은 카페 내돈내산 솔.... 세종 대형카페 에어포트327｜금강뷰 브런치와 키즈모터쇼 즐기기 세종 대형카페 에어포트 327, 30개월 아이랑 주말 방문 후기 (주차·아.... [세종 대형카페] 크리스마스 트리 카페 에어포트 327, 아기랑 자동차 .... 겨울 한정 낮보다 밤이 멋있는 세종 대평동 대형 카페 '에어포트327' 세종 l 금강 뷰 맛집 카페. 에어포트 327 l 주차, 모임용 룸 세종 대평동 카페 에어포트 327 금강뷰 베이커리 맛집 [세종] 카페 추천｜에어포트 327, 7층에서 즐기는 금강 뷰와 고소한 .... 세종호수공원 근처 대형카페 에어포트327 세종 에어포트327 내돈내산｜넓은 대형카페 찾다가 다녀온 솔직 후.... 포토존이 예쁜 금강뷰 대형 베이커리카페 세종 에어포트 327 세종 대형카페 에어포트327 탁 트인 뷰에 반한 주말 나들이 세종 금강 뷰 대형카페 추천 \"에어포트 327\" 브런치부터 디저트까지 .... 세종 / 세종 카페 / airport 327 (에어포트 327) / 뷰도 좋고 브런치도 가.... [세종]세종카페 추천: 에어포트327 주차, 메뉴, 우베라떼 맛평가 금강뷰 세종 대평동 브런치 카페 \u003c에어포트327\u003e, 세종에도 이런 뷰카.... 세종 대형 카페 대평동 에어포트327 리버뷰 카페 [에어포트327]탁트인 금강뷰와 넓고 색다른 공간을 즐길 수 있는 세.... 세종 브런치 에어포트327 영평사 가기 전에 들르기 좋은 뷰 좋은 브.... 세종 대평동 에어포트 327 카페 방문 후기 대형카페 뷰 맛집 세종 대평동 카페 에어포트327｜통창 뷰맛집 대형카페, 야경 데이트 .... 세종 카페 | 대형 브런치 카페, 리버뷰 '에어포트327' 세종대형카페 브런치가 있는 에어포트327 세종 대평동 에어포트327 카페ㅣ가족·아기동반 가능 대형카페 후기", "hours": {"hours_known": true, "break_known": true, "closed_known": true, "days": {"mon": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "tue": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "wed": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "thu": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "fri": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "sat": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}, "sun": {"closed": false, "intervals": [["11:00", "22:00"]], "breaks": [], "note": ""}}, "exceptions": {}}, "youtube": null, "gov_spend": null}, {"id": "sejong-daepyeong-entikbokko", "city": "sejong", "name": "엔틱보꼬", "confirmed": true, "confidence": "mixed", "category": "cafe", "category_name": "카페", "industry": "cafe_brunch", "filters": ["free", "counter", "solo_avail", "parking_ok"], "parking_summary": "무료", "latest_post_date": "2026-10-10", "latest_post_label": "2026.10.10", "solo_label": "다찌석", "tags": ["다찌석", "후기 엇갈림"], "lat": 36.4744516246573, "lng": 127.275860601931, "url": "/matjip/place/sejong-daepyeong-entikbokko/", "area_short": "대평동", "search": "엔틱보꼬 세종 대평동 대평동 대평 카페 cafe 세종특별자치시 대평로 87 무료주차 다찌석 주차 유형 주차 난이도 조용함 무료 월요일 영업시간은 10시 30분부터 시작하고 월요일 정기휴무인데 무료 주차 주차는 무료라서 편했는데 출입구가 하나라 차가 들어가고 나오는 게 은근 쉽지 않았다. 카운터 바로 옆에 플레이팅 되어 있는 이 그릇들과 소품은 모두 구매 가능한 제품들이에요. 남녀 구분 남/녀 화장실 구분 주차정보 : 무료 주차 · 2층 맛집 입점으로 주차가 혼잡하오니 근처 주차장 이용을 부탁드립니다^^ 카운터석 세종 대평동 유럽감성 가득한 카페 :: 엔틱보꼬 세종 대평동 카페 맛집 엔틱보꼬 예쁜 그릇 구경하며 즐기는 커피와.... 우아한 도자기를 사랑하신다면 세종 카페 엔틱보꼬 세종 대평동 카페 엔틱보꼬, 앤틱 감성 가득한 분위기 맛집 [세종/대평동] 차와 커피가 맛있고 분위기 좋은 카페, 엔틱보꼬 세종 예쁜 카페 엔틱보꼬 (소니 a7r6 사진, 영상) 대평동 힐링카페 \"엔틱보꼬\" 세종 대평동 조용한 카페 _ 엔틱보꼬 세종시 앤틱 빈티지 카페 모음(인베이지, 엔틱보꼬, 유로비, 에브리.... 세종 대평동카페 엔틱보꼬 포토존 거울샷 많아요 세종 카페 추천 엔틱보꼬 드레스코드 생각나는 공간 세종 대평동 엔틱보꼬 내돈내산｜유럽 감성 앤틱카페에서 커피 한 .... 우아한 티타임 유럽풍카페 엔틱보꼬 [세종 대평동] 엔틱한 감성 카페 엔틱보꼬 세종 카페 엔틱보꼬 대평동 브리저튼 카페 [내돈내산] 엔틱을 좋아하시나요? 세종시 대평동 엔틱카페 + 북카페 .... 세종 엔틱보꼬, 유럽 엔틱 감성 그 자체… 들어가는 순간 탄성 나오.... 세종엔틱카페 대평동 엔틱보꼬 대관가능 북카페 엄마랑데이트 [세종 엔틱보꼬] 차도 마시고 책도 읽고 예쁜 그릇도 구경하는 대평.... 세종[대평동 리버뷰 맛집]대관카페 엔틱보꼬 대전 근교 카페 세종시 엔틱보꼬에서 즐기는 티타임 유럽풍 엔틱보꼬까페 가볼까요? [세종 대관가능카페] 엔틱보꼬, 엔틱그릇판매하는 엔티크카페 세종 가볼만한 곳 유럽풍 감성 대관카페 엔틱보꼬 세종 대평동 앤틱카페 북카페 분위기 좋은 엔틱보꼬", "hours": {"hours_known": false, "break_known": false, "closed_known": true, "days": {"mon": {"closed": true, "intervals": [], "breaks": [], "note": ""}, "tue": {"closed": false, "intervals": [], "breaks": [], "note": ""}, "wed": {"closed": false, "intervals": [], "breaks": [], "note": ""}, "thu": {"closed": false, "intervals": [], "breaks": [], "note": ""}, "fri": {"closed": false, "intervals": [], "breaks": [], "note": ""}, "sat": {"closed": false, "intervals": [], "breaks": [], "note": ""}, "sun": {"closed": false, "intervals": [], "breaks": [], "note": ""}}, "exceptions": {}}, "youtube": null, "gov_spend": null}, {"id": "sejong-daepyeong-haedeulkkomagimbap", "city": "sejong", "name": "해들꼬마김밥", "confirmed": false, "confidence": "low", "category": "restaurant", "category_name": "맛집", "industry": "korean", "filters": ["solo_ok", "counter", "solo_avail", "low_info"], "parking_summary": null, "latest_post_date": "2026-07-19", "latest_post_label": "2026.07.19", "solo_label": "혼밥 가능", "tags": ["혼밥 가능"], "lat": 36.47228926093222, "lng": 127.27839691968951, "url": "/matjip/place/sejong-daepyeong-haedeulkkomagimbap/", "area_short": "대평동", "search": "해들꼬마김밥 세종 대평동 대평동 대평 분식 restaurant 세종특별자치시 대평1길 38 혼밥 가능 영업 월·화·수·목·금 08:00~20:00 다찌/카운터석 월·화·수·목·금 08:00~20:00 영업시간 : 월, 화, 수, 목, 금 08:00 - 20:00 매주 일요일 휴무일 : 정기휴무 (매주 일요일) 갓길 주차 10분 단속중(11:30~14시 제외) 다찌석 사진에 안보이는 2인용 테이블 1개 ㄱ자 모양 바 테이블에 4자리 정도 있답니다 ! 매장 내부는 협소한 편이고 혼밥하기 좋은 구조입니다 ㅎㅎ 혼밥 하기도 좋은 대평동 맛집 [세종] 대평동 꼬마김밥 맛집 또간집 해들꼬마김밥 내돈내산 세종 대평동 꼬마김밥 맛집 해들꼬마김밥 | 떡볶이도 맛있는 분식집 [세종] 대평동 분식집 꼬마김밥 맛집 또간집 해들꼬마김밥 내돈내산 세종시 대평동 분식맛집 \u003c해들꼬마김밥\u003e에서 만원의 행복 누리기 :d 세종시 분식 맛집 해들꼬마김밥(국물떡볶이, 꼬마김밥, 우동 맛있어....", "hours": {"hours_known": true, "break_known": false, "closed_known": true, "days": {"mon": {"closed": false, "intervals": [["08:00", "20:00"]], "breaks": [], "note": ""}, "tue": {"closed": false, "intervals": [["08:00", "20:00"]], "breaks": [], "note": ""}, "wed": {"closed": false, "intervals": [["08:00", "20:00"]], "breaks": [], "note": ""}, "thu": {"closed": false, "intervals": [["08:00", "20:00"]], "breaks": [], "note": ""}, "fri": {"closed": false, "intervals": [["08:00", "20:00"]], "breaks": [], "note": ""}, "sat": {"closed": false, "intervals": [], "breaks": [], "note": ""}, "sun": {"closed": true, "intervals": [], "breaks": [], "note": ""}}, "exceptions": {}}, "youtube": null, "gov_spend": null}]</script>
+<script id="search-config" type="application/json">{"stopwords":["맛집","맛집추천","식당","가게","곳","추천","근처","주변","세종시","세종","세종특별자치시","맛있는","유명한","인기","동네","밥집","먹을곳","먹을만한곳","갈곳","갈만한곳","맛있는집"],"particles":["에서는","으로는","에서","으로","부터","까지","처럼","보다","이나","이랑","하고","이다","입니다","은","는","이","가","을","를","에","의","도","만","와","과","로","랑","나"],"concepts":[{"id":"meat","aliases":["삼겹살","삼겹살집","목살","돼지고기","돼지","고기집","고깃집","고기","구이","고기구이","한돈","흑돼지","오겹살"],"targets":["고깃집","고기","흑돼지","돼지","한돈","삼겹살","목살","오겹살","소금구이"]},{"id":"izakaya","aliases":["술집","이자카야","꼬치","꼬치구이","야키토리","혼술"],"targets":["이자카야","야키토리","술집","참치","사시미","꼬치"]},{"id":"cafe","aliases":["카페","카페집","커피","커피숍","디저트"],"targets":["카페","커피","디저트","브런치"]},{"id":"curry","aliases":["카레","카레집","커리","커리집","일본카레"],"targets":["카레","커리"]},{"id":"pasta","aliases":["파스타","파스타집","생면파스타","이탈리안","양식"],"targets":["파스타","양식","이탈리안"]},{"id":"noodle","aliases":["국수","국수집","칼국수","칼국수집","수제비","면요리"],"targets":["칼국수","수제비","국수"]},{"id":"dacham","aliases":["다찌","다찌석","카운터","카운터석","카운터자리","바좌석","바자리","바테이블","바 테이블"],"targets":["다찌","다찌석","카운터","카운터석","바테이블","바 테이블"]},{"id":"solo","aliases":["혼밥","혼밥가능","혼밥 가능","혼밥집","혼자밥","1인","1인석","1인좌석","혼자"],"targets":["혼밥","1인","1인석","혼자"]},{"id":"parking","aliases":["주차","주차장","주차가능","주차 가능","주차할곳","주차되는"],"targets":["주차","자주식","기계식","발렛","공영","무료","쉬움"]},{"id":"free_parking","aliases":["무료주차","무료 주차","주차무료","무료주차장","공짜주차","주차공짜","무료"],"targets":["무료"]},{"id":"self_parking","aliases":["자주식","자주식주차"],"targets":["자주식"]},{"id":"easy_parking","aliases":["주차쉬움","주차 쉬움","쉬움","주차편한","주차 편한","주차편해","주차하기편한","주차하기편해","주차쉽게"],"targets":["쉬움","주차쉬움"]},{"id":"no_parking","aliases":["주차불가","주차 불가","주차불가능","주차없음","주차안됨","주차안돼"],"targets":["주차불가","주차 불가"]},{"id":"mechanical","aliases":["기계식","기계주차","기계주차장"],"targets":["기계식"]},{"id":"valet","aliases":["발렛","발렛주차","발렛파킹"],"targets":["발렛"]},{"id":"public_parking","aliases":["공영주차장","공영주차","공영"],"targets":["공영"]},{"id":"wide_slot","aliases":["주차칸넓음","주차칸 넓음","주차넓음","주차장넓음","넓은주차장"],"targets":["주차칸넓음","주차칸 넓음","넓"]},{"id":"donkatsu","aliases":["돈까스","돈가스","수제돈까스","수제돈가스","왕돈까스"],"targets":["돈가스","돈까스"]}]}</script>
+<script id="list-config" type="application/json">{"badge_labels":{"solo":"혼밥","counter":"다찌석","single_seat":"1인석","free_parking":"무료주차","easy_parking":"주차 쉬움","quiet":"조용","youtube":"유튜브","gov_spend":"공공기관 이용"},"page_size":40,"more_step":40}</script>
+<script id="place-data" type="application/json" data-base="/real-info">[{"id":"sejong-daepyeong-eeopoteu327","city":"sejong","name":"에어포트327","confidence":"mixed","category":"restaurant","category_name":"맛집","industry":"western","filters":["self","free","counter","no_break","solo_avail","parking_ok"],"parking_summary":"자주식 · 무료","latest_post_date":"2026-12-29","latest_post_label":"2026.12.29","badges":["counter","free_parking"],"tags":["다찌석","후기 엇갈림"],"lat":36.4736877776628,"lng":127.274934011671,"url":"/matjip/place/sejong-daepyeong-eeopoteu327/","area_short":"대평동","youtube":null,"gov_spend":null},{"id":"sejong-daepyeong-entikbokko","city":"sejong","name":"엔틱보꼬","confidence":"mixed","category":"cafe","category_name":"카페","industry":"cafe_brunch","filters":["free","counter","solo_avail","parking_ok"],"parking_summary":"무료","latest_post_date":"2026-10-10","latest_post_label":"2026.10.10","badges":["counter","free_parking"],"tags":["다찌석","후기 엇갈림"],"lat":36.4744516246573,"lng":127.275860601931,"url":"/matjip/place/sejong-daepyeong-entikbokko/","area_short":"대평동","youtube":null,"gov_spend":null},{"id":"sejong-daepyeong-haedeulkkomagimbap","city":"sejong","name":"해들꼬마김밥","confidence":"low","reason":"확인된 항목 1개 · 서로 다른 후기 4명","category":"restaurant","category_name":"맛집","industry":"korean","filters":["solo_ok","counter","solo_avail","low_info"],"parking_summary":null,"latest_post_date":"2026-07-19","latest_post_label":"2026.07.19","badges":["solo","counter"],"tags":["혼밥 가능"],"lat":36.47228926093222,"lng":127.27839691968951,"url":"/matjip/place/sejong-daepyeong-haedeulkkomagimbap/","area_short":"대평동","youtube":null,"gov_spend":null}]</script>
 </main>
 <footer class="site-footer">
   <div class="wrap footer-in">
@@ -310,10 +260,11 @@
     <p class="foot-links"><a href="/real-info/">홈</a><a href="/real-info/matjip/">맛집·카페</a><a href="/real-info/cafe/">진짜 카페</a><a href="/real-info/report/">제보·정정</a><a href="/real-info/privacy/">개인정보처리방침</a><a href="/real-info/privacy/#sources">데이터 출처 안내</a></p>
   </div>
 </footer>
-<script src="/real-info/assets/foot-tap.js?v=20261230m28" defer></script>
+<script src="/real-info/assets/foot-tap.js?v=20261230m29" defer></script>
 <script src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=0ba64d3fdb9507009da918985d34dae3&amp;autoload=false&amp;libraries=clusterer"></script>
-<script src="/real-info/assets/hours.js?v=20261230m28" defer></script>
-<script src="/real-info/assets/bookmarks.js?v=20261230m28" defer></script>
-<script src="/real-info/assets/app.js?v=20261230m28" defer></script>
+<script src="/real-info/assets/hours.js?v=20261230m29" defer></script>
+<script src="/real-info/assets/bookmarks.js?v=20261230m29" defer></script>
+<script src="/real-info/assets/search-core.js?v=20261230m29" defer></script>
+<script src="/real-info/assets/app.js?v=20261230m29" defer></script>
 </body>
 </html>

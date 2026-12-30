@@ -2297,3 +2297,34 @@ main { padding-top: 8px; padding-bottom: 24px; }
   .review-card { padding: 11px 12px; }
   .yt-jump { width: 100%; justify-content: center; }
 }
+
+/* ================= M29 — 목록 초기 렌더 다이어트(더 보기) · 상세 고정 CTA · 후기 더보기 · 제보 장소 검색 ================= */
+.list-more-wrap { display: flex; justify-content: center; margin: 14px 0 4px; }
+.list-more-wrap[hidden] { display: none; }
+.list-more { min-height: 44px; }
+.list-more[hidden] { display: none; }
+.home-search-more { display: flex; align-items: center; justify-content: center; min-height: 44px; margin: 8px 0 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--accent-ink); font-size: 13.5px; font-weight: 750; }
+.home-search-more:hover { border-color: var(--line-strong); text-decoration: none; }
+.home-search-more[hidden] { display: none; }
+.review-more-wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 10px 0 0; }
+.review-more, .review-collapse { min-height: 44px; }
+.review-more[hidden], .review-collapse[hidden], .review-top[hidden] { display: none; }
+.review-top { display: inline-flex; align-items: center; min-height: 44px; margin-left: auto; padding: 0 4px; color: var(--accent-ink); font-size: 13px; font-weight: 750; text-decoration: underline; text-underline-offset: 2px; }
+.place-cta-bar { display: none; }
+@media (max-width: 640px) {
+  .place-cta-bar { position: fixed; z-index: 90; left: 0; right: 0; bottom: 0; display: flex; gap: 6px; padding: 8px 10px calc(8px + env(safe-area-inset-bottom)); background: rgba(255, 255, 255, .97); border-top: 1px solid var(--line); box-shadow: 0 -4px 16px rgba(17, 24, 39, .08); }
+  .cta-btn { flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 6px; border: 1px solid var(--line-strong); border-radius: 12px; background: var(--surface); color: var(--ink); font-family: inherit; font-size: 13px; font-weight: 750; white-space: nowrap; cursor: pointer; }
+  .cta-btn.cta-primary { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+  .cta-btn.is-saved { border-color: var(--accent); color: var(--accent-ink); }
+  .page-place { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+  .page-place .toast { bottom: calc(78px + env(safe-area-inset-bottom)); }
+}
+.place-search-box { position: relative; }
+.place-search-box .search-ico { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+.place-search-input { padding-left: 38px; padding-right: 46px; }
+.place-search-box .search-clear { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); margin: 0; }
+.place-search-box .search-clear[hidden] { display: none; }
+.place-search-count { margin: 0; font-size: 12px; font-weight: 650; color: var(--accent-ink); }
+.place-search-count[hidden] { display: none; }
+.report-privacy-note { margin: 0; font-size: 12px; color: var(--muted); line-height: 1.6; }
+.report-privacy-note a { color: var(--accent-ink); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
