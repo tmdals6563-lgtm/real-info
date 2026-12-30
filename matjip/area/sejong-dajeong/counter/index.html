@@ -14,14 +14,14 @@
 <meta property="og:url" content="https://tmdals6563-lgtm.github.io/real-info/matjip/area/sejong-dajeong/counter/">
 <meta property="og:site_name" content="진짜 정보">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://tmdals6563-lgtm.github.io/real-info/assets/og-image.png?v=20261230m31">
+<meta property="og:image" content="https://tmdals6563-lgtm.github.io/real-info/assets/og-image.png?v=20261230m32">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="real-info · 진짜 정보 — 협찬·체험단이 아닌 후기만 모은 지도">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#FAFAF9">
 <link rel="stylesheet" href="/real-info/assets/fonts/pretendard/pretendard-dynamic-subset.css">
-<link rel="stylesheet" href="/real-info/assets/style.css?v=20261230m31">
+<link rel="stylesheet" href="/real-info/assets/style.css?v=20261230m32">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ItemList","name":"다정동 다찌·카운터석 진짜 맛집","numberOfItems":4,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dajeong-kongkape/","name":"콩카페 세종다정점"},{"@type":"ListItem","position":2,"url":"https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dajeong-kkomaguksi/","name":"꼬마국시"},{"@type":"ListItem","position":3,"url":"https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dajeong-jinjjabanjeom/","name":"진짜반점 다정점"},{"@type":"ListItem","position":4,"url":"https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-dajeong-uju/","name":"우주 본점"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"진짜 정보","item":"https://tmdals6563-lgtm.github.io/real-info/"},{"@type":"ListItem","position":2,"name":"진짜 맛집","item":"https://tmdals6563-lgtm.github.io/real-info/matjip/"},{"@type":"ListItem","position":3,"name":"세종 다정동","item":"https://tmdals6563-lgtm.github.io/real-info/matjip/area/sejong-dajeong/"},{"@type":"ListItem","position":4,"name":"다찌·카운터석","item":"https://tmdals6563-lgtm.github.io/real-info/matjip/area/sejong-dajeong/counter/"}]}]}</script>
 </head>
 <body class="page-list">
@@ -42,32 +42,18 @@
 
 <div class="browse" id="browse">
   <aside class="map-panel" id="map-panel" aria-label="지도">
-    <p class="map-fold-note">지도가 접혀 있어요</p>
     <div class="map-loading" id="places-map-loading">
       <p class="map-loading-msg" role="status">지도를 불러오는 중…</p>
     </div>
     <div id="places-map" class="places-map"></div>
     <p class="map-fallback" id="map-fallback" hidden>지도를 불러오지 못했습니다. 목록에서 장소와 카카오맵·네이버지도 링크를 확인하세요.</p>
-    <p class="map-note" id="map-note" hidden></p>
-    <p class="map-legend" id="map-legend" hidden aria-hidden="true">
-      <span class="legend-item"><span class="legend-dot legend-dot-restaurant"></span>맛집</span>
-      <span class="legend-item"><span class="legend-dot legend-dot-cafe"></span>카페</span>
-      <span class="legend-item"><span class="legend-dot legend-dot-low"></span>정보 부족</span>
-    </p>
     <button type="button" class="search-area-pill" id="search-area-pill" hidden>이 지역 <span id="search-area-count">0</span>곳 보기</button>
-    <div class="map-controls" id="map-controls" role="group" aria-label="지도 크기 설정">
-      <button type="button" class="map-ctl" id="map-size-toggle" aria-pressed="false" aria-label="지도 크게 보기">크게</button>
-      <button type="button" class="map-ctl" id="map-fold-toggle" aria-expanded="true" aria-controls="places-map" aria-label="지도 접기">접기</button>
-    </div>
   </aside>
   <aside class="list-rail" id="list-rail" aria-label="목록과 조건 필터">
     <div class="sheet-head" id="sheet-head">
-      <span class="sheet-grab" aria-hidden="true"></span>
-      <div class="sheet-steps" id="sheet-steps" role="group" aria-label="목록·지도 보기 크기">
-        <button type="button" class="sheet-step" id="sheet-step-map" data-sheet-step="map" aria-pressed="false">지도 크게</button>
-        <button type="button" class="sheet-step is-active" id="sheet-step-half" data-sheet-step="half" aria-pressed="true">반만</button>
-        <button type="button" class="sheet-step" id="sheet-step-list" data-sheet-step="list" aria-pressed="false">목록 전체</button>
-      </div>
+      <button type="button" class="sheet-grab" id="sheet-grab" aria-label="목록 시트 크기 — 끌어서 조절하거나 눌러서 지도·반만·목록 전체 전환" aria-controls="list-rail" title="끌어서 크기 조절 · 탭해서 전환">
+        <span class="sheet-grab-pill" aria-hidden="true"></span>
+      </button>
     </div>
 
     <div class="rail-scroll" id="rail-scroll">
@@ -251,7 +237,7 @@
         </div>
 
 
-        <p class="list-note">목록 카드는 이름·분야·동네·지금 영업 중인지·확인된 가능 항목 배지·마지막 확인일만 보여 줍니다. 기본 정렬은 최근 확인일 순이며 광고나 임의의 맛 점수는 쓰지 않습니다. 배지는 실제로 확인된 긍정 항목(혼밥·다찌석·1인석·무료주차·주차 쉬움·조용·유튜브·공공기관 이용)만 표시하고, 불가·미확인·엇갈린 항목은 띄우지 않습니다. ‘정보 부족’은 확정된 공통 정보가 거의 없거나 핵심 정보가 1:1로 엇갈린 곳입니다. 영업 상태 배지는 저장된 영업시간을 바탕으로 계산한 참고값이니 방문 전 실제 운영 여부를 확인하세요.</p>
+        <p class="list-note">목록 카드는 영업 상태·이름·업종·동네·주차·혼밥·유튜브·업추비 배지만 보여 줍니다. 기본 정렬은 최근 확인일 순이며 광고나 임의의 맛 점수는 쓰지 않습니다. ‘업추비’ 배지는 동네별 하이브리드 기준(최소 2회, 업추비 가게 10곳 이상인 동네는 상위 40%)을 넘는 공공기관·지자체 업무추진비 공개 결제 내역이 있을 때만 표시하고, 자세한 내역은 상세 페이지에 모두 있습니다. ‘정보 부족’은 확정된 공통 정보가 거의 없거나 핵심 정보가 1:1로 엇갈린 곳입니다. 영업 상태 배지는 저장된 영업시간을 바탕으로 계산한 참고값이니 방문 전 실제 운영 여부를 확인하세요.</p>
       </div>
     </div>
   </aside>
@@ -268,23 +254,16 @@
 
 
 <script id="search-config" type="application/json">{"stopwords":["맛집","맛집추천","식당","가게","곳","추천","근처","주변","세종시","세종","세종특별자치시","맛있는","유명한","인기","동네","밥집","먹을곳","먹을만한곳","갈곳","갈만한곳","맛있는집"],"particles":["에서는","으로는","에서","으로","부터","까지","처럼","보다","이나","이랑","하고","이다","입니다","은","는","이","가","을","를","에","의","도","만","와","과","로","랑","나"],"concepts":[{"id":"meat","aliases":["삼겹살","삼겹살집","목살","돼지고기","돼지","고기집","고깃집","고기","구이","고기구이","한돈","흑돼지","오겹살"],"targets":["고깃집","고기","흑돼지","돼지","한돈","삼겹살","목살","오겹살","소금구이"]},{"id":"izakaya","aliases":["술집","이자카야","꼬치","꼬치구이","야키토리","혼술"],"targets":["이자카야","야키토리","술집","참치","사시미","꼬치"]},{"id":"cafe","aliases":["카페","카페집","커피","커피숍","디저트"],"targets":["카페","커피","디저트","브런치"]},{"id":"curry","aliases":["카레","카레집","커리","커리집","일본카레"],"targets":["카레","커리"]},{"id":"pasta","aliases":["파스타","파스타집","생면파스타","이탈리안","양식"],"targets":["파스타","양식","이탈리안"]},{"id":"noodle","aliases":["국수","국수집","칼국수","칼국수집","수제비","면요리"],"targets":["칼국수","수제비","국수"]},{"id":"dacham","aliases":["다찌","다찌석","카운터","카운터석","카운터자리","바좌석","바자리","바테이블","바 테이블"],"targets":["다찌","다찌석","카운터","카운터석","바테이블","바 테이블"]},{"id":"solo","aliases":["혼밥","혼밥가능","혼밥 가능","혼밥집","혼자밥","1인","1인석","1인좌석","혼자"],"targets":["혼밥","1인","1인석","혼자"]},{"id":"parking","aliases":["주차","주차장","주차가능","주차 가능","주차할곳","주차되는"],"targets":["주차","자주식","기계식","발렛","공영","무료","쉬움"]},{"id":"free_parking","aliases":["무료주차","무료 주차","주차무료","무료주차장","공짜주차","주차공짜","무료"],"targets":["무료"]},{"id":"self_parking","aliases":["자주식","자주식주차"],"targets":["자주식"]},{"id":"easy_parking","aliases":["주차쉬움","주차 쉬움","쉬움","주차편한","주차 편한","주차편해","주차하기편한","주차하기편해","주차쉽게"],"targets":["쉬움","주차쉬움"]},{"id":"no_parking","aliases":["주차불가","주차 불가","주차불가능","주차없음","주차안됨","주차안돼"],"targets":["주차불가","주차 불가"]},{"id":"mechanical","aliases":["기계식","기계주차","기계주차장"],"targets":["기계식"]},{"id":"valet","aliases":["발렛","발렛주차","발렛파킹"],"targets":["발렛"]},{"id":"public_parking","aliases":["공영주차장","공영주차","공영"],"targets":["공영"]},{"id":"wide_slot","aliases":["주차칸넓음","주차칸 넓음","주차넓음","주차장넓음","넓은주차장"],"targets":["주차칸넓음","주차칸 넓음","넓"]},{"id":"donkatsu","aliases":["돈까스","돈가스","수제돈까스","수제돈가스","왕돈까스"],"targets":["돈가스","돈까스"]}]}</script>
-<script id="list-config" type="application/json">{"badge_labels":{"solo":"혼밥","counter":"다찌석","single_seat":"1인석","free_parking":"무료주차","easy_parking":"주차 쉬움","quiet":"조용","youtube":"유튜브","gov_spend":"공공기관 이용"},"page_size":40,"more_step":40}</script>
-<script id="place-data" type="application/json" data-base="/real-info">[{"id":"sejong-dajeong-kongkape","city":"sejong","name":"콩카페 세종다정점","confidence":"mixed","category":"cafe","category_name":"카페","industry":"cafe_brunch","filters":["counter","single_table","quiet","no_break","solo_avail"],"parking_summary":null,"latest_post_date":"2026-12-29","latest_post_label":"2026.12.29","badges":["counter","single_seat","quiet"],"tags":["1인석","조용","후기 엇갈림"],"lat":36.4980393810428,"lng":127.235051824764,"url":"/matjip/place/sejong-dajeong-kongkape/","area_short":"다정동","youtube":null,"gov_spend":null},{"id":"sejong-dajeong-kkomaguksi","city":"sejong","name":"꼬마국시","confidence":"mostly","category":"restaurant","category_name":"맛집","industry":"korean","filters":["self","solo_ok","counter","solo_avail","parking_ok"],"parking_summary":"자주식 · 무료","latest_post_date":"2026-12-28","latest_post_label":"2026.12.28","badges":["solo","counter","free_parking"],"tags":["혼밥 가능"],"lat":36.4949727559303,"lng":127.24925506639765,"url":"/matjip/place/sejong-dajeong-kkomaguksi/","area_short":"다정동","youtube":null,"gov_spend":null},{"id":"sejong-dajeong-jinjjabanjeom","city":"sejong","name":"진짜반점 다정점","confidence":"mostly","category":"restaurant","category_name":"맛집","industry":"asian","filters":["self","free","easy","solo_ok","counter","single_table","quiet","no_break","solo_avail","parking_ok"],"parking_summary":"자주식 · 쉬움 · 무료","latest_post_date":"2026-12-22","latest_post_label":"2026.12.22","badges":["solo","counter","single_seat","free_parking","easy_parking","quiet"],"tags":["다찌석","1인석","혼밥 가능","조용"],"lat":36.4951818205113,"lng":127.249256852467,"url":"/matjip/place/sejong-dajeong-jinjjabanjeom/","area_short":"다정동","youtube":null,"gov_spend":null},{"id":"sejong-dajeong-uju","city":"sejong","name":"우주 본점","confidence":"mixed","category":"restaurant","category_name":"맛집","industry":"meat","filters":["easy","counter","quiet","solo_avail","parking_ok"],"parking_summary":"쉬움","latest_post_date":"2026-11-10","latest_post_label":"2026.11.10","badges":["counter","easy_parking","quiet"],"tags":["다찌석","조용","후기 엇갈림"],"lat":36.4980393810648,"lng":127.235051824765,"url":"/matjip/place/sejong-dajeong-uju/","area_short":"다정동","youtube":null,"gov_spend":null}]</script>
+<script id="list-config" type="application/json">{"badge_labels":{"solo":"혼밥","counter":"다찌석","single_seat":"1인석","free_parking":"무료주차","easy_parking":"주차 쉬움","quiet":"조용","youtube":"유튜브","gov_spend":"공공기관 이용"},"page_size":40,"more_step":40,"gov_spend_thresholds":{"sejong-dodam":2,"sejong-naseong":2},"gov_tooltip":"공공기관·지자체 업무추진비 공개 결제 내역"}</script>
+<script id="place-data" type="application/json" data-base="/real-info">[{"id":"sejong-dajeong-kongkape","city":"sejong","name":"콩카페 세종다정점","confidence":"mixed","category":"cafe","category_name":"카페","subcategory":"카페","industry":"cafe_brunch","filters":["counter","single_table","quiet","no_break","solo_avail"],"parking_summary":null,"latest_post_date":"2026-12-29","latest_post_label":"2026.12.29","badges":["counter","single_seat","quiet"],"lat":36.4980393810428,"lng":127.235051824764,"url":"/matjip/place/sejong-dajeong-kongkape/","area_short":"다정동","youtube":null,"gov_spend":null},{"id":"sejong-dajeong-kkomaguksi","city":"sejong","name":"꼬마국시","confidence":"mostly","category":"restaurant","category_name":"맛집","subcategory":"분식","industry":"korean","filters":["self","solo_ok","counter","solo_avail","parking_ok"],"parking_summary":"자주식 · 무료","latest_post_date":"2026-12-28","latest_post_label":"2026.12.28","badges":["solo","counter","free_parking"],"lat":36.4949727559303,"lng":127.24925506639765,"url":"/matjip/place/sejong-dajeong-kkomaguksi/","area_short":"다정동","youtube":null,"gov_spend":null},{"id":"sejong-dajeong-jinjjabanjeom","city":"sejong","name":"진짜반점 다정점","confidence":"mostly","category":"restaurant","category_name":"맛집","subcategory":"중식","industry":"asian","filters":["self","free","easy","solo_ok","counter","single_table","quiet","no_break","solo_avail","parking_ok"],"parking_summary":"자주식 · 쉬움 · 무료","latest_post_date":"2026-12-22","latest_post_label":"2026.12.22","badges":["solo","counter","single_seat","free_parking","easy_parking","quiet"],"lat":36.4951818205113,"lng":127.249256852467,"url":"/matjip/place/sejong-dajeong-jinjjabanjeom/","area_short":"다정동","youtube":null,"gov_spend":null},{"id":"sejong-dajeong-uju","city":"sejong","name":"우주 본점","confidence":"mixed","category":"restaurant","category_name":"맛집","subcategory":"고깃집","industry":"meat","filters":["easy","counter","quiet","solo_avail","parking_ok"],"parking_summary":"쉬움","latest_post_date":"2026-11-10","latest_post_label":"2026.11.10","badges":["counter","easy_parking","quiet"],"lat":36.4980393810648,"lng":127.235051824765,"url":"/matjip/place/sejong-dajeong-uju/","area_short":"다정동","youtube":null,"gov_spend":null}]</script>
 </main>
-<footer class="site-footer">
-  <div class="wrap footer-in">
-    <p class="foot-brand"><span class="brand-en">real-info</span><span class="brand-dot" aria-hidden="true">·</span>진짜 정보</p>
-    <p class="foot-note">블로그 후기를 교차 확인한 요약입니다. 방문 전 실제 운영·주차 조건을 확인하세요.</p>
-    <p class="foot-links"><a href="/real-info/">홈</a><a href="/real-info/matjip/">맛집·카페</a><a href="/real-info/cafe/">진짜 카페</a><a href="/real-info/report/">제보·정정</a><a href="/real-info/privacy/">개인정보처리방침</a><a href="/real-info/privacy/#sources">데이터 출처 안내</a></p>
-  </div>
-</footer>
 <script id="analytics-config" type="application/json">{"api_base": "https://real-info-api.smcom12.workers.dev", "base": "/real-info"}</script>
-<script src="/real-info/assets/foot-tap.js?v=20261230m31" defer></script>
-<script src="/real-info/assets/analytics.js?v=20261230m31" defer></script>
+<script src="/real-info/assets/foot-tap.js?v=20261230m32" defer></script>
+<script src="/real-info/assets/analytics.js?v=20261230m32" defer></script>
 <script src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=0ba64d3fdb9507009da918985d34dae3&amp;autoload=false&amp;libraries=clusterer"></script>
-<script src="/real-info/assets/hours.js?v=20261230m31" defer></script>
-<script src="/real-info/assets/bookmarks.js?v=20261230m31" defer></script>
-<script src="/real-info/assets/search-core.js?v=20261230m31" defer></script>
-<script src="/real-info/assets/app.js?v=20261230m31" defer></script>
+<script src="/real-info/assets/hours.js?v=20261230m32" defer></script>
+<script src="/real-info/assets/bookmarks.js?v=20261230m32" defer></script>
+<script src="/real-info/assets/search-core.js?v=20261230m32" defer></script>
+<script src="/real-info/assets/app.js?v=20261230m32" defer></script>
 </body>
 </html>

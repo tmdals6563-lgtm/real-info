@@ -86,9 +86,15 @@
   var mapLoading = document.getElementById('places-map-loading');
   var mapSizeToggle = document.getElementById('map-size-toggle');
   var mapFoldToggle = document.getElementById('map-fold-toggle');
-  /* M30: 모바일 3단 바텀시트 — 지도 크게 / 반만 / 목록 전체 */
+  /* M32: 모바일 3단 바텀시트 — 드래그 손잡이(잡고 끌기 · 탭/Enter/Space 순환). 상태: collapsed / half / full */
   var browseEl = document.getElementById('browse');
-  var sheetStepButtons = Array.prototype.slice.call(document.querySelectorAll('.sheet-step[data-sheet-step]'));
+  var railEl = document.getElementById('list-rail');
+  var grabEl = document.getElementById('sheet-grab');
+  var SHEET_ORDER = ['collapsed', 'half', 'full'];
+  var SHEET_COLLAPSED_PX = 60;
+  var SHEET_FULL_TOP_PX = 104;
+  var SHEET_HALF_RATIO = 0.48;
+  var SHEET_FLICK_VELOCITY = 0.45; /* px/ms */
   var sheetStep = 'half';
   var mapExpanded = false;
   var mapFolded = false;
@@ -643,23 +649,83 @@
     });
   }
 
+  /* M32: 카드 배지 헬퍼 — 주차 · 혼밥 · 유튜브(비협찬 영상 존재) · 업추비(하이브리드 문턱 통과) */
+  var GOV_TOOLTIP_TEXT = (listCfg && listCfg.gov_tooltip) || '공공기관·지자체 업무추진비 공개 결제 내역';
+
+  function parkingBadgeLabel(p) {
+    var s = String(p.parking_summary || '');
+    if (s.indexOf('불가') !== -1) return '주차 불가';
+    if (s.indexOf('무료') !== -1) return '무료 주차';
+    if (s) return '주차 가능';
+    if (p.filters && p.filters.indexOf('parking_ok') !== -1) return '주차 가능';
+    return '';
+  }
+
+  function parkingBadgeKind(label) {
+    if (label === '무료 주차') return 'free';
+    if (label === '주차 불가') return 'none';
+    return 'ok';
+  }
+
+  function hasSoloBadge(p) {
+    return !!(p.badges && p.badges.indexOf('solo') !== -1);
+  }
+
+  function youtubeBadgeCount(p) {
+    var yt = p.youtube;
+    if (!yt) return 0;
+    var total = Number(yt.video_count) || 0;
+    var sponsored = Number(yt.sponsored_hint_count) || 0;
+    /* 전부 협찬 힌트인 영상뿐인 곳은 목록 카드에서 제외 */
+    if (total <= 0 || total <= sponsored) return 0;
+    return total;
+  }
+
+  function govBadgeCount(p) {
+    var g = p.gov_spend;
+    if (!g) return 0;
+    var c = Number(g.count) || 0;
+    var threshold = Number(g.threshold) || 2;
+    if (g.badge === false) return 0;
+    if (c < threshold || c < 2) return 0;
+    return c;
+  }
+
   function cardHtml(p, isLow) {
     var info = statusFor(p);
     var dist = nearActive ? placeDistance(p) : null;
     var distHtml = dist != null
       ? '<span class="distance-badge" data-distance-for="' + esc(p.id) + '">' + esc(formatDistance(dist)) + '</span>'
       : '<span class="distance-badge" data-distance-for="' + esc(p.id) + '" hidden></span>';
-    var badgesHtml = '';
-    var keys = p.badges || [];
-    for (var i = 0; i < keys.length; i++) {
-      var key = keys[i];
-      badgesHtml += '<li class="tag badge-pos badge-' + esc(key) + '" data-badge="' + esc(key) + '">' +
-        esc(badgeLabels[key] || key) + '</li>';
+    var factsHtml = '';
+    var park = parkingBadgeLabel(p);
+    if (park) {
+      factsHtml += '<li class="card-fact card-fact-parking card-fact-parking--' + parkingBadgeKind(park) + '" data-badge="parking">' + esc(park) + '</li>';
     }
-    var lowHtml = isLow ? '<li class="card-fact card-fact-low"><span class="conf-badge conf-low">정보 부족</span></li>' : '';
+    if (hasSoloBadge(p)) {
+      factsHtml += '<li class="card-fact card-fact-solo" data-badge="solo">혼밥 가능</li>';
+    }
+    var ytN = youtubeBadgeCount(p);
+    if (ytN > 0) {
+      factsHtml += '<li class="card-fact card-fact-yt" data-badge="youtube">유튜브 ' + ytN + '편</li>';
+    }
+    var govN = govBadgeCount(p);
+    if (govN > 0) {
+      factsHtml += '<li class="card-fact card-fact-gov" data-badge="gov_spend">' +
+        '<span class="gov-count">업추비 ' + govN + '회</span>' +
+        '<button type="button" class="gov-help" data-gov-help aria-expanded="false" aria-label="업추비 설명 보기" title="' + esc(GOV_TOOLTIP_TEXT) + '"><span class="gov-q" aria-hidden="true">?</span></button>' +
+        '<span class="gov-tip" role="tooltip">' + esc(GOV_TOOLTIP_TEXT) + '</span>' +
+      '</li>';
+    }
+    if (isLow) {
+      factsHtml += '<li class="card-fact card-fact-low"><span class="conf-badge conf-low">정보 부족</span></li>';
+    }
+    var factsBlock = factsHtml ? '<ul class="card-facts">' + factsHtml + '</ul>' : '';
     var noteHtml = isLow ? '<p class="card-note">' + esc(p.reason || '') + '</p>' : '';
-    var cls = 'card' + (isLow ? ' card-unconfirmed card-low' : '') + (activeCardId === p.id ? ' is-active' : '');
+    var cls = 'card' + (isLow ? ' card-unconfirmed card-low' : '') + (factsBlock ? '' : ' card-no-facts') + (activeCardId === p.id ? ' is-active' : '');
     var saved = isBookmarked(p.id);
+    var subType = p.subcategory || p.category_name || '';
+    var subHtml = esc(subType) + (p.area_short ? ' · ' + esc(p.area_short) : '');
     return '<article class="' + cls + '" data-place-id="' + esc(p.id) + '" data-confidence="' + esc(p.confidence) + '">' +
       '<a class="card-link" href="' + esc(base + p.url) + '">' +
         '<div class="card-status-row">' +
@@ -667,13 +733,10 @@
           distHtml +
         '</div>' +
         '<div class="card-top"><h3 class="card-name">' + esc(p.name) + '</h3></div>' +
-        '<p class="card-sub">' + esc(p.category_name) + ' · ' + esc(p.area_short) + '</p>' +
-        '<ul class="card-facts">' +
-          badgesHtml + lowHtml +
-          '<li class="card-fact"><span class="card-fact-label">확인</span> <span class="card-fact-value">' + esc(p.latest_post_label || '') + '</span></li>' +
-        '</ul>' +
-        noteHtml +
+        '<p class="card-sub">' + subHtml + '</p>' +
       '</a>' +
+      factsBlock +
+      noteHtml +
       '<div class="card-rail">' +
         '<button type="button" class="card-bookmark bookmark-btn' + (saved ? ' is-saved' : '') + '" data-bookmark-id="' + esc(p.id) + '" data-bookmark-name="' + esc(p.name) + '" aria-pressed="' + (saved ? 'true' : 'false') + '" aria-label="' + esc(p.name) + (saved ? ' 찜 해제' : ' 찜하기') + '">' +
           '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M10 16.8s-6-3.7-6-8.2A3.4 3.4 0 0 1 10 6.2a3.4 3.4 0 0 1 6 2.4c0 4.5-6 8.2-6 8.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>' +
@@ -681,6 +744,49 @@
         '<span class="card-go" aria-hidden="true">›</span>' +
       '</div>' +
     '</article>';
+  }
+
+  var openGovTip = null;
+
+  function closeGovTips() {
+    if (!openGovTip) return;
+    if (openGovTip.wrap && openGovTip.wrap.classList) openGovTip.wrap.classList.remove('is-open');
+    if (openGovTip.btn) openGovTip.btn.setAttribute('aria-expanded', 'false');
+    openGovTip = null;
+  }
+
+  /* M32: PC 호버로 툴팁 열기(매치 hover:hover), 호버로 열린 상태는 벗어나면 닫힘; 클릭은 고정(pin)/닫기 토글 */
+  var govHoverMedia = null;
+  try { govHoverMedia = window.matchMedia ? window.matchMedia('(hover: hover)') : null; } catch (e) { govHoverMedia = null; }
+
+  function govWrapFromEvent(ev) {
+    var t = ev.target;
+    while (t && t !== document) {
+      if (t.classList && t.classList.contains('card-fact-gov')) return t;
+      t = t.parentNode;
+    }
+    return null;
+  }
+
+  if (govHoverMedia && govHoverMedia.matches) {
+    document.addEventListener('mouseover', function (ev) {
+      var wrap = govWrapFromEvent(ev);
+      if (!wrap) return;
+      if (openGovTip && openGovTip.wrap === wrap) return;
+      var btn = wrap.querySelector ? wrap.querySelector('.gov-help') : null;
+      if (!btn) return;
+      closeGovTips();
+      openGovTip = { wrap: wrap, btn: btn, pinned: false };
+      if (wrap.classList) wrap.classList.add('is-open');
+      btn.setAttribute('aria-expanded', 'true');
+    });
+    document.addEventListener('mouseout', function (ev) {
+      var wrap = govWrapFromEvent(ev);
+      if (!wrap) return;
+      var to = ev.relatedTarget;
+      if (to && wrap.contains && wrap.contains(to)) return;
+      if (openGovTip && openGovTip.wrap === wrap && !openGovTip.pinned) closeGovTips();
+    });
   }
 
   function renderInto(listEl, ids, limit, isLow) {
@@ -708,6 +814,7 @@
   }
 
   function renderLists() {
+    openGovTip = null;
     renderInto(cardListEl, currentConfirmed, confirmedShown, false);
     renderInto(lowCardListEl, currentLow, lowShown, true);
     updateMoreButton(listMoreWrap, listMoreBtn, currentConfirmed.length, confirmedShown, '');
@@ -722,7 +829,8 @@
     });
   }
 
-  function scrollCardIntoView(id) {
+  /* M32: 마커 클릭 시 페이지를 자동 스크롤하지 않는다(지도·화면 고정). 카드가 아직 안 그려졌으면 펼쳐서 강조만 한다. */
+  function ensureCardRendered(id) {
     var idxC = currentConfirmed.indexOf(id);
     var idxL = currentLow.indexOf(id);
     if (idxC !== -1) {
@@ -732,39 +840,45 @@
     } else {
       return;
     }
-    var card = document.querySelector('.card[data-place-id="' + id + '"]');
-    if (!card) return;
-    try { card.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) { /* noop */ }
+    setActiveCard(id);
   }
 
-  function infoHtml(p) {
-    var parking = p.parking_summary
-      ? '<p class="iw-parking">주차: ' + esc(p.parking_summary) + '</p>'
-      : '';
-    var media = [];
-    if (p.youtube) {
-      var ytChannels = (p.youtube.unique_channels != null) ? p.youtube.unique_channels : p.youtube.video_count;
-      media.push('유튜브 ' + ytChannels + '채널');
-    }
-    if (p.gov_spend) media.push('업추비 ' + p.gov_spend.count + '건');
-    var mediaLine = media.length
-      ? '<p class="iw-media">' + esc(media.join(' · ')) + '</p>'
-      : '';
-    var tags = (p.tags && p.tags.length)
-      ? '<p class="iw-tags">' + p.tags.map(esc).join(' · ') + '</p>'
-      : '';
+  /* M32: 지도 말풍선 — 카카오 기본 말풍선 대신 고정형 CustomOverlay(자동 팬 0px) */
+  function overlayHtml(p) {
     var info = statusFor(p);
-    var status = info.label
-      ? '<p class="iw-status" data-status="' + esc(info.state) + '">' + esc(info.label) + '</p>'
+    var metaBits = [];
+    var sub = p.subcategory || p.category_name || '';
+    if (sub) metaBits.push(sub);
+    if (p.area_short) metaBits.push(p.area_short);
+    var park = parkingBadgeLabel(p);
+    if (park) metaBits.push(park);
+    var statusHtml = info.label
+      ? '<span class="pin-status" data-status="' + esc(info.state) + '">' + esc(info.label) + '</span>'
       : '';
-    return '<div class="iw">' +
-      '<p class="iw-title">' + esc(p.name) + '</p>' +
-      status +
-      parking +
-      mediaLine +
-      tags +
-      '<p class="iw-link"><a href="' + esc(base + p.url) + '">주차·혼밥 정보 보기 →</a></p>' +
-      '</div>';
+    var metaText = metaBits.length ? '<span class="pin-meta-text">' + esc(metaBits.join(' · ')) + '</span>' : '';
+    return '<div class="pin-anchor"><div class="pin-card" data-pin-id="' + esc(p.id) + '">' +
+      '<p class="pin-title">' + esc(p.name) + '</p>' +
+      '<p class="pin-meta">' + statusHtml + (statusHtml && metaText ? ' · ' : '') + metaText + '</p>' +
+      '<div class="pin-actions">' +
+        '<a class="pin-link" href="' + esc(base + p.url) + '">주차·혼밥 정보 보기 →</a>' +
+        '<button type="button" class="pin-close" data-pin-close aria-label="말풍선 닫기">×</button>' +
+      '</div>' +
+    '</div></div>';
+  }
+
+  function showOverlay(p) {
+    if (!mapApi || !mapApi.map || !mapApi.overlay) return false;
+    var rec = mapApi.markers[p.id];
+    if (!rec || !rec.marker) return false;
+    var pos = null;
+    try { pos = rec.marker.getPosition(); } catch (e) { pos = null; }
+    if (!pos) return false;
+    try {
+      mapApi.overlay.setContent(overlayHtml(p));
+      mapApi.overlay.setPosition(pos);
+      mapApi.overlay.setMap(mapApi.map);
+    } catch (e) { return false; }
+    return true;
   }
 
   function openMarker(id) {
@@ -774,15 +888,14 @@
     if (!rec || (lastVisible && !lastVisible[id])) return false;
     /* M27: 겹친 클러스터에 흡수된 핀 위에는 떠 있는 말풍선을 띄우지 않는다 */
     if (markerIsClustered(id)) return false;
-    mapApi.infoWindow.setContent(infoHtml(rec.place));
-    mapApi.infoWindow.open(mapApi.map, rec.marker);
+    if (!showOverlay(rec.place)) return false;
     mapApi.currentId = id;
     setSelectedMarkerId(id);
     return true;
   }
 
   function closeInfo() {
-    if (mapApi && mapApi.infoWindow) mapApi.infoWindow.close();
+    if (mapApi && mapApi.overlay) { try { mapApi.overlay.setMap(null); } catch (e) { /* noop */ } }
     if (mapApi) mapApi.currentId = null;
     setSelectedMarkerId(picked && picked.mode === 'single' ? picked.id : null);
   }
@@ -882,7 +995,19 @@
       center: new kakao.maps.LatLng(first.lat, first.lng),
       level: 4
     });
-    var infoWindow = new kakao.maps.InfoWindow({ removable: true, disableAutoPan: true });
+    /* M32: 고정형 말풍선 — CustomOverlay 는 지도를 움직이지 않는다(기본 말풍선 자동 팬 제거) */
+    var overlay = null;
+    if (kakao.maps.CustomOverlay && typeof kakao.maps.CustomOverlay === 'function') {
+      try {
+        overlay = new kakao.maps.CustomOverlay({
+          content: '',
+          xAnchor: 0.5,
+          yAnchor: 1,
+          zIndex: 20,
+          clickable: true
+        });
+      } catch (e) { overlay = null; }
+    }
     var markers = {};
     var markerImages = {};
     try {
@@ -919,18 +1044,16 @@
       kakao.maps.event.addListener(marker, 'click', function () {
         markerClickAt = Date.now();
         selectPicked({ mode: 'single', id: p.id, ids: [p.id], label: '지도에서 고른 곳 · ' + p.name });
-        infoWindow.setContent(infoHtml(p));
-        infoWindow.open(map, marker);
+        showOverlay(p);
         mapApi.currentId = p.id;
         setSelectedMarkerId(p.id);
-        setActiveCard(p.id);
-        scrollCardIntoView(p.id);
+        /* M32: 자동 페이지 스크롤 없이 카드만 강조(지도·화면 고정) */
+        ensureCardRendered(p.id);
       });
     });
     kakao.maps.event.addListener(map, 'click', function () {
       if (Date.now() - markerClickAt < 400) return;
-      infoWindow.close();
-      mapApi.currentId = null;
+      closeInfo();
       setSelectedMarkerId(null);
       setActiveCard(null);
       if (picked) clearPicked();
@@ -940,15 +1063,14 @@
     mapEl.hidden = false;
     if (mapFallback) mapFallback.hidden = true;
     if (mapPanel) mapPanel.classList.remove('is-fallback');
-    if (mapNote) mapNote.hidden = false;
-    if (mapLegend) mapLegend.hidden = false;
+    if (mapNote) mapNote.hidden = true;
 
     /* MarkerClusterer 를 못 불러오면 null — syncMap 이 기존 개별 마커로 폴백한다 */
     var clusterer = createClusterer(kakao, map);
     mapApi = {
       map: map,
       markers: markers,
-      infoWindow: infoWindow,
+      overlay: overlay,
       currentId: null,
       selectedId: null,
       clusterer: clusterer,
@@ -990,7 +1112,6 @@
   function syncMap(visible) {
     if (!mapApi || !mapApi.map) return;
     var map = mapApi.map;
-    var info = mapApi.infoWindow;
     var shown = 0;
     var noGeoVisible = 0;
     var shownMarkers = [];
@@ -1009,8 +1130,7 @@
     });
 
     if (mapApi.currentId && !visible[mapApi.currentId]) {
-      info.close();
-      mapApi.currentId = null;
+      closeInfo();
       setSelectedMarkerId(null);
     }
 
@@ -1182,11 +1302,8 @@
     mapFolded = !!folded;
     syncMapControls();
     if (!mapFolded) {
-      /* 접힘 해제: 지도 영역이 다시 생기므로 relayout + 보이는 마커에 맞춰 재정렬 */
+      /* 접힘 해제: 지도 영역이 다시 생기므로 relayout */
       relayoutMap();
-      if (mapPanel) {
-        try { mapPanel.scrollIntoView({ block: 'nearest' }); } catch (e) { /* noop */ }
-      }
     }
   }
 
@@ -1201,28 +1318,159 @@
     });
   }
 
-  /* M30: 모바일 3단 바텀시트(지도 크게 / 반만 / 목록 전체) — 높이만 바꾸고 지도는 relayout 만 한다(중심·줌 유지) */
+  /* M32: 모바일 3단 바텀시트 — 드래그 손잡이(끌어서 스냅 · 탭/Enter/Space 순환).
+     상태 collapsed(지도만) / half / full(목록 전체). 높이만 바꾸고 지도는 relayout 만 한다(setCenter·setLevel·setBounds 0). */
+  function browseHeightPx() {
+    var h = 0;
+    if (browseEl && typeof browseEl.getBoundingClientRect === 'function') {
+      try { h = browseEl.getBoundingClientRect().height || 0; } catch (e) { h = 0; }
+    }
+    if (!h) h = Math.max(480, (window.innerHeight || 800) - 60);
+    return h;
+  }
+
+  function sheetHeightFor(step) {
+    var H = browseHeightPx();
+    if (step === 'collapsed') return SHEET_COLLAPSED_PX;
+    if (step === 'full') return Math.max(SHEET_COLLAPSED_PX + 80, H - SHEET_FULL_TOP_PX);
+    return Math.max(220, Math.round(H * SHEET_HALF_RATIO));
+  }
+
+  function sheetStepFromHeight(h) {
+    var H = browseHeightPx();
+    var ratio = H > 0 ? h / H : SHEET_HALF_RATIO;
+    if (ratio < 0.24) return 'collapsed';
+    if (ratio < 0.74) return 'half';
+    return 'full';
+  }
+
   function syncSheetSteps() {
     if (browseEl && browseEl.setAttribute) browseEl.setAttribute('data-sheet', sheetStep);
-    sheetStepButtons.forEach(function (b) {
-      var on = b.getAttribute('data-sheet-step') === sheetStep;
-      if (b.classList) b.classList.toggle('is-active', on);
-      b.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
+    if (grabEl && grabEl.setAttribute) {
+      var lab = sheetStep === 'collapsed' ? '지도만' : (sheetStep === 'full' ? '목록 전체' : '반만');
+      grabEl.setAttribute('aria-label', '목록 시트 크기 조절 — 현재 ' + lab + '. 눌러서 전환하거나 위아래로 끌어 조절');
+    }
   }
 
   function setSheetStep(step) {
-    if (step !== 'map' && step !== 'half' && step !== 'list') step = 'half';
+    if (step !== 'collapsed' && step !== 'half' && step !== 'full') step = 'half';
     sheetStep = step;
     syncSheetSteps();
     relayoutMap();
   }
 
-  sheetStepButtons.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      setSheetStep(btn.getAttribute('data-sheet-step'));
+  /* 탭 순환: half → full → collapsed → half */
+  function cycleSheetStep() {
+    var i = SHEET_ORDER.indexOf(sheetStep);
+    if (i === -1) i = 1;
+    setSheetStep(SHEET_ORDER[(i + 1) % SHEET_ORDER.length]);
+  }
+
+  var grabDrag = null;
+  var lastDragEndAt = 0;
+
+  function grabDragStart(clientY) {
+    if (!railEl || !browseEl) return false;
+    var startH = sheetHeightFor(sheetStep);
+    if (typeof railEl.getBoundingClientRect === 'function') {
+      try { startH = railEl.getBoundingClientRect().height || startH; } catch (e) { /* noop */ }
+    }
+    var now = Date.now();
+    grabDrag = { startY: clientY, startH: startH, lastY: clientY, lastT: now, lastH: startH, moved: false, v: 0 };
+    if (browseEl.classList) browseEl.classList.add('is-dragging');
+    if (railEl.style) railEl.style.height = startH + 'px';
+    return true;
+  }
+
+  function grabDragMove(clientY) {
+    if (!grabDrag) return;
+    var dy = clientY - grabDrag.startY;
+    if (Math.abs(dy) > 4) grabDrag.moved = true;
+    var H = browseHeightPx();
+    var minH = SHEET_COLLAPSED_PX;
+    var maxH = Math.max(minH + 80, H - SHEET_FULL_TOP_PX);
+    var h = Math.round(Math.max(minH, Math.min(maxH, grabDrag.startH - dy)));
+    var now = Date.now();
+    var dt = Math.max(1, now - grabDrag.lastT);
+    grabDrag.v = (clientY - grabDrag.lastY) / dt;
+    grabDrag.lastY = clientY;
+    grabDrag.lastT = now;
+    grabDrag.lastH = h;
+    if (railEl && railEl.style) railEl.style.height = h + 'px';
+  }
+
+  function grabDragEnd() {
+    if (!grabDrag) return;
+    var st = grabDrag;
+    grabDrag = null;
+    if (browseEl && browseEl.classList) browseEl.classList.remove('is-dragging');
+    if (!st.moved) {
+      /* 탭 — 인라인 높이만 지우고 click 이 순환한다 */
+      if (railEl && railEl.style) railEl.style.height = '';
+      return;
+    }
+    lastDragEndAt = Date.now();
+    var curIdx = SHEET_ORDER.indexOf(sheetStep);
+    if (curIdx === -1) curIdx = 1;
+    var target = null;
+    if (Math.abs(st.v) >= SHEET_FLICK_VELOCITY) {
+      /* 위로 빠르게(음수) → 더 펼침, 아래로 빠르게(양수) → 더 접힘 */
+      var ni = Math.max(0, Math.min(SHEET_ORDER.length - 1, curIdx + (st.v < 0 ? 1 : -1)));
+      target = SHEET_ORDER[ni];
+    } else {
+      target = sheetStepFromHeight(st.lastH);
+    }
+    if (railEl && railEl.style) railEl.style.height = st.lastH + 'px';
+    var applySnap = function () {
+      if (railEl && railEl.style) railEl.style.height = '';
+      setSheetStep(target);
+    };
+    if (typeof window.requestAnimationFrame === 'function') {
+      window.requestAnimationFrame(applySnap);
+    } else {
+      window.setTimeout(applySnap, 0);
+    }
+  }
+
+  if (grabEl) {
+    if (window.PointerEvent) {
+      grabEl.addEventListener('pointerdown', function (ev) {
+        if (ev.pointerType === 'mouse' && ev.button != null && ev.button !== 0) return;
+        if (!grabDragStart(ev.clientY)) return;
+        if (typeof grabEl.setPointerCapture === 'function' && ev.pointerId != null) {
+          try { grabEl.setPointerCapture(ev.pointerId); } catch (e) { /* noop */ }
+        }
+      });
+      grabEl.addEventListener('pointermove', function (ev) {
+        if (!grabDrag) return;
+        grabDragMove(ev.clientY);
+        if (ev.cancelable && typeof ev.preventDefault === 'function') ev.preventDefault();
+      });
+      grabEl.addEventListener('pointerup', function () { grabDragEnd(); });
+      grabEl.addEventListener('pointercancel', function () { grabDragEnd(); });
+    } else {
+      grabEl.addEventListener('touchstart', function (ev) {
+        var t = ev.touches && ev.touches[0];
+        if (t) grabDragStart(t.clientY);
+      }, { passive: true });
+      grabEl.addEventListener('touchmove', function (ev) {
+        var t = ev.touches && ev.touches[0];
+        if (t) { grabDragMove(t.clientY); if (ev.cancelable) ev.preventDefault(); }
+      }, { passive: false });
+      grabEl.addEventListener('touchend', function () { grabDragEnd(); });
+      grabEl.addEventListener('touchcancel', function () { grabDragEnd(); });
+    }
+    grabEl.addEventListener('click', function () {
+      if (Date.now() - lastDragEndAt < 400) return;
+      cycleSheetStep();
     });
-  });
+    grabEl.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Enter' || ev.key === ' ' || ev.key === 'Spacebar') {
+        if (typeof ev.preventDefault === 'function') ev.preventDefault();
+        cycleSheetStep();
+      }
+    });
+  }
 
   /* M27: 창 폭이 실제로 바뀐 경우에만 relayout. 모바일 주소창 높이 변화는 무시한다 */
   var mapResizeTimer = null;
@@ -1352,8 +1600,7 @@
     if (!picked) return;
     picked = null;
     if (mapApi) {
-      try { mapApi.infoWindow.close(); } catch (e) { /* noop */ }
-      mapApi.currentId = null;
+      closeInfo();
       setSelectedMarkerId(null);
     }
     setActiveCard(null);
@@ -1435,7 +1682,7 @@
     if (!atMaxZoom && !stuck) return; /* 일반 클러스터: 기존처럼 확대 */
     markerClickAt = Date.now();
     selectPicked({ mode: 'cluster', ids: ids, label: '겹친 위치 ' + ids.length + '곳만 보기' });
-    scrollCardIntoView(ids[0]);
+    ensureCardRendered(ids[0]);
     if (stuck && !atMaxZoom) {
       /* 같은 건물이라 더 쪼갤 수 없는 묶음: 플러그인의 확대를 되돌려 뷰포트를 유지 */
       window.setTimeout(function () {
@@ -1519,7 +1766,7 @@
     pendingFitIdle = false;
     hideAreaPill();
     apply({ fit: false });
-    if (ids.length) scrollCardIntoView(ids[0]);
+    if (ids.length) ensureCardRendered(ids[0]);
   }
 
   function activeFilterCount() {
@@ -1939,6 +2186,49 @@
   if (areaPill) {
     areaPill.addEventListener('click', searchThisArea);
   }
+  /* M32: 카드 업추비 ? 툴팁 — 탭 토글 · 바깥 클릭/Escape 닫기 · 카드 링크 이동 차단 */
+  function govHelpFromEvent(ev) {
+    var t = ev.target;
+    while (t && t !== document) {
+      if (t.classList && t.classList.contains('gov-help')) return t;
+      t = t.parentNode;
+    }
+    return null;
+  }
+  document.addEventListener('click', function (ev) {
+    var help = govHelpFromEvent(ev);
+    if (help) {
+      if (typeof ev.preventDefault === 'function') ev.preventDefault();
+      if (typeof ev.stopPropagation === 'function') ev.stopPropagation();
+      var wrap = help.parentNode;
+      var wasPinned = !!(openGovTip && openGovTip.btn === help && openGovTip.pinned);
+      closeGovTips();
+      if (!wasPinned && wrap && wrap.classList) {
+        openGovTip = { wrap: wrap, btn: help, pinned: true };
+        wrap.classList.add('is-open');
+        help.setAttribute('aria-expanded', 'true');
+      }
+      return;
+    }
+    closeGovTips();
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (ev && ev.key === 'Escape') closeGovTips();
+  });
+  /* M32: 지도 말풍선 닫기 버튼 */
+  document.addEventListener('click', function (ev) {
+    var t = ev.target;
+    var closeBtn = null;
+    while (t && t !== document) {
+      if (t.getAttribute && t.getAttribute('data-pin-close') != null) { closeBtn = t; break; }
+      t = t.parentNode;
+    }
+    if (!closeBtn) return;
+    if (typeof ev.preventDefault === 'function') ev.preventDefault();
+    if (picked) clearPicked();
+    else { closeInfo(); setSelectedMarkerId(null); setActiveCard(null); }
+  });
+
   /* M27: 상세로 떠나기 직전에 목록의 스크롤·선택·지도 위치를 스냅샷으로 남긴다 */
   document.addEventListener('click', function (ev) {
     var t = ev.target;

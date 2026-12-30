@@ -3110,3 +3110,67 @@ body { background: var(--bg); color: var(--ink); }
   .an-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .an-col { min-width: 18px; }
 }
+
+/* ================= M32 — 드래그 손잡이 시트 · 푸터 홈 전용 · 지도 요소 최소화 · 마커 고정(CustomOverlay) · 카드 개편 ================= */
+
+/* 1) 미니 푸터 (상세·제보·개인정보 하단 1줄) */
+.site-mini-footer { margin-top: 28px; padding: 6px 0 22px; border-top: 1px solid var(--line); }
+.mini-foot-in { display: flex; align-items: center; justify-content: center; gap: 2px; font-size: 12.5px; color: var(--muted); }
+.mini-foot-in a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px; color: var(--muted); font-weight: 600; }
+.mini-foot-in a:hover { color: var(--ink); }
+.mini-foot-dot { color: var(--muted); }
+@media (max-width: 640px) { .page-place .site-mini-footer { padding-bottom: 96px; } }
+
+/* 2) 바텀시트 손잡이 (모바일 전용 · 44px 히트 · 36×4 필) */
+.sheet-head { padding: 0 12px; gap: 0; }
+.sheet-grab { display: flex; align-items: center; justify-content: center; width: 100%; height: 44px; min-height: 44px; padding: 0; border: 0; background: transparent; cursor: grab; touch-action: none; -webkit-tap-highlight-color: transparent; }
+.sheet-grab:active { cursor: grabbing; }
+.sheet-grab-pill { display: block; width: 36px; height: 4px; border-radius: 999px; background: var(--line-strong); }
+.sheet-grab:focus-visible { outline: 2px solid var(--accent); outline-offset: -6px; border-radius: 14px; }
+@media (min-width: 1024px) { .sheet-head { display: none; } }
+
+/* 3) 시트 3단 상태(collapsed · half · full) — 높이만, 지도는 relayout */
+@media (max-width: 1023px) {
+  .page-list #browse .sheet-head { height: 60px; justify-content: center; }
+  .page-list #browse[data-sheet="collapsed"] .list-rail { height: 60px; min-height: 0; }
+  .page-list #browse[data-sheet="collapsed"] .rail-scroll { display: none; }
+  .page-list #browse[data-sheet="half"] .list-rail { height: 48%; }
+  .page-list #browse[data-sheet="full"] .list-rail { height: calc(100% - 104px); }
+  .page-list #browse.is-dragging .list-rail { transition: none; }
+  .page-list #browse[data-sheet="collapsed"] .search-area-pill { bottom: 72px; }
+  .page-list #browse[data-sheet="half"] .search-area-pill { bottom: calc(48% + 12px); }
+  .page-list #browse[data-sheet="full"] .search-area-pill { display: none; }
+  .page-list .search-area-pill { z-index: 30; }
+}
+
+/* 4) 목록 카드 개편 — 영업 상태 · 이름 · 업종(subcategory) · 동네 · 주차 · 혼밥 · 유튜브 · 업추비 */
+.page-list .card-link { padding: 13px 56px 0 16px; gap: 4px; height: auto; }
+.page-list .card-no-facts .card-link { padding-bottom: 13px; }
+.page-list .card-facts { margin: 6px 0 0; padding: 0 56px 13px 16px; gap: 5px; }
+.page-list .card-fact { height: 26px; padding: 0 9px; border-radius: 999px; font-size: 11.5px; font-weight: 700; }
+.page-list .card-fact-parking--free { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent-ink); }
+.page-list .card-fact-parking--ok { background: var(--surface-soft); border-color: var(--line); color: var(--ink-2); }
+.page-list .card-fact-parking--none { background: #F5F5F4; border-color: var(--line); color: var(--muted); }
+.page-list .card-fact-solo { background: var(--solo-soft); border-color: #DDE4FF; color: var(--solo); }
+.page-list .card-fact-yt { background: #EEF2FF; border-color: #DDE4FF; color: #1E3A8A; }
+.page-list .card-fact-gov { position: relative; overflow: visible; padding-right: 2px; background: var(--m-clay-50); border-color: #F3D9C6; color: var(--m-clay-700); }
+.gov-help { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; min-width: 44px; min-height: 44px; margin: -9px -8px -9px -4px; padding: 0; border: 0; background: transparent; color: inherit; cursor: pointer; font-family: inherit; flex: none; }
+.gov-q { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; border-radius: 50%; background: var(--surface); border: 1.5px solid currentColor; font-size: 11px; font-weight: 800; line-height: 1; }
+.gov-help:focus-visible { outline: 2px solid var(--accent); outline-offset: -8px; border-radius: 50%; }
+.gov-tip { display: none; position: absolute; z-index: 40; left: 0; top: calc(100% + 6px); width: max-content; max-width: min(280px, calc(100vw - 64px)); padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); box-shadow: 0 8px 24px rgba(28, 25, 23, .16); color: var(--ink-2); font-size: 12px; font-weight: 600; line-height: 1.45; white-space: normal; text-align: left; }
+.card-fact-gov.is-open .gov-tip { display: block; }
+
+/* 5) 지도 고정 말풍선(CustomOverlay) — 자동 팬 0px */
+.pin-anchor { padding-bottom: 18px; }
+.pin-card { position: relative; min-width: 190px; max-width: min(260px, calc(100vw - 32px)); padding: 10px 10px 4px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 10px 28px rgba(28, 25, 23, .20); font-family: var(--font); }
+.pin-card::after { content: ''; position: absolute; left: 50%; bottom: -6px; width: 12px; height: 12px; margin-left: -6px; background: var(--surface); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transform: rotate(45deg); }
+.pin-title { margin: 0; padding-right: 2px; font-size: 13.5px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pin-meta { margin: 2px 0 0; font-size: 11.5px; font-weight: 600; color: var(--muted); line-height: 1.4; }
+.pin-meta .pin-status { font-weight: 750; color: var(--accent-ink); }
+.pin-meta .pin-status[data-status="closed_day"], .pin-meta .pin-status[data-status="closed"], .pin-meta .pin-status[data-status="before_open"], .pin-meta .pin-status[data-status="unknown"] { color: var(--muted); }
+.pin-meta .pin-status[data-status="closing_soon"], .pin-meta .pin-status[data-status="break"] { color: #92400E; }
+.pin-actions { display: flex; align-items: center; justify-content: space-between; gap: 2px; margin-top: 2px; }
+.pin-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px 0 0; font-size: 12.5px; font-weight: 800; color: var(--accent-ink); text-decoration: none; white-space: nowrap; }
+.pin-link:hover { text-decoration: underline; }
+.pin-close { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; min-width: 44px; min-height: 44px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--muted); font-size: 20px; line-height: 1; cursor: pointer; flex: none; }
+.pin-close:hover { background: var(--surface-soft); color: var(--ink); }

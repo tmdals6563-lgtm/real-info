@@ -248,6 +248,20 @@
       "url": "https://tmdals6563-lgtm.github.io/real-info/matjip/area/seoul-seolleung/"
     }
   ],
+  "gov_spend_badge_thresholds": {
+    "sejong-dodam": {
+      "threshold": 2,
+      "gov_places": 7,
+      "top_n": null,
+      "qualified": 1
+    },
+    "sejong-naseong": {
+      "threshold": 2,
+      "gov_places": 29,
+      "top_n": 12,
+      "qualified": 14
+    }
+  },
   "places": [
     {
       "id": "seoul-seolleung-ppomo",
