@@ -224,5 +224,22 @@
   });
   applyHomeCity('all');
 
+  /* M30: 25개 지역 그리드 접기/펼치기 — 기본은 도시별 앞 8개 + 전체만 보이는 컴팩트 상태 */
+  var areaGroupsEl = document.getElementById('home-area-groups');
+  var regionToggle = document.getElementById('home-region-toggle');
+  if (areaGroupsEl && regionToggle) {
+    var regionTotal = regionToggle.getAttribute('data-total') || '';
+    var setRegionOpen = function (open) {
+      if (areaGroupsEl.classList) areaGroupsEl.classList.toggle('is-compact', !open);
+      regionToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      regionToggle.textContent = open ? '지역 접기 ▴' : '전체 ' + regionTotal + '개 지역 펼치기 ▾';
+    };
+    regionToggle.addEventListener('click', function () {
+      var open = areaGroupsEl.classList && areaGroupsEl.classList.contains('is-compact');
+      setRegionOpen(!!open);
+    });
+    setRegionOpen(false);
+  }
+
   render();
 })();
