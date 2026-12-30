@@ -82,10 +82,7 @@
   var mapPanel = document.getElementById('map-panel');
   var mapEl = document.getElementById('places-map');
   var mapFallback = document.getElementById('map-fallback');
-  var mapNote = document.getElementById('map-note');
   var mapLoading = document.getElementById('places-map-loading');
-  var mapSizeToggle = document.getElementById('map-size-toggle');
-  var mapFoldToggle = document.getElementById('map-fold-toggle');
   /* M32: 모바일 3단 바텀시트 — 드래그 손잡이(잡고 끌기 · 탭/Enter/Space 순환). 상태: collapsed / half / full */
   var browseEl = document.getElementById('browse');
   var railEl = document.getElementById('list-rail');
@@ -96,10 +93,7 @@
   var SHEET_HALF_RATIO = 0.48;
   var SHEET_FLICK_VELOCITY = 0.45; /* px/ms */
   var sheetStep = 'half';
-  var mapExpanded = false;
-  var mapFolded = false;
-  /* M27: 범례 · 모바일 필터 접기 · 마커 선택 결과 바 · 이 지역 보기 pill */
-  var mapLegend = document.getElementById('map-legend');
+  /* M27: 모바일 필터 접기 · 마커 선택 결과 바 · 이 지역 보기 pill */
   var filterPanelEl = document.getElementById('filters');
   var filterCollapseToggle = document.getElementById('filter-collapse-toggle');
   var filterToggleLabel = document.getElementById('filter-toggle-label');
@@ -917,7 +911,6 @@
     hideMapLoading();
     if (mapEl) mapEl.hidden = true;
     if (mapFallback) mapFallback.hidden = false;
-    if (mapNote) mapNote.hidden = true;
     if (mapPanel) mapPanel.classList.add('is-fallback');
   }
 
@@ -1071,7 +1064,6 @@
     mapEl.hidden = false;
     if (mapFallback) mapFallback.hidden = true;
     if (mapPanel) mapPanel.classList.remove('is-fallback');
-    if (mapNote) mapNote.hidden = true;
 
     /* MarkerClusterer 를 못 불러오면 null — syncMap 이 기존 개별 마커로 폴백한다 */
     var clusterer = createClusterer(kakao, map);
@@ -1178,12 +1170,6 @@
       }
       mapApi.shownSet = visible;
     }
-
-    if (mapNote) {
-      var text = '지도에 ' + shown + '곳 표시';
-      if (noGeoVisible > 0) text += ' · 좌표 미확인 ' + noGeoVisible + '곳은 목록에만';
-      mapNote.textContent = text;
-    }
   }
 
   /* M29(P1-1): 필터 1탭 반응 — 바뀐 마커가 많을 때(>150)는 카드·결과 수 렌더 뒤(다음 페인트 후)로
@@ -1278,52 +1264,6 @@
       pendingFitIdle = false;
       hideAreaPill();
     }, 260);
-  }
-
-  /* ---------------- M23: 모바일 지도 접기·크게 / PC 좌목록·우지도 고정 ---------------- */
-
-  function syncMapControls() {
-    if (mapPanel) {
-      mapPanel.classList.toggle('is-expanded', mapExpanded);
-      mapPanel.classList.toggle('is-folded', mapFolded);
-    }
-    if (mapSizeToggle) {
-      mapSizeToggle.setAttribute('aria-pressed', mapExpanded ? 'true' : 'false');
-      mapSizeToggle.setAttribute('aria-label', mapExpanded ? '지도 작게 보기' : '지도 크게 보기');
-      mapSizeToggle.textContent = mapExpanded ? '축소' : '크게';
-    }
-    if (mapFoldToggle) {
-      mapFoldToggle.setAttribute('aria-expanded', mapFolded ? 'false' : 'true');
-      mapFoldToggle.setAttribute('aria-label', mapFolded ? '지도 펼치기' : '지도 접기');
-      mapFoldToggle.textContent = mapFolded ? '지도 보기' : '접기';
-    }
-  }
-
-  function setMapExpanded(expanded) {
-    if (mapFolded && expanded) return;
-    mapExpanded = !!expanded;
-    syncMapControls();
-    relayoutMap();
-  }
-
-  function setMapFolded(folded) {
-    mapFolded = !!folded;
-    syncMapControls();
-    if (!mapFolded) {
-      /* 접힘 해제: 지도 영역이 다시 생기므로 relayout */
-      relayoutMap();
-    }
-  }
-
-  if (mapSizeToggle) {
-    mapSizeToggle.addEventListener('click', function () {
-      setMapExpanded(!mapExpanded);
-    });
-  }
-  if (mapFoldToggle) {
-    mapFoldToggle.addEventListener('click', function () {
-      setMapFolded(!mapFolded);
-    });
   }
 
   /* M32: 모바일 3단 바텀시트 — 드래그 손잡이(끌어서 스냅 · 탭/Enter/Space 순환).
@@ -1492,7 +1432,7 @@
     lastViewportWidth = w;
     if (mapResizeTimer) window.clearTimeout(mapResizeTimer);
     mapResizeTimer = window.setTimeout(function () {
-      if (!mapFolded) relayoutMap();
+      relayoutMap();
     }, 150);
   }
   window.addEventListener('resize', onViewportResize);
@@ -1808,11 +1748,24 @@
     updateChipScrollers();
   }
 
+  /* M32.1(P1-1): M30 이후 목록은 창이 아니라 #rail-scroll(overflow-y:auto) 안에서 스크롤된다.
+     지금 실제로 스크롤 중인 컨테이너를 찾아 그 위치를 스냅샷에 남긴다. */
+  function railScrollerEl() {
+    var el = document.getElementById('rail-scroll');
+    if (!el || !(el.clientHeight > 0)) return null;
+    var oy = '';
+    try { oy = window.getComputedStyle ? window.getComputedStyle(el).overflowY : ''; } catch (e) { oy = ''; }
+    if (oy !== 'auto' && oy !== 'scroll') return null;
+    return el;
+  }
+
   function saveListSnapshot() {
     try {
+      var railEl = railScrollerEl();
       var snap = {
         url: window.location.pathname + window.location.search,
         scrollY: Math.round(window.scrollY || window.pageYOffset || 0),
+        railScrollTop: railEl ? Math.round(railEl.scrollTop || 0) : null,
         selectedId: (mapApi && mapApi.currentId) || (picked && picked.mode === 'single' ? picked.id : null),
         picked: picked ? { mode: picked.mode, id: picked.id || null, ids: (picked.ids || []).slice(0, 300), label: picked.label || '' } : null,
         mapCenter: null,
@@ -1851,11 +1804,34 @@
     } catch (e) { return null; }
   }
 
-  function restoreScrollSoon(y) {
-    if (typeof y !== 'number' || !isFinite(y) || y <= 0) return;
-    var applyScroll = function () { try { window.scrollTo(0, y); } catch (e) { /* noop */ } };
+  function restoreScrollSoon(y, railTop) {
+    var wantWindow = (typeof y === 'number' && isFinite(y) && y > 0);
+    var wantRail = (typeof railTop === 'number' && isFinite(railTop) && railTop > 0);
+    if (!wantWindow && !wantRail) return;
+    /* 복원 직후 사용자가 직접 스크롤·조작하면 더 이상 위치를 되돌리지 않는다 */
+    var userTouched = false;
+    var markTouched = function () { userTouched = true; };
+    ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (evt) {
+      try { window.addEventListener(evt, markTouched, { passive: true, once: true }); } catch (e) { window.addEventListener(evt, markTouched, false); }
+    });
+    var applyScroll = function () {
+      if (userTouched) return;
+      var rail = railScrollerEl();
+      if (rail && wantRail && rail.scrollHeight > rail.clientHeight + 1) {
+        rail.scrollTop = railTop;
+        if (Math.abs(rail.scrollTop - railTop) <= 1) return;
+      }
+      if (wantWindow) {
+        try { window.scrollTo(0, y); } catch (e) { /* noop */ }
+      }
+    };
     if (typeof window.requestAnimationFrame === 'function') window.requestAnimationFrame(applyScroll);
     window.setTimeout(applyScroll, 60);
+    window.setTimeout(applyScroll, 180);
+    window.setTimeout(applyScroll, 360);
+    if (document.fonts && document.fonts.ready && document.fonts.ready.then) {
+      try { document.fonts.ready.then(applyScroll); } catch (e) { /* noop */ }
+    }
   }
 
   /* ---------------- 필터 · 검색 · 방문 시각 ---------------- */
@@ -2466,7 +2442,7 @@
     apply({ fit: !hasSnapMap, keepPick: !!(pendingSnap && pendingSnap.picked), keepPage: true });
     if (pendingSnap) {
       if (pendingSnap.selectedId) setActiveCard(pendingSnap.selectedId);
-      restoreScrollSoon(pendingSnap.scrollY);
+      restoreScrollSoon(pendingSnap.scrollY, pendingSnap.railScrollTop);
     }
     updateChipScrollers();
     if (document.fonts && document.fonts.ready) {
@@ -2499,7 +2475,6 @@
   syncCityButtons();
   syncNearButton();
   setDetailOpen(selected.length > 0);
-  syncMapControls();
   syncSheetSteps();
 
   var needSearchNow = !!(query && query.trim());
