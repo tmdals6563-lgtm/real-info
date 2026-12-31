@@ -78,8 +78,7 @@
 
   function specCard(r) {
     var h = '';
-    /* M33.1: 영업시간 결측(구조화 시간 없음)은 '미확인' 대신 명확한 문구 */
-    var specVal = (r.key === 'hours' && r.state === 'unknown') ? '영업시간 정보 미확인' : r.value;
+    var specVal = r.value;
     h += '<div class="spec-card state-' + esc(r.state) + '" data-fact="' + esc(r.key) + '" data-fact-state="' + esc(r.state) + '">';
     h += '<div class="spec-top"><div class="spec-main">';
     h += '<span class="spec-label">' + esc(r.label) + '</span>';
@@ -220,9 +219,9 @@
     var categoryLabel = d.category_label || p.subcategory || '';
     /* M33.1: 카페는 혼밥 문구를 쓰지 않는다(좌석·분위기 문구로 대체) */
     var isCafe = p.category === 'cafe';
-    /* M33.1: 영업시간 구조화 정보 결측(미확인) */
+    /* M33.1: 영업시간 구조화 정보 결측(hours_known=false) */
     var hoursData = data.hours || (data.detail && data.detail.hours) || null;
-    var hoursUnknown = !hoursData || !hoursData.hours_known;
+    var hoursKnown = !!(hoursData && hoursData.hours_known);
     var hasGeo = d.has_geo != null ? !!d.has_geo : (typeof p.lat === 'number' && isFinite(p.lat));
     var kakaoPlaceUrl = p.kakao_place_url || d.kakao_place_url || '';
     var kakaoUrl = d.kakao_url || ('https://map.kakao.com/link/search/' + encodeURIComponent(name + ' ' + addrRoad));
@@ -233,6 +232,10 @@
     var badges = d.positive_badges || [];
     var specTiles = d.spec_tiles || [];
     var factRows = d.fact_rows || [];
+    /* M33.1: 구조화 영업시간도 없고 영업시간 문구(타일)도 없는 곳 → '영업시간 정보 미확인' 안내 */
+    var hoursTileState = '';
+    for (var hit = 0; hit < specTiles.length; hit++) { if (specTiles[hit] && specTiles[hit].key === 'hours') hoursTileState = specTiles[hit].state || ''; }
+    var hoursNoText = !hoursKnown && hoursTileState === 'unknown';
     var sections = d.sections || [];
     var voteTargets = d.vote_targets || [];
     var tagVoteTargets = d.tag_vote_targets || [];
@@ -305,7 +308,7 @@
       specTiles.forEach(function (t) {
         var tv = t.value;
         var tsub = t.sub;
-        if (t.key === 'hours' && t.state === 'unknown') {
+        if (t.key === 'hours' && t.state === 'unknown' && !hoursKnown) {
           /* M33.1: 영업시간 결측 — 애매한 '미확인' 대신 명확한 문구 + 보조 안내 */
           tv = '영업시간 정보 미확인';
           tsub = '방문 전 지도·전화 확인 권장';
@@ -335,10 +338,13 @@
       h += '<section class="section" aria-labelledby="hours-title" id="facts-hours">' +
         '<div class="spec-head-row"><h2 class="section-title" id="hours-title">영업시간·휴무</h2><span class="fact-badge">객관 정보 · 최신 기준 ' + esc(latestFactMonth) + '</span></div>' +
         '<p class="fact-note">영업시간·휴무는 협찬 글을 포함한 최신 글에서 발췌한 객관 정보입니다. 각 항목의 날짜·출처·원문 링크를 함께 봅니다. 방문 시점에 달라질 수 있습니다.</p>' +
-        (hoursUnknown ? '<p class="hours-unknown-note" id="hours-unknown-note">영업시간 정보 미확인 — 방문 전 지도·전화 확인을 권장합니다. <a href="' + esc(reportCorrection) + '">제보하기</a></p>' : '') +
+        (hoursNoText ? '<p class="hours-unknown-note" id="hours-unknown-note">영업시간 정보 미확인 — 방문 전 지도·전화 확인을 권장합니다. <a href="' + esc(reportCorrection) + '">제보하기</a></p>' : '') +
         (d.promo_note_hours ? promoNote : '') +
         '<div class="spec-grid">';
-      factRows.forEach(function (r) { if (r.key === 'hours' || r.key === 'break_time' || r.key === 'closed_days') h += specCard(r); });
+      factRows.forEach(function (r) {
+        if (r.key === 'hours' && r.state === 'unknown' && !hoursKnown) r = Object.assign({}, r, { value: '영업시간 정보 미확인' });
+        if (r.key === 'hours' || r.key === 'break_time' || r.key === 'closed_days') h += specCard(r);
+      });
       h += '</div></section>';
 
       /* 주차 */
