@@ -2689,7 +2689,8 @@
   }
 
   function apiApplyListResult(res, visitActive) {
-    var items = res.items || [];
+    /* API 원본 항목 → 화면용 장소 객체로 정규화하면서 placeById 에 등록한다(카드 렌더·상태 배지가 이 맵을 쓴다) */
+    var items = (res.items || []).map(apiPlace);
     apiState.items = items;
     apiState.total = Number(res.total != null ? res.total : items.length);
     apiState.hasMore = !!res.hasMore;
