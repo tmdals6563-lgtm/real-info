@@ -408,7 +408,7 @@
         "label": "대체로 맞음",
         "reason": "오래된 객관 정보 재확인 필요 (정기휴무)"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -621,14 +621,13 @@
         "label": "대체로 맞음",
         "reason": "오래된 객관 정보 재확인 필요 (영업시간, 정기휴무, 다찌·카운터석)"
       },
-      "solo_label": "다찌석",
-      "solo_available": true,
+      "solo_label": "",
+      "solo_available": false,
       "parking_available": true,
       "filters": [
         "self",
         "counter",
         "quiet",
-        "solo_avail",
         "parking_ok"
       ],
       "tags": [
@@ -1450,7 +1449,7 @@
         "label": "확인됨",
         "reason": "서로 다른 내돈내산 후기 2건 이상 · 엇갈림 없음 · 최근 확인 6개월 이내"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -1761,7 +1760,7 @@
         "label": "대체로 맞음",
         "reason": "오래된 객관 정보 재확인 필요 (영업시간, 정기휴무, 주차 스펙)"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -2209,7 +2208,7 @@
         "label": "대체로 맞음",
         "reason": "오래된 객관 정보 재확인 필요 (주차 스펙)"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [

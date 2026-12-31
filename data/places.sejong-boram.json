@@ -34,7 +34,7 @@
         "label": "엇갈림",
         "reason": "후기 엇갈림 1개 (주차 유형)"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -1043,8 +1043,8 @@
         "label": "대체로 맞음",
         "reason": "오래된 객관 정보 재확인 필요 (다찌·카운터석, 1인석)"
       },
-      "solo_label": "1인석 · 다찌석",
-      "solo_available": true,
+      "solo_label": "",
+      "solo_available": false,
       "parking_available": true,
       "filters": [
         "self",
@@ -1052,7 +1052,6 @@
         "easy",
         "counter",
         "single_table",
-        "solo_avail",
         "parking_ok"
       ],
       "tags": [
@@ -1266,7 +1265,7 @@
         "label": "대체로 맞음",
         "reason": "오래된 객관 정보 재확인 필요 (영업시간, 브레이크타임, 정기휴무, 주차 스펙)"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -1721,14 +1720,13 @@
         "label": "엇갈림",
         "reason": "후기 엇갈림 2개 (주차 유형, 무료 주차 시간)"
       },
-      "solo_label": "다찌석",
-      "solo_available": true,
+      "solo_label": "",
+      "solo_available": false,
       "parking_available": true,
       "filters": [
         "free",
         "counter",
         "quiet",
-        "solo_avail",
         "parking_ok"
       ],
       "tags": [
@@ -1932,15 +1930,14 @@
         "label": "엇갈림",
         "reason": "후기 엇갈림 1개 (주차 유형)"
       },
-      "solo_label": "다찌석",
-      "solo_available": true,
+      "solo_label": "",
+      "solo_available": false,
       "parking_available": true,
       "filters": [
         "free",
         "easy",
         "counter",
         "quiet",
-        "solo_avail",
         "parking_ok"
       ],
       "tags": [
@@ -3964,7 +3961,7 @@
         "label": "엇갈림",
         "reason": "후기 엇갈림 1개 (주차 유형)"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -5567,7 +5564,7 @@
         "label": "엇갈림",
         "reason": "후기 엇갈림 1개 (조용함)"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -5772,7 +5769,7 @@
         "label": "엇갈림",
         "reason": "후기 엇갈림 2개 (주차 유형, 무료 주차 시간)"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -6119,7 +6116,7 @@
         "label": "엇갈림",
         "reason": "후기 엇갈림 1개 (무료 주차 시간)"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -7718,14 +7715,13 @@
         "label": "엇갈림",
         "reason": "후기 엇갈림 1개 (조용함)"
       },
-      "solo_label": "다찌석",
-      "solo_available": true,
+      "solo_label": "",
+      "solo_available": false,
       "parking_available": true,
       "filters": [
         "self",
         "free",
         "counter",
-        "solo_avail",
         "parking_ok"
       ],
       "tags": [
@@ -8292,14 +8288,13 @@
         "label": "대체로 맞음",
         "reason": "오래된 객관 정보 재확인 필요 (1인석)"
       },
-      "solo_label": "1인석",
-      "solo_available": true,
+      "solo_label": "",
+      "solo_available": false,
       "parking_available": true,
       "filters": [
         "self",
         "single_table",
         "quiet",
-        "solo_avail",
         "parking_ok"
       ],
       "tags": [
@@ -8434,8 +8429,8 @@
         "label": "엇갈림",
         "reason": "후기 엇갈림 2개 (주차 유형, 무료 주차 시간)"
       },
-      "solo_label": "1인석",
-      "solo_available": true,
+      "solo_label": "",
+      "solo_available": false,
       "parking_available": true,
       "filters": [
         "free",
@@ -8443,7 +8438,6 @@
         "single_table",
         "quiet",
         "no_break",
-        "solo_avail",
         "parking_ok"
       ],
       "tags": [
@@ -9757,7 +9751,7 @@
         "label": "엇갈림",
         "reason": "후기 엇갈림 1개 (주차 유형)"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -9957,7 +9951,7 @@
         "label": "대체로 맞음",
         "reason": "오래된 객관 정보 재확인 필요 (정기휴무, 화장실)"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -10839,7 +10833,7 @@
         "label": "엇갈림",
         "reason": "후기 엇갈림 2개 (주차 유형, 무료 주차 시간)"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -11066,16 +11060,14 @@
         "label": "엇갈림",
         "reason": "후기 엇갈림 1개 (주차 유형)"
       },
-      "solo_label": "혼밥 가능",
-      "solo_available": true,
+      "solo_label": "",
+      "solo_available": false,
       "parking_available": true,
       "filters": [
         "free",
-        "solo_ok",
         "counter",
         "single_table",
         "quiet",
-        "solo_avail",
         "parking_ok"
       ],
       "tags": [
@@ -11150,31 +11142,6 @@
               "source_url": "https://blog.naver.com/theeveryreview/224067267762",
               "blog_name": "Mint Table",
               "post_id": "ev_2b1e8ae5a5b1",
-              "confidence": 0.85
-            }
-          ]
-        },
-        {
-          "code": "solo.solo_ok",
-          "label": "혼밥 가능",
-          "value": true,
-          "agree": 2,
-          "state": "confirmed",
-          "quotes": [
-            {
-              "quote": "레트로 감성 인테리어에 든든한 메뉴 구성까지 더해져서 데이트, 친구 모임, 혼밥 장소로도 괜찮겠더라고요.",
-              "post_month": "2026.05",
-              "source_url": "https://blog.naver.com/mjhjj_mjj/224289565037",
-              "blog_name": "먼찌의 놀고먹섬!",
-              "post_id": "ev_fe18075bedeb",
-              "confidence": 0.85
-            },
-            {
-              "quote": "조용하게 쉬고 싶을 때나 가벼운 식사 겸 카페를 찾을 때 방문하기 좋고, 혼자서도 편하게 머물 수 있는 분위기라 재방문 의사가 생겼어요.",
-              "post_month": "2026.01",
-              "source_url": "https://blog.naver.com/aloha_120/224134976142",
-              "blog_name": "알로하의 일상여행",
-              "post_id": "ev_4d1b2a570057",
               "confidence": 0.85
             }
           ]
@@ -11321,7 +11288,7 @@
         "label": "대체로 맞음",
         "reason": "객관 정보 최신 2026.09"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -11445,7 +11412,7 @@
         "label": "엇갈림",
         "reason": "후기 엇갈림 1개 (주차 유형)"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -11613,7 +11580,7 @@
         "label": "대체로 맞음",
         "reason": "오래된 객관 정보 재확인 필요 (영업시간, 정기휴무, 주차 스펙)"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -12100,7 +12067,7 @@
         "label": "엇갈림",
         "reason": "후기 엇갈림 1개 (조용함)"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -12731,7 +12698,7 @@
         "label": "정보 부족",
         "reason": "확인된 항목 1개 · 서로 다른 후기 7명"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -12986,7 +12953,7 @@
         "label": "정보 부족",
         "reason": "확인된 항목 1개 · 서로 다른 후기 11명"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -13581,7 +13548,7 @@
         "label": "정보 부족",
         "reason": "확인된 항목 1개 · 서로 다른 후기 15명"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -13739,7 +13706,7 @@
         "label": "정보 부족",
         "reason": "확인된 항목 1개 · 서로 다른 후기 13명"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": false,
       "filters": [
@@ -13881,7 +13848,7 @@
         "label": "정보 부족",
         "reason": "확인된 항목 1개 · 서로 다른 후기 7명"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -14018,7 +13985,7 @@
         "label": "정보 부족",
         "reason": "확인된 항목 1개 · 서로 다른 후기 13명"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [
@@ -14575,7 +14542,7 @@
         "label": "정보 부족",
         "reason": "확인된 항목 1개 · 서로 다른 후기 9명"
       },
-      "solo_label": "정보 없음",
+      "solo_label": "",
       "solo_available": false,
       "parking_available": true,
       "filters": [

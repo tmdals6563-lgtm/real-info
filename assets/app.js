@@ -891,11 +891,13 @@
       ? '<span class="pin-status" data-status="' + esc(info.state) + '">' + esc(info.label) + '</span>'
       : '';
     var metaText = metaBits.length ? '<span class="pin-meta-text">' + esc(metaBits.join(' · ')) + '</span>' : '';
+    /* M33.1: 카페 말풍선에는 혼밥 문구를 쓰지 않는다 */
+    var pinLinkText = p.category === 'cafe' ? '주차·좌석 정보 보기 →' : '주차·혼밥 정보 보기 →';
     return '<div class="pin-anchor"><div class="pin-card" data-pin-id="' + esc(p.id) + '">' +
       '<p class="pin-title">' + esc(p.name) + '</p>' +
       '<p class="pin-meta">' + statusHtml + (statusHtml && metaText ? ' · ' : '') + metaText + '</p>' +
       '<div class="pin-actions">' +
-        '<a class="pin-link" href="' + esc(base + p.url) + '">주차·혼밥 정보 보기 →</a>' +
+        '<a class="pin-link" href="' + esc(base + p.url) + '">' + pinLinkText + '</a>' +
         '<button type="button" class="pin-close" data-pin-close aria-label="말풍선 닫기">×</button>' +
       '</div>' +
     '</div></div>';

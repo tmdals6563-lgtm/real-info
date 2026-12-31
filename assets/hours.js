@@ -1,6 +1,8 @@
-/* real-info · 영업시간 구조화 데이터 상태 계산기 + 상세 히어로 배지 (M6)
+/* real-info · 영업시간 구조화 데이터 상태 계산기 + 상세 히어로 배지 (M6 · M33.1)
    - Asia/Seoul 기준 현재 시각 / 선택한 요일·시각에서 영업 상태를 계산한다.
-   - 목록 배지·방문 시각 필터는 app.js가 window.RealInfoHours를 사용한다. */
+   - 목록 배지·방문 시각 필터는 app.js가 window.RealInfoHours를 사용한다.
+   - M33.1: 영업시간 구조화 정보가 없는 곳(hours_known !== true)은 '시간 확인' 대신
+     '영업시간 정보 미확인'으로 표기하고, 영업 중/지금 열림 같은 상태 배지가 뜨지 않는다. */
 (function () {
   'use strict';
 
@@ -116,7 +118,8 @@
     var prefix = usePrefix ? (ctx.dayKo + ' ' + ctx.hhmm + ' ') : '';
     switch (st.state) {
       case 'unknown':
-        return prefix + '시간 확인';
+        /* M33.1: 영업시간 결측 — 애매한 '시간 확인' 대신 명확한 문구(접두 시각 없이) */
+        return '영업시간 정보 미확인';
       case 'partial_closed':
         return st.note || '일부 휴무';
       case 'closed_day':
@@ -140,7 +143,7 @@
 
   /* 상세 히어로: 오늘 영업시간 요약 (예: "오늘 10:30~21:00 · 브레이크 15:00~17:00") */
   function todayText(hours, ctx) {
-    if (!hours || !hours.hours_known) return '';
+    if (!hours || !hours.hours_known) return '방문 전 지도·전화 확인 권장';
     var day = (hours.days || {})[DAYS[ctx.weekday]];
     if (!day) return '';
     var cw = day.closed_weeks || [];

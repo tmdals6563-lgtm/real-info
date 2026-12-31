@@ -78,10 +78,12 @@
 
   function specCard(r) {
     var h = '';
+    /* M33.1: 영업시간 결측(구조화 시간 없음)은 '미확인' 대신 명확한 문구 */
+    var specVal = (r.key === 'hours' && r.state === 'unknown') ? '영업시간 정보 미확인' : r.value;
     h += '<div class="spec-card state-' + esc(r.state) + '" data-fact="' + esc(r.key) + '" data-fact-state="' + esc(r.state) + '">';
     h += '<div class="spec-top"><div class="spec-main">';
     h += '<span class="spec-label">' + esc(r.label) + '</span>';
-    h += '<span class="spec-value">' + esc(r.value) + '</span>';
+    h += '<span class="spec-value">' + esc(specVal) + '</span>';
     if (r.recheck) h += '<span class="fact-recheck">재확인 필요</span>';
     h += '</div>';
     if (r.vote_key) h += voteGroup(r.vote_key, r.label, 'spec-vote');
@@ -216,6 +218,11 @@
     if (typeof confidence === 'string') confidence = { key: confidence, reason: '' };
     var categoryName = p.category_name || d.category_name || '';
     var categoryLabel = d.category_label || p.subcategory || '';
+    /* M33.1: 카페는 혼밥 문구를 쓰지 않는다(좌석·분위기 문구로 대체) */
+    var isCafe = p.category === 'cafe';
+    /* M33.1: 영업시간 구조화 정보 결측(미확인) */
+    var hoursData = data.hours || (data.detail && data.detail.hours) || null;
+    var hoursUnknown = !hoursData || !hoursData.hours_known;
     var hasGeo = d.has_geo != null ? !!d.has_geo : (typeof p.lat === 'number' && isFinite(p.lat));
     var kakaoPlaceUrl = p.kakao_place_url || d.kakao_place_url || '';
     var kakaoUrl = d.kakao_url || ('https://map.kakao.com/link/search/' + encodeURIComponent(name + ' ' + addrRoad));
@@ -296,10 +303,17 @@
     if (specTiles.length) {
       h += '<section class="factgrid" id="factgrid" aria-label="객관 정보 요약">';
       specTiles.forEach(function (t) {
+        var tv = t.value;
+        var tsub = t.sub;
+        if (t.key === 'hours' && t.state === 'unknown') {
+          /* M33.1: 영업시간 결측 — 애매한 '미확인' 대신 명확한 문구 + 보조 안내 */
+          tv = '영업시간 정보 미확인';
+          tsub = '방문 전 지도·전화 확인 권장';
+        }
         h += '<div class="ftile ftile--' + esc(t.key) + (t.state === 'unknown' ? ' is-dim' : '') + '" data-tile="' + esc(t.key) + '" data-tile-state="' + esc(t.state) + '">';
         h += '<span class="ftile-top"><span class="ftile-ico" aria-hidden="true">' + tileIcon(t.key) + '</span><span class="ftile-lab">' + esc(t.label) + '</span></span>';
-        h += '<strong class="ftile-val">' + esc(t.value) + '</strong>';
-        if (t.sub) h += '<span class="ftile-sub">' + esc(t.sub) + '</span>';
+        h += '<strong class="ftile-val">' + esc(tv) + '</strong>';
+        if (tsub) h += '<span class="ftile-sub">' + esc(tsub) + '</span>';
         if (t.src) h += '<span class="ftile-src">' + esc(t.src) + '</span>';
         h += '</div>';
       });
@@ -321,6 +335,7 @@
       h += '<section class="section" aria-labelledby="hours-title" id="facts-hours">' +
         '<div class="spec-head-row"><h2 class="section-title" id="hours-title">영업시간·휴무</h2><span class="fact-badge">객관 정보 · 최신 기준 ' + esc(latestFactMonth) + '</span></div>' +
         '<p class="fact-note">영업시간·휴무는 협찬 글을 포함한 최신 글에서 발췌한 객관 정보입니다. 각 항목의 날짜·출처·원문 링크를 함께 봅니다. 방문 시점에 달라질 수 있습니다.</p>' +
+        (hoursUnknown ? '<p class="hours-unknown-note" id="hours-unknown-note">영업시간 정보 미확인 — 방문 전 지도·전화 확인을 권장합니다. <a href="' + esc(reportCorrection) + '">제보하기</a></p>' : '') +
         (d.promo_note_hours ? promoNote : '') +
         '<div class="spec-grid">';
       factRows.forEach(function (r) { if (r.key === 'hours' || r.key === 'break_time' || r.key === 'closed_days') h += specCard(r); });
@@ -335,10 +350,12 @@
       factRows.forEach(function (r) { if (r.key === 'parking_spec') h += specCard(r); });
       h += '</div><div class="checks">' + checkCard(sections[0]) + checkCard(sections[2]) + '</div></section>';
 
-      /* 혼밥·좌석 */
+      /* 혼밥·좌석 (카페는 혼밥 문구 없이 좌석·분위기 정보만) */
       h += '<section class="section" aria-labelledby="seat-title" id="facts-seat">' +
-        '<div class="spec-head-row"><h2 class="section-title" id="seat-title">혼밥 가능 여부와 좌석 정보</h2><span class="fact-badge">객관 좌석 · 주관 체감 구분</span></div>' +
-        '<p class="fact-note">다찌·카운터석·1인석 같은 좌석 스펙은 객관 정보(단일 출처일 수 있음)이고, ‘혼밥 가능·조용·웨이팅’ 같은 체감은 협찬·체험단이 아닌 비협찬 후기 2건 이상이 같은 내용을 말한 경우에만 표시하는 주관 후기입니다.</p>' +
+        '<div class="spec-head-row"><h2 class="section-title" id="seat-title">' + (isCafe ? '좌석·분위기 정보' : '혼밥 가능 여부와 좌석 정보') + '</h2><span class="fact-badge">객관 좌석 · 주관 체감 구분</span></div>' +
+        '<p class="fact-note">' + (isCafe
+          ? '다찌·카운터석·1인석 같은 좌석 스펙은 객관 정보(단일 출처일 수 있음)이고, ‘조용·웨이팅’ 같은 체감은 협찬·체험단이 아닌 비협찬 후기 2건 이상이 같은 내용을 말한 경우에만 표시하는 주관 후기입니다.'
+          : '다찌·카운터석·1인석 같은 좌석 스펙은 객관 정보(단일 출처일 수 있음)이고, ‘혼밥 가능·조용·웨이팅’ 같은 체감은 협찬·체험단이 아닌 비협찬 후기 2건 이상이 같은 내용을 말한 경우에만 표시하는 주관 후기입니다.') + '</p>' +
         (d.promo_note_seat ? promoNote : '') +
         '<div class="spec-grid">';
       factRows.forEach(function (r) { if (r.key === 'counter_seat' || r.key === 'solo_seat' || r.key === 'restroom') h += specCard(r); });
@@ -616,24 +633,24 @@
     rootEl.setAttribute('data-hydrated', '1');
     document.body.classList.add('is-hydrated');
 
-    /* hero 영업 상태 배지(hours.js 의 계산기 사용) */
+    /* hero 영업 상태 배지(hours.js 의 계산기 사용) — M33.1: 영업시간 미확인도 항상 표기 */
     var RH = window.RealInfoHours || null;
     var hours = data.hours || (data.detail && data.detail.hours) || null;
     function renderHeroStatus() {
-      if (!RH || !hours) return;
+      if (!RH) return;
       var wrap = document.getElementById('hero-status');
       var badge = document.getElementById('hero-status-badge');
       var textEl = document.getElementById('hero-hours-text');
       if (!wrap || !badge) return;
       var ctx = RH.kstNow();
-      var st = RH.evalAt(hours, ctx);
+      var st = hours ? RH.evalAt(hours, ctx) : { state: 'unknown' };
       badge.textContent = RH.labelFor(st, ctx, false);
       badge.setAttribute('data-status', st.state);
       if (textEl) textEl.textContent = RH.todayText(hours, ctx);
       wrap.hidden = false;
     }
     renderHeroStatus();
-    if (hours) window.setInterval(renderHeroStatus, 60000);
+    window.setInterval(renderHeroStatus, 60000);
 
     if (window.RealInfoBookmarks && typeof window.RealInfoBookmarks.sync === 'function') {
       try { window.RealInfoBookmarks.sync(); } catch (e) { /* noop */ }

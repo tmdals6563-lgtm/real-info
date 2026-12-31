@@ -3050,3 +3050,54 @@ body { background: var(--bg); color: var(--ink); }
 .place-address-copy:hover { border-color: var(--accent-border); background: var(--accent-soft); color: var(--accent-ink); }
 .place-address-copy:active { transform: scale(.96); }
 .place-address-copy:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* ================= M33.1 — 검색창 × 1개 · 홈 자동완성 · 지역 선택 · 프라이버시 배지 · 매장주 링크 ================= */
+/* 1) input[type=search] 기본 취소 버튼(× 2개 문제) 제거 — 커스텀 .search-clear 하나만 보이게 */
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-results-button,
+input[type="search"]::-webkit-search-results-decoration { -webkit-appearance: none; appearance: none; display: none; }
+.home-search-input::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }
+
+/* 2) 프라이버시 배지 (홈 · /report/) */
+.privacy-badge { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 8px; width: fit-content; max-width: 100%; margin: 12px auto 0; padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink-2); font-size: 12px; font-weight: 650; line-height: 1.4; text-align: center; }
+.privacy-badge-ico { display: inline-flex; flex: 0 0 auto; color: var(--accent-ink); }
+.privacy-badge-text { min-width: 0; }
+.privacy-badge-sep { color: var(--muted); margin: 0 1px; }
+.privacy-badge-link { flex: 0 0 auto; font-weight: 750; color: var(--accent-ink); text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
+.privacy-badge--report { margin: 12px 0 14px; border-radius: 14px; justify-content: flex-start; text-align: left; }
+@media (max-width: 480px) { .privacy-badge { border-radius: 14px; font-size: 11.5px; padding: 7px 10px; } }
+
+/* 3) 홈 지역·주소 선택 박스 (검색창 바로 아래 · M30.1 컴팩트 가로 스크롤 유지) */
+.home-region .home-region-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
+.home-region-title { margin: 0; font-size: 14.5px; font-weight: 800; letter-spacing: -.02em; color: var(--ink); }
+.home-region-sub { font-size: 12px; font-weight: 600; color: var(--muted); }
+.home-region .home-area-groups .quick-btn.is-selected { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-ink); }
+.home-region-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; margin: 2px 0 0; padding: 4px 10px; border: 1px solid var(--accent-border); border-radius: 12px; background: var(--accent-soft); font-size: 12.5px; color: var(--accent-ink); }
+.home-region-pick[hidden] { display: none; }
+.home-region-pick-label { font-weight: 650; color: var(--muted); }
+.home-region-pick-name { font-weight: 850; }
+.home-region-go { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; font-weight: 800; color: var(--accent-ink); white-space: nowrap; }
+.home-region-clear { display: inline-flex; align-items: center; min-height: 44px; margin-left: auto; padding: 0 10px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font-family: inherit; font-size: 12px; font-weight: 750; cursor: pointer; }
+.home-region-clear:hover { background: var(--surface); color: var(--ink); }
+
+/* 4) 홈 검색 자동완성 드롭다운 */
+.home-search-panel { margin: 8px 0 0; padding: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow-md); text-align: left; }
+.home-search-panel[hidden] { display: none; }
+.home-search-panel .home-search-count { margin: 4px 8px 6px; }
+.home-search-panel .home-search-results { margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; max-height: min(56vh, 420px); overflow-y: auto; }
+.home-search-panel .home-search-more { margin: 6px 0 0; }
+.home-search-panel .home-search-empty { margin: 0; border: 0; }
+.home-search-results li + li { border-top: 1px solid var(--line); }
+.home-ac-item { list-style: none; }
+.home-ac-item .home-search-item { width: 100%; min-height: 48px; }
+.home-ac-item.is-active .home-search-item, .home-ac-item .home-search-item:hover { background: var(--surface-soft); }
+.home-ac-sug .home-search-item { justify-content: flex-start; }
+.home-ac-sug-tag { flex: 0 0 auto; display: inline-flex; align-items: center; height: 20px; padding: 0 7px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-size: 11px; font-weight: 800; }
+.home-ac-sug .home-search-name { flex: 1 1 auto; }
+
+/* 5) 목록 하단 매장주 정정·문의 링크 · 영업시간 미확인 안내 */
+.list-owner-link { margin: 10px 0 0; font-size: 12.5px; font-weight: 700; }
+.list-owner-link a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent-ink); }
+.hours-unknown-note { margin: 0 0 10px; padding: 10px 12px; border: 1px solid var(--warn-border); border-radius: 12px; background: var(--warn-soft); color: var(--warn); font-size: 12.5px; font-weight: 700; line-height: 1.5; }
+.hours-unknown-note a { text-decoration: underline; text-underline-offset: 2px; }

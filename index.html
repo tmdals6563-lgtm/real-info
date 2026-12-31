@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://tmdals6563-lgtm.github.io/real-info/">
 <meta property="og:site_name" content="진짜 정보">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://tmdals6563-lgtm.github.io/real-info/assets/og-image.png?v=20261231m33">
+<meta property="og:image" content="https://tmdals6563-lgtm.github.io/real-info/assets/og-image.png?v=20261231m331">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="real-info · 진짜 정보 — 협찬·체험단이 아닌 후기만 모은 지도">
@@ -23,7 +23,7 @@
 <link rel="icon" href="/real-info/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/real-info/assets/og-image.png">
 <link rel="stylesheet" href="/real-info/assets/fonts/pretendard/pretendard-dynamic-subset.css">
-<link rel="stylesheet" href="/real-info/assets/style.css?v=20261231m33">
+<link rel="stylesheet" href="/real-info/assets/style.css?v=20261231m331">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"진짜 정보","url":"https://tmdals6563-lgtm.github.io/real-info/","inLanguage":"ko"}</script>
 </head>
 <body class="page-home">
@@ -44,26 +44,94 @@
 <section class="home-search" aria-label="가게 검색">
   <div class="home-search-box">
     <svg class="search-ico" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13l4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-    <input type="search" id="home-search-input" class="home-search-input" placeholder="상호·동네·메뉴 검색" autocomplete="off" aria-label="가게 이름·동네 검색" aria-controls="home-search-results">
+    <input type="search" id="home-search-input" class="home-search-input" placeholder="상호·동네·메뉴 검색" autocomplete="off" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-haspopup="listbox" aria-label="가게 이름·동네 검색" aria-controls="home-search-results">
     <button type="button" class="search-clear" id="home-search-clear" hidden aria-label="검색어 지우기">×</button>
   </div>
-  <p class="home-search-count" id="home-search-count" role="status" aria-live="polite" hidden></p>
-  <ul class="home-search-results" id="home-search-results" hidden></ul>
-  <a class="home-search-more" id="home-search-more" href="/real-info/matjip/" hidden></a>
-  <div class="home-search-empty" id="home-search-empty" hidden>
-    <p class="home-search-empty-msg">검색 결과가 없어요</p>
-    <div class="home-empty-actions">
-      <a class="btn btn-outline" href="/real-info/matjip/?category=restaurant">맛집 목록 보기</a>
-      <a class="btn btn-outline" href="/real-info/cafe/">카페 목록 보기</a>
+  <div class="home-search-panel" id="home-search-panel" hidden>
+    <p class="home-search-count" id="home-search-count" role="status" aria-live="polite" hidden></p>
+    <ul class="home-search-results" id="home-search-results" role="listbox" aria-label="검색 자동완성" hidden></ul>
+    <a class="home-search-more" id="home-search-more" href="/real-info/matjip/" hidden></a>
+    <div class="home-search-empty" id="home-search-empty" hidden>
+      <p class="home-search-empty-msg">검색 결과가 없어요</p>
+      <div class="home-empty-actions">
+        <a class="btn btn-outline" href="/real-info/matjip/?category=restaurant">맛집 목록 보기</a>
+        <a class="btn btn-outline" href="/real-info/cafe/">카페 목록 보기</a>
+      </div>
     </div>
   </div>
+</section>
+
+<section class="home-quick m30-region m301-region home-region" id="home-region" aria-labelledby="home-region-title">
+  <div class="home-region-head">
+    <h2 class="home-region-title" id="home-region-title">지역·주소 선택</h2>
+    <span class="home-region-sub">동네를 고르면 그 안에서 먼저 찾아요</span>
+  </div>
+  <div class="m301-head">
+    <div class="city-tabs" id="home-city-tabs" role="group" aria-label="도시 선택">
+      <button type="button" class="city-tab is-active" data-home-city="all" aria-pressed="true">전체<span class="city-tab-count">3,852곳</span></button>
+      <button type="button" class="city-tab" data-home-city="sejong" aria-pressed="false">세종<span class="city-tab-count">876곳</span></button>
+      <button type="button" class="city-tab" data-home-city="seoul" aria-pressed="false">서울<span class="city-tab-count">2,976곳</span></button>
+    </div>
+    <div class="m301-cats">
+      <a class="quick-btn m301-cat m301-cat--food" href="/real-info/matjip/?category=restaurant">맛집 <b class="m301-cat-n">2,663</b><span class="quick-low">· 정보 부족 865곳</span></a>
+      <a class="quick-btn m301-cat m301-cat--cafe" href="/real-info/cafe/">카페 <b class="m301-cat-n">1,189</b><span class="quick-low">· 정보 부족 632곳</span></a>
+    </div>
+  </div>
+  <div class="m301-areas">
+    <div class="home-area-groups is-compact" id="home-area-groups">
+      <div class="home-area-group" data-home-city-group="sejong">
+        <span class="home-city-label">세종<span class="home-city-meta">16개 지역</span></span>
+        <a class="quick-btn quick-btn-all" href="/real-info/matjip/?city=sejong">세종 전체</a>
+        <a class="quick-btn" href="/real-info/matjip/area/sejong-naseong/" data-home-area="sejong-naseong" data-area-name="나성동" data-area-city="sejong">나성동 <span class="quick-count">126곳</span></a>
+        <a class="quick-btn" href="/real-info/matjip/area/sejong-dodam/" data-home-area="sejong-dodam" data-area-name="도담동" data-area-city="sejong">도담동 <span class="quick-count">52곳</span></a>
+        <a class="quick-btn" href="/real-info/matjip/area/sejong-saerom/" data-home-area="sejong-saerom" data-area-name="새롬동" data-area-city="sejong">새롬동 <span class="quick-count">22곳</span></a>
+        <a class="quick-btn" href="/real-info/matjip/area/sejong-eojin/" data-home-area="sejong-eojin" data-area-name="어진동" data-area-city="sejong">어진동 <span class="quick-count">113곳</span></a>
+        <a class="quick-btn" href="/real-info/matjip/area/sejong-boram/" data-home-area="sejong-boram" data-area-name="보람동" data-area-city="sejong">보람동 <span class="quick-count">81곳</span></a>
+        <a class="quick-btn" href="/real-info/matjip/area/sejong-dajeong/" data-home-area="sejong-dajeong" data-area-name="다정동" data-area-city="sejong">다정동 <span class="quick-count">33곳</span></a>
+        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-jongchon/" data-home-area="sejong-jongchon" data-area-name="종촌동" data-area-city="sejong">종촌동 <span class="quick-count">22곳</span></a>
+        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-areum/" data-home-area="sejong-areum" data-area-name="아름동" data-area-city="sejong">아름동 <span class="quick-count">57곳</span></a>
+        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-goun/" data-home-area="sejong-goun" data-area-name="고운동" data-area-city="sejong">고운동 <span class="quick-count">67곳</span></a>
+        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-daepyeong/" data-home-area="sejong-daepyeong" data-area-name="대평동" data-area-city="sejong">대평동 <span class="quick-count">24곳</span></a>
+        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-sodam/" data-home-area="sejong-sodam" data-area-name="소담동" data-area-city="sejong">소담동 <span class="quick-count">41곳</span></a>
+        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-bangok/" data-home-area="sejong-bangok" data-area-name="반곡동" data-area-city="sejong">반곡동 <span class="quick-count">47곳</span></a>
+        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-hansol/" data-home-area="sejong-hansol" data-area-name="한솔동" data-area-city="sejong">한솔동 <span class="quick-count">24곳</span></a>
+        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-haemil/" data-home-area="sejong-haemil" data-area-name="해밀동" data-area-city="sejong">해밀동 <span class="quick-count">22곳</span></a>
+        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-jiphyeon/" data-home-area="sejong-jiphyeon" data-area-name="집현동" data-area-city="sejong">집현동 <span class="quick-count">14곳</span></a>
+        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-jochiwon/" data-home-area="sejong-jochiwon" data-area-name="조치원읍" data-area-city="sejong">조치원읍 <span class="quick-count">131곳</span></a>
+      </div>
+      <div class="home-area-group" data-home-city-group="seoul">
+        <span class="home-city-label">서울<span class="home-city-meta">13개 지역</span></span>
+        <a class="quick-btn quick-btn-all" href="/real-info/matjip/?city=seoul">서울 전체</a>
+        <a class="quick-btn" href="/real-info/matjip/area/seoul-euljiro/" data-home-area="seoul-euljiro" data-area-name="을지로" data-area-city="seoul">을지로 <span class="quick-count">118곳</span></a>
+        <a class="quick-btn" href="/real-info/matjip/area/seoul-jongno/" data-home-area="seoul-jongno" data-area-name="종로" data-area-city="seoul">종로 <span class="quick-count">164곳</span></a>
+        <a class="quick-btn" href="/real-info/matjip/area/seoul-gwanghwamun/" data-home-area="seoul-gwanghwamun" data-area-name="광화문" data-area-city="seoul">광화문 <span class="quick-count">169곳</span></a>
+        <a class="quick-btn" href="/real-info/matjip/area/seoul-seongsu/" data-home-area="seoul-seongsu" data-area-name="성수" data-area-city="seoul">성수 <span class="quick-count">241곳</span></a>
+        <a class="quick-btn" href="/real-info/matjip/area/seoul-seoulsup/" data-home-area="seoul-seoulsup" data-area-name="서울숲" data-area-city="seoul">서울숲 <span class="quick-count">169곳</span></a>
+        <a class="quick-btn" href="/real-info/matjip/area/seoul-konkuk/" data-home-area="seoul-konkuk" data-area-name="건대" data-area-city="seoul">건대 <span class="quick-count">219곳</span></a>
+        <a class="quick-btn is-extra" href="/real-info/matjip/area/seoul-gangnam/" data-home-area="seoul-gangnam" data-area-name="강남" data-area-city="seoul">강남 <span class="quick-count">511곳</span></a>
+        <a class="quick-btn is-extra" href="/real-info/matjip/area/seoul-yeoksam/" data-home-area="seoul-yeoksam" data-area-name="역삼" data-area-city="seoul">역삼 <span class="quick-count">479곳</span></a>
+        <a class="quick-btn is-extra" href="/real-info/matjip/area/seoul-seolleung/" data-home-area="seoul-seolleung" data-area-name="선릉" data-area-city="seoul">선릉 <span class="quick-count">431곳</span></a>
+        <a class="quick-btn is-extra" href="/real-info/matjip/area/seoul-hongdae/" data-home-area="seoul-hongdae" data-area-name="홍대" data-area-city="seoul">홍대 <span class="quick-count">115곳</span></a>
+        <a class="quick-btn is-extra" href="/real-info/matjip/area/seoul-yeonnam/" data-home-area="seoul-yeonnam" data-area-name="연남" data-area-city="seoul">연남 <span class="quick-count">113곳</span></a>
+        <a class="quick-btn is-extra" href="/real-info/matjip/area/seoul-hapjeong/" data-home-area="seoul-hapjeong" data-area-name="합정" data-area-city="seoul">합정 <span class="quick-count">131곳</span></a>
+        <a class="quick-btn is-extra" href="/real-info/matjip/area/seoul-mangwon/" data-home-area="seoul-mangwon" data-area-name="망원" data-area-city="seoul">망원 <span class="quick-count">116곳</span></a>
+      </div>
+    </div>
+    <button type="button" class="more-btn region-toggle m301-toggle" id="home-region-toggle" aria-expanded="false" aria-controls="home-area-groups" data-total="29">전체 29개 보기 ▾</button>
+  </div>
+  <p class="home-region-pick" id="home-region-pick" hidden>
+    <span class="home-region-pick-label">선택한 지역</span>
+    <b class="home-region-pick-name" id="home-region-pick-name"></b>
+    <a class="home-region-go" id="home-region-go" href="/real-info/matjip/">목록 보기 →</a>
+    <button type="button" class="home-region-clear" id="home-region-clear" aria-label="선택한 지역 해제">해제</button>
+  </p>
 </section>
 
 <section class="m30-quicks" aria-label="빠른 조건">
   <a class="qcard qcard--solo" href="/real-info/matjip/?solo=1" data-quick="solo">
     <span class="qcard-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" focusable="false"><path d="M4 11h16a8 8 0 0 1-16 0Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 7c0-1.2.9-1.6.9-2.8M13 7c0-1.2.9-1.6.9-2.8M17 7c0-1.2.9-1.6.9-2.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
     <span class="qcard-lab">혼밥 가능</span>
-    <span class="qcard-num"><b>1,247</b><span>곳</span></span>
+    <span class="qcard-num"><b>1,218</b><span>곳</span></span>
     <span class="qcard-desc">혼자 가도 눈치 없는 곳</span>
   </a>
   <a class="qcard qcard--free" href="/real-info/matjip/?f=free" data-quick="free">
@@ -86,68 +154,18 @@
   </a>
 </section>
 
-<section class="home-quick m30-region m301-region" aria-label="지역·분야 바로가기">
-  <div class="m301-head">
-    <div class="city-tabs" id="home-city-tabs" role="group" aria-label="도시 선택">
-      <button type="button" class="city-tab is-active" data-home-city="all" aria-pressed="true">전체<span class="city-tab-count">3,852곳</span></button>
-      <button type="button" class="city-tab" data-home-city="sejong" aria-pressed="false">세종<span class="city-tab-count">876곳</span></button>
-      <button type="button" class="city-tab" data-home-city="seoul" aria-pressed="false">서울<span class="city-tab-count">2,976곳</span></button>
-    </div>
-    <div class="m301-cats">
-      <a class="quick-btn m301-cat m301-cat--food" href="/real-info/matjip/?category=restaurant">맛집 <b class="m301-cat-n">2,663</b><span class="quick-low">· 정보 부족 865곳</span></a>
-      <a class="quick-btn m301-cat m301-cat--cafe" href="/real-info/cafe/">카페 <b class="m301-cat-n">1,189</b><span class="quick-low">· 정보 부족 632곳</span></a>
-    </div>
-  </div>
-  <div class="m301-areas">
-    <div class="home-area-groups is-compact" id="home-area-groups">
-      <div class="home-area-group" data-home-city-group="sejong">
-        <span class="home-city-label">세종<span class="home-city-meta">16개 지역</span></span>
-        <a class="quick-btn quick-btn-all" href="/real-info/matjip/?city=sejong">세종 전체</a>
-        <a class="quick-btn" href="/real-info/matjip/area/sejong-naseong/">나성동 <span class="quick-count">126곳</span></a>
-        <a class="quick-btn" href="/real-info/matjip/area/sejong-dodam/">도담동 <span class="quick-count">52곳</span></a>
-        <a class="quick-btn" href="/real-info/matjip/area/sejong-saerom/">새롬동 <span class="quick-count">22곳</span></a>
-        <a class="quick-btn" href="/real-info/matjip/area/sejong-eojin/">어진동 <span class="quick-count">113곳</span></a>
-        <a class="quick-btn" href="/real-info/matjip/area/sejong-boram/">보람동 <span class="quick-count">81곳</span></a>
-        <a class="quick-btn" href="/real-info/matjip/area/sejong-dajeong/">다정동 <span class="quick-count">33곳</span></a>
-        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-jongchon/">종촌동 <span class="quick-count">22곳</span></a>
-        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-areum/">아름동 <span class="quick-count">57곳</span></a>
-        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-goun/">고운동 <span class="quick-count">67곳</span></a>
-        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-daepyeong/">대평동 <span class="quick-count">24곳</span></a>
-        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-sodam/">소담동 <span class="quick-count">41곳</span></a>
-        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-bangok/">반곡동 <span class="quick-count">47곳</span></a>
-        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-hansol/">한솔동 <span class="quick-count">24곳</span></a>
-        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-haemil/">해밀동 <span class="quick-count">22곳</span></a>
-        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-jiphyeon/">집현동 <span class="quick-count">14곳</span></a>
-        <a class="quick-btn is-extra" href="/real-info/matjip/area/sejong-jochiwon/">조치원읍 <span class="quick-count">131곳</span></a>
-      </div>
-      <div class="home-area-group" data-home-city-group="seoul">
-        <span class="home-city-label">서울<span class="home-city-meta">13개 지역</span></span>
-        <a class="quick-btn quick-btn-all" href="/real-info/matjip/?city=seoul">서울 전체</a>
-        <a class="quick-btn" href="/real-info/matjip/area/seoul-euljiro/">을지로 <span class="quick-count">118곳</span></a>
-        <a class="quick-btn" href="/real-info/matjip/area/seoul-jongno/">종로 <span class="quick-count">164곳</span></a>
-        <a class="quick-btn" href="/real-info/matjip/area/seoul-gwanghwamun/">광화문 <span class="quick-count">169곳</span></a>
-        <a class="quick-btn" href="/real-info/matjip/area/seoul-seongsu/">성수 <span class="quick-count">241곳</span></a>
-        <a class="quick-btn" href="/real-info/matjip/area/seoul-seoulsup/">서울숲 <span class="quick-count">169곳</span></a>
-        <a class="quick-btn" href="/real-info/matjip/area/seoul-konkuk/">건대 <span class="quick-count">219곳</span></a>
-        <a class="quick-btn is-extra" href="/real-info/matjip/area/seoul-gangnam/">강남 <span class="quick-count">511곳</span></a>
-        <a class="quick-btn is-extra" href="/real-info/matjip/area/seoul-yeoksam/">역삼 <span class="quick-count">479곳</span></a>
-        <a class="quick-btn is-extra" href="/real-info/matjip/area/seoul-seolleung/">선릉 <span class="quick-count">431곳</span></a>
-        <a class="quick-btn is-extra" href="/real-info/matjip/area/seoul-hongdae/">홍대 <span class="quick-count">115곳</span></a>
-        <a class="quick-btn is-extra" href="/real-info/matjip/area/seoul-yeonnam/">연남 <span class="quick-count">113곳</span></a>
-        <a class="quick-btn is-extra" href="/real-info/matjip/area/seoul-hapjeong/">합정 <span class="quick-count">131곳</span></a>
-        <a class="quick-btn is-extra" href="/real-info/matjip/area/seoul-mangwon/">망원 <span class="quick-count">116곳</span></a>
-      </div>
-    </div>
-    <button type="button" class="more-btn region-toggle m301-toggle" id="home-region-toggle" aria-expanded="false" aria-controls="home-area-groups" data-total="29">전체 29개 보기 ▾</button>
-  </div>
-</section>
-
 <p class="trust-strip" aria-label="신뢰 요약">
   <span class="trust-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" focusable="false"><path d="M12 2.8l7.2 3v5.1c0 4.8-3 8.5-7.2 10.3-4.2-1.8-7.2-5.5-7.2-10.3V5.8l7.2-3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.8 12l2.2 2.2 4.2-4.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
   <span>광고·협찬 글 제외</span><i class="trust-dot" aria-hidden="true"></i>
   <span>실제 후기 <b>82,061</b>건</span><i class="trust-dot" aria-hidden="true"></i>
   <span>원문 검증 인용 <b>50,997</b>건</span>
   <span class="trust-date">· 기준일 2026.12.31 <span class="muted">· 장소별 확인일 상이</span></span>
+</p>
+
+<p class="privacy-badge" aria-label="개인정보 안내">
+  <span class="privacy-badge-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" focusable="false"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5" stroke="currentColor" stroke-width="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+  <span class="privacy-badge-text">이메일·전화번호·이름 미수집 <span class="privacy-badge-sep" aria-hidden="true">·</span> 회원가입·로그인 없음</span>
+  <a class="privacy-badge-link" href="/real-info/privacy/">개인정보처리방침</a>
 </p>
 
 <section class="recent-card" aria-labelledby="recent-title">
@@ -192,14 +210,14 @@
   <div class="wrap footer-in">
     <p class="foot-brand"><span class="brand-en">real-info</span><span class="brand-dot" aria-hidden="true">·</span>진짜 정보</p>
     <p class="foot-note">블로그 후기를 교차 확인한 요약입니다. 방문 전 실제 운영·주차 조건을 확인하세요.</p>
-    <p class="foot-links"><a href="/real-info/">홈</a><a href="/real-info/matjip/">맛집·카페</a><a href="/real-info/cafe/">진짜 카페</a><a href="/real-info/report/">제보·정정</a><a href="/real-info/privacy/">개인정보처리방침</a><a href="/real-info/privacy/#sources">데이터 출처 안내</a></p>
+    <p class="foot-links"><a href="/real-info/">홈</a><a href="/real-info/matjip/">맛집·카페</a><a href="/real-info/cafe/">진짜 카페</a><a href="/real-info/report/">제보·정정</a><a href="/real-info/report/?type=owner">매장주 정보 정정·문의</a><a href="/real-info/privacy/">개인정보처리방침</a><a href="/real-info/privacy/#sources">데이터 출처 안내</a></p>
   </div>
 </footer>
 <script id="analytics-config" type="application/json">{"api_base": "https://real-info-api.smcom12.workers.dev", "base": "/real-info"}</script>
-<script src="/real-info/assets/foot-tap.js?v=20261231m33" defer></script>
-<script src="/real-info/assets/analytics.js?v=20261231m33" defer></script>
-<script src="/real-info/assets/data-mode.js?v=20261231m33" defer></script>
-<script src="/real-info/assets/search-core.js?v=20261231m33" defer></script>
-<script src="/real-info/assets/home.js?v=20261231m33" defer></script>
+<script src="/real-info/assets/foot-tap.js?v=20261231m331" defer></script>
+<script src="/real-info/assets/analytics.js?v=20261231m331" defer></script>
+<script src="/real-info/assets/data-mode.js?v=20261231m331" defer></script>
+<script src="/real-info/assets/search-core.js?v=20261231m331" defer></script>
+<script src="/real-info/assets/home.js?v=20261231m331" defer></script>
 </body>
 </html>
