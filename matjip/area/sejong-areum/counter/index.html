@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://tmdals6563-lgtm.github.io/real-info/matjip/area/sejong-areum/counter/">
 <meta property="og:site_name" content="진짜 정보">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:image" content="https://tmdals6563-lgtm.github.io/real-info/assets/og-image.png?v=20261231m331">
+<meta property="og:image" content="https://tmdals6563-lgtm.github.io/real-info/assets/og-image.png?v=20261231m34">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="real-info · 진짜 정보 — 협찬·체험단이 아닌 후기만 모은 지도">
@@ -23,7 +23,7 @@
 <link rel="icon" href="/real-info/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/real-info/assets/og-image.png">
 <link rel="stylesheet" href="/real-info/assets/fonts/pretendard/pretendard-dynamic-subset.css">
-<link rel="stylesheet" href="/real-info/assets/style.css?v=20261231m331">
+<link rel="stylesheet" href="/real-info/assets/style.css?v=20261231m34">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ItemList","name":"아름동 다찌·카운터석 진짜 맛집","numberOfItems":9,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-areum-ruteuo/","name":"루트오"},{"@type":"ListItem","position":2,"url":"https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-areum-kacheuodo/","name":"카츠오도 세종점"},{"@type":"ListItem","position":3,"url":"https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-areum-watdeobeogeo/","name":"왓더버거 세종아름점"},{"@type":"ListItem","position":4,"url":"https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-areum-eutteumseusi/","name":"으뜸스시 세종아름점"},{"@type":"ListItem","position":5,"url":"https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-areum-howon/","name":"호원"},{"@type":"ListItem","position":6,"url":"https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-areum-beurittokkasero/","name":"브리또까세로"},{"@type":"ListItem","position":7,"url":"https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-areum-pitanggimtang/","name":"피탕김탕"},{"@type":"ListItem","position":8,"url":"https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-areum-raewon/","name":"래원 세종점"},{"@type":"ListItem","position":9,"url":"https://tmdals6563-lgtm.github.io/real-info/matjip/place/sejong-areum-sseobeuwei/","name":"써브웨이 세종아름점"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"진짜 정보","item":"https://tmdals6563-lgtm.github.io/real-info/"},{"@type":"ListItem","position":2,"name":"진짜 맛집","item":"https://tmdals6563-lgtm.github.io/real-info/matjip/"},{"@type":"ListItem","position":3,"name":"세종 아름동","item":"https://tmdals6563-lgtm.github.io/real-info/matjip/area/sejong-areum/"},{"@type":"ListItem","position":4,"name":"다찌·카운터석","item":"https://tmdals6563-lgtm.github.io/real-info/matjip/area/sejong-areum/counter/"}]}]}</script>
 </head>
 <body class="page-list">
@@ -93,6 +93,22 @@
         </button>
       </div>
       <p class="near-feedback" id="near-feedback" role="status" aria-live="polite" hidden></p>
+
+      <div class="quick-bar" id="quick-bar" role="group" aria-label="목록 빠른 필터">
+        <div class="chips-scroller quick-bar-scroller" id="quick-bar-scroller">
+          <button type="button" class="chip qchip qchip-open" id="quick-open-now" aria-pressed="false">
+            <svg class="qchip-open-ico" viewBox="0 0 20 20" width="15" height="15" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10 6.2V10l2.6 1.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>지금 영업 중</span>
+          </button>
+          <div class="radius-chips" id="radius-chips" role="group" aria-label="거리 반경" hidden>
+            <span class="radius-sep" aria-hidden="true">내 주변</span>
+            <button type="button" class="chip rchip" data-radius="500" aria-pressed="false">500m</button>
+            <button type="button" class="chip rchip" data-radius="1000" aria-pressed="false">1km</button>
+            <button type="button" class="chip rchip" data-radius="3000" aria-pressed="false">3km</button>
+            <button type="button" class="chip rchip" data-radius="" aria-pressed="false">전체</button>
+          </div>
+        </div>
+      </div>
 
       <div class="filter-panel" id="filters" aria-label="조건 필터">
         <button type="button" class="filter-collapse-toggle" id="filter-collapse-toggle" aria-expanded="false" aria-controls="filter-body">
@@ -232,7 +248,11 @@
         <p class="result-count" id="result-count" aria-live="polite">전체 9곳</p>
         <span class="sort-label" id="sort-label">정렬: 최근 확인일 순</span>
       </div>
-      <p class="empty-state" id="empty-state" hidden>검색 조건에 맞는 곳이 없어요 — 검색어를 줄이거나 필터를 초기화해 보세요.</p>
+      <p class="open-now-note" id="open-now-note" role="status" hidden>영업시간 미확인 매장은 제외됐어요</p>
+      <div class="empty-state" id="empty-state" hidden>
+        <p class="empty-state-msg" id="empty-state-msg">검색 조건에 맞는 곳이 없어요 — 검색어를 줄이거나 필터를 초기화해 보세요.</p>
+        <div class="empty-state-actions" id="empty-state-actions"></div>
+      </div>
 
       <div class="list-col">
         <div class="pick-bar" id="pick-bar" role="status" hidden>
@@ -274,13 +294,13 @@
 <script id="list-config" type="application/json">{"base":"/real-info","api_base":"https://real-info-api.smcom12.workers.dev","data_mode":"api","area":"sejong-areum","page_category":null,"condition_filters":["counter"],"total":9,"low_count":1,"badge_labels":{"solo":"혼밥","counter":"다찌석","single_seat":"1인석","free_parking":"무료주차","easy_parking":"주차 쉬움","quiet":"조용","youtube":"유튜브","gov_spend":"공공기관 이용"},"page_size":40,"more_step":40,"gov_spend_thresholds":{"sejong-dodam":2,"sejong-naseong":2,"seoul-gangnam":2,"seoul-hapjeong":3,"seoul-hongdae":2,"seoul-mangwon":2,"seoul-seolleung":2,"seoul-yeoksam":2,"seoul-yeonnam":2},"gov_tooltip":"공공기관·지자체 업무추진비 공개 결제 내역"}</script>
 </main>
 <script id="analytics-config" type="application/json">{"api_base": "https://real-info-api.smcom12.workers.dev", "base": "/real-info"}</script>
-<script src="/real-info/assets/foot-tap.js?v=20261231m331" defer></script>
-<script src="/real-info/assets/analytics.js?v=20261231m331" defer></script>
+<script src="/real-info/assets/foot-tap.js?v=20261231m34" defer></script>
+<script src="/real-info/assets/analytics.js?v=20261231m34" defer></script>
 <script src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=0ba64d3fdb9507009da918985d34dae3&amp;autoload=false&amp;libraries=clusterer"></script>
-<script src="/real-info/assets/hours.js?v=20261231m331" defer></script>
-<script src="/real-info/assets/bookmarks.js?v=20261231m331" defer></script>
-<script src="/real-info/assets/data-mode.js?v=20261231m331" defer></script>
-<script src="/real-info/assets/search-core.js?v=20261231m331" defer></script>
-<script src="/real-info/assets/app.js?v=20261231m331" defer></script>
+<script src="/real-info/assets/hours.js?v=20261231m34" defer></script>
+<script src="/real-info/assets/bookmarks.js?v=20261231m34" defer></script>
+<script src="/real-info/assets/data-mode.js?v=20261231m34" defer></script>
+<script src="/real-info/assets/search-core.js?v=20261231m34" defer></script>
+<script src="/real-info/assets/app.js?v=20261231m34" defer></script>
 </body>
 </html>

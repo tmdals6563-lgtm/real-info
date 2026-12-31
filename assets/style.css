@@ -3101,3 +3101,44 @@ input[type="search"]::-webkit-search-results-decoration { -webkit-appearance: no
 .list-owner-link a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent-ink); }
 .hours-unknown-note { margin: 0 0 10px; padding: 10px 12px; border: 1px solid var(--warn-border); border-radius: 12px; background: var(--warn-soft); color: var(--warn); font-size: 12.5px; font-weight: 700; line-height: 1.5; }
 .hours-unknown-note a { text-decoration: underline; text-underline-offset: 2px; }
+
+/* ================= M34 — 지금 영업 중(open_now) · 내 주변 반경(radius_m) · 디자인 마감 ================= */
+/* 목록 상단 빠른 필터 바 (지금 영업 중 + 내 주변 반경 칩) */
+.quick-bar { margin: 10px 0 0; min-width: 0; }
+.page-list .quick-bar-scroller { align-items: center; }
+.chip.qchip-open { gap: 6px; border-color: var(--accent-border); color: var(--accent-ink); background: var(--surface); }
+.chip.qchip-open .qchip-open-ico { flex: none; }
+.chip.qchip-open[aria-pressed="true"], .chip.qchip-open.is-active { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+.radius-chips { display: inline-flex; align-items: center; gap: 6px; flex: 0 0 auto; }
+.radius-chips[hidden] { display: none; }
+.radius-sep { flex: none; margin-left: 4px; padding-left: 10px; border-left: 1px solid var(--line-strong); font-size: 12px; font-weight: 750; color: var(--muted); white-space: nowrap; }
+.chip.rchip { padding: 0 12px; }
+.chip.rchip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent-ink); }
+.open-now-note { margin: -6px 0 10px; font-size: 12.5px; font-weight: 600; color: var(--muted); }
+.open-now-note[hidden] { display: none; }
+.closing-soon-note { display: inline-flex; align-items: center; height: 22px; padding: 0 8px; border-radius: 999px; background: var(--warn-soft); color: var(--warn); font-size: 11.5px; font-weight: 750; white-space: nowrap; font-variant-numeric: tabular-nums; }
+/* 0건 빈 상태 완화 CTA */
+.empty-state-msg { margin: 0; }
+.empty-state-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
+.empty-state-actions:empty { display: none; }
+.empty-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--accent-border); border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-family: inherit; font-size: 13.5px; font-weight: 750; text-decoration: none; cursor: pointer; }
+.empty-cta:hover { border-color: var(--accent); }
+/* 필터 전환 중 기존 카드 옅게 (깜빡임 제거) */
+.card-list { transition: opacity .16s ease; }
+.card-list.is-refreshing { opacity: .6; }
+/* 가로 칩 스크롤러 양끝 페이드 마스크 */
+.chips-scroller.has-overflow-left, .visit-chips.has-overflow-left {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 100%);
+}
+.chips-scroller.has-overflow.has-overflow-left, .visit-chips.has-overflow.has-overflow-left {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 28px, #000 calc(100% - 28px), transparent 100%);
+}
+/* 홈 내 주변 1탭 버튼 (지역·주소 선택 바 왼쪽 첫 칸) */
+.home-near-btn { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; gap: 5px; height: 44px; min-height: 44px; padding: 0 14px; border: 1px solid var(--accent-border); border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-family: inherit; font-size: 13px; font-weight: 800; letter-spacing: -.01em; white-space: nowrap; cursor: pointer; }
+.home-near-btn:hover { border-color: var(--accent); }
+.home-near-btn:disabled { opacity: .6; cursor: default; }
+@media (max-width: 720px) {
+  .m301-region .city-tabs { order: 3; flex-basis: 100%; }
+}

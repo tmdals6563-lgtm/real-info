@@ -533,6 +533,7 @@
     var overflow = areaGroupsEl.scrollWidth - areaGroupsEl.clientWidth - padR;
     var atEnd = areaGroupsEl.scrollLeft + areaGroupsEl.clientWidth >= areaGroupsEl.scrollWidth - padR - 1;
     areaGroupsEl.classList.toggle('has-overflow', overflow > 1 && !atEnd);
+    areaGroupsEl.classList.toggle('has-overflow-left', overflow > 1 && areaGroupsEl.scrollLeft > 1);
   }
 
   function applyHomeCity(city) {
@@ -577,6 +578,59 @@
     areaGroupsEl.addEventListener('scroll', updateHomeScroller, { passive: true });
     window.addEventListener('resize', updateHomeScroller);
     setRegionOpen(false);
+  }
+
+  /* M34: 내 주변 1탭 버튼 — 현재 위치를 한 번 받아 목록(/matjip/?near=1&lat&lng&radius=1000)으로 바로 이동.
+     좌표는 브라우저 주소에만 잠시 쓰고 서버 DB·통계에는 보내지 않는다(analytics.js 는 pathname 만 보낸다).
+     위치 권한을 거부하면 토스트 + 지역 선택으로 포커스. */
+  var homeNearBtn = document.getElementById('home-near-btn');
+  var homeToastEl = document.getElementById('toast');
+  var homeToastTimer = null;
+  function showHomeToast(message) {
+    if (!homeToastEl) return;
+    homeToastEl.textContent = message;
+    homeToastEl.hidden = false;
+    if (homeToastTimer) window.clearTimeout(homeToastTimer);
+    homeToastTimer = window.setTimeout(function () { homeToastEl.hidden = true; }, 3600);
+  }
+  function focusRegionSelect() {
+    try {
+      var target = document.getElementById('home-city-tabs') || document.getElementById('home-region');
+      if (target && typeof target.scrollIntoView === 'function') target.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      var first = document.querySelector ? document.querySelector('#home-city-tabs .city-tab') : null;
+      if (first && typeof first.focus === 'function') first.focus({ preventScroll: true });
+    } catch (e) { /* noop */ }
+  }
+  function homeNearErrorText(err) {
+    var code = err && err.code;
+    if (code === 1) return '위치 권한이 필요해요. 브라우저에서 위치를 허용하거나 아래에서 지역을 골라 주세요.';
+    if (code === 2) return '현재 위치를 확인할 수 없어요. 아래에서 지역을 골라 주세요.';
+    if (code === 3) return '위치 확인 시간이 오래 걸려요. 아래에서 지역을 골라 주세요.';
+    return '위치를 확인하지 못했어요. 아래에서 지역을 골라 주세요.';
+  }
+  if (homeNearBtn) {
+    homeNearBtn.addEventListener('click', function () {
+      if (!navigator.geolocation || typeof navigator.geolocation.getCurrentPosition !== 'function') {
+        showHomeToast('이 브라우저에서는 위치 기능을 사용할 수 없어요. 아래에서 지역을 골라 주세요.');
+        focusRegionSelect();
+        return;
+      }
+      homeNearBtn.disabled = true;
+      navigator.geolocation.getCurrentPosition(
+        function (pos) {
+          homeNearBtn.disabled = false;
+          var lat = Number(pos.coords.latitude).toFixed(5);
+          var lng = Number(pos.coords.longitude).toFixed(5);
+          window.location.href = base + '/matjip/?near=1&lat=' + lat + '&lng=' + lng + '&radius=1000';
+        },
+        function (err) {
+          homeNearBtn.disabled = false;
+          showHomeToast(homeNearErrorText(err));
+          focusRegionSelect();
+        },
+        { enableHighAccuracy: false, timeout: 8000, maximumAge: 300000 }
+      );
+    });
   }
 
   /* static 롤백 + M33 빌드(임베드 목록 없음): 공개 JSON 을 내려받아 옛 검색 엔진을 쓴다 */

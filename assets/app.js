@@ -60,6 +60,9 @@
   var nearLoading = false;
   var userPos = null;
   var wantNearFromUrl = false;
+  /* M34: 내 주변 거리 반경(미터, null = 전체) · 지금 영업 중(서버 open_now=1) */
+  var radiusM = null;
+  var openNow = false;
 
   var savedFilterBtn = document.getElementById('saved-filter');
   var savedCountEl = document.getElementById('saved-count');
@@ -80,6 +83,12 @@
   var quickSoloBtn = document.getElementById('quick-solo');
   var quickLowBtn = document.getElementById('quick-low-exclude');
   var quickCleanBtn = document.getElementById('quick-clean');
+  var quickOpenBtn = document.getElementById('quick-open-now');
+  var radiusChipsEl = document.getElementById('radius-chips');
+  var radiusButtons = Array.prototype.slice.call(document.querySelectorAll('.rchip[data-radius]'));
+  var openNowNote = document.getElementById('open-now-note');
+  var emptyStateMsg = document.getElementById('empty-state-msg');
+  var emptyStateActions = document.getElementById('empty-state-actions');
   var lowCountEl = document.getElementById('low-count');
 
   var mapPanel = document.getElementById('map-panel');
@@ -208,6 +217,18 @@
       if (params.get('nolow') === '1') excludeLow = true;
       if (params.get('clean') === '1') cleanOnly = true;
       if (params.get('saved') === '1') bookmarkOnly = true;
+      /* M34: 지금 영업 중(open=1) · 내 주변(near=1&lat&lng&radius=) URL 복원 */
+      if (params.get('open') === '1') openNow = true;
+      var nearP = params.get('near');
+      var nlat = parseFloat(params.get('lat') || '');
+      var nlng = parseFloat(params.get('lng') || '');
+      if (nearP === '1' && isFinite(nlat) && isFinite(nlng) && nlat >= -90 && nlat <= 90 && nlng >= -180 && nlng <= 180) {
+        nearActive = true;
+        userPos = { lat: nlat, lng: nlng };
+      }
+      var radP = parseFloat(params.get('radius') || '');
+      if (isFinite(radP) && radP > 0 && radP <= 100000) radiusM = radP;
+      if (nearActive) wantNearFromUrl = false;
       /* M29(P1-6): 가까운 순 정렬도 URL(sort=distance)에서 복원한다(위치 허용 시) */
       if (params.get('sort') === 'distance') wantNearFromUrl = true;
       var v = params.get('visit');
@@ -238,6 +259,10 @@
     syncIndustryButtons();
     syncCategoryButtons();
     syncCityButtons();
+    if (nearActive && nearFeedback) {
+      nearFeedback.textContent = '현재 위치 기준 가까운 순으로 정렬했어요.';
+      nearFeedback.hidden = false;
+    }
   }
 
   function visitParam() {
@@ -250,7 +275,7 @@
   }
 
   /* M25: 현재 필터 상태 → URLSearchParams (지역 칩 이동 시에도 같은 필터를 들려 보낸다) */
-  var FILTER_KEYS = ['f', 'industry', 'q', 'visit', 'category', 'city', 'parking', 'solo', 'nolow', 'saved', 'sort', 'clean'];
+  var FILTER_KEYS = ['f', 'industry', 'q', 'visit', 'category', 'city', 'parking', 'solo', 'nolow', 'saved', 'sort', 'clean', 'open', 'near', 'lat', 'lng', 'radius'];
 
   function filterParams() {
     var p = new URLSearchParams();
@@ -268,6 +293,13 @@
     if (cleanOnly) p.set('clean', '1');
     if (bookmarkOnly) p.set('saved', '1');
     if (nearActive) p.set('sort', 'distance');
+    if (openNow) p.set('open', '1');
+    if (nearActive && userPos) {
+      p.set('near', '1');
+      p.set('lat', String(userPos.lat));
+      p.set('lng', String(userPos.lng));
+      if (radiusM) p.set('radius', String(radiusM));
+    }
     return p;
   }
 
@@ -302,6 +334,21 @@
       /* M29(P1-6): 가까운 순 정렬 URL 동기화 */
       if (nearActive) url.searchParams.set('sort', 'distance');
       else url.searchParams.delete('sort');
+      /* M34: 지금 영업 중(open=1) · 내 주변(near=1&lat&lng&radius=) */
+      if (openNow) url.searchParams.set('open', '1');
+      else url.searchParams.delete('open');
+      if (nearActive && userPos) {
+        url.searchParams.set('near', '1');
+        url.searchParams.set('lat', String(userPos.lat));
+        url.searchParams.set('lng', String(userPos.lng));
+        if (radiusM) url.searchParams.set('radius', String(radiusM));
+        else url.searchParams.delete('radius');
+      } else {
+        url.searchParams.delete('near');
+        url.searchParams.delete('radius');
+        url.searchParams.delete('lat');
+        url.searchParams.delete('lng');
+      }
       window.history.replaceState(null, '', url.toString());
     } catch (e) { /* noop */ }
   }
@@ -414,6 +461,49 @@
       quickCleanBtn.classList.toggle('is-active', cleanOnly);
       quickCleanBtn.setAttribute('aria-pressed', cleanOnly ? 'true' : 'false');
     }
+    syncOpenRadiusUi();
+  }
+
+  /* M34: 지금 영업 중 토글 칩 · 거리 반경 칩(내 주변일 때만) · 미확인 제외 안내 */
+  function syncOpenRadiusUi() {
+    if (quickOpenBtn) {
+      quickOpenBtn.classList.toggle('is-active', openNow);
+      quickOpenBtn.setAttribute('aria-pressed', openNow ? 'true' : 'false');
+    }
+    if (radiusChipsEl) radiusChipsEl.hidden = !nearActive;
+    radiusButtons.forEach(function (b) {
+      var raw = b.getAttribute('data-radius') || '';
+      var on = raw === '' ? (nearActive && radiusM == null) : (nearActive && radiusM != null && Number(raw) === radiusM);
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if (openNowNote) openNowNote.hidden = !openNow;
+  }
+
+  function radiusLabel(m) {
+    if (!m) return '';
+    if (m >= 1000) return (m % 1000 === 0 ? String(m / 1000) : (m / 1000).toFixed(1)) + 'km';
+    return m + 'm';
+  }
+
+  /* M34: 0건 빈 상태 — 원클릭 완화 버튼(반경 3km · 영업시간 필터 해제 · 전체 동네 · 초기화) */
+  function renderEmptyActions() {
+    if (!emptyStateActions) return;
+    var html = [];
+    if (nearActive && radiusM && radiusM < 3000) {
+      html.push('<button type="button" class="empty-cta" data-empty-act="radius3000">반경 3km로 넓히기</button>');
+    }
+    if (openNow) {
+      html.push('<button type="button" class="empty-cta" data-empty-act="openoff">영업시간 필터 해제</button>');
+    }
+    if (PAGE_AREA) {
+      var allHref = base + (PAGE_CAT === 'cafe' ? '/cafe/' : '/matjip/') + (query.trim() ? ('?q=' + encodeURIComponent(query.trim())) : '');
+      html.push('<a class="empty-cta" data-empty-act="allareas" href="' + esc(allHref) + '">전체 동네에서 보기</a>');
+    }
+    if (!html.length) {
+      html.push('<button type="button" class="empty-cta" data-empty-act="reset">필터 초기화</button>');
+    }
+    emptyStateActions.innerHTML = html.join('');
   }
 
   function refreshBookmarks() {
@@ -453,6 +543,8 @@
     var overflow = el.scrollWidth - el.clientWidth - padR;
     var atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - padR - 1;
     el.classList.toggle('has-overflow', overflow > 1 && !atEnd);
+    /* M34: 왼쪽으로 밀어 둔 상태면 왼쪽 끝도 페이드 */
+    el.classList.toggle('has-overflow-left', overflow > 1 && el.scrollLeft > 1);
   }
   function updateChipScrollers() {
     chipScrollers.forEach(updateChipScroller);
@@ -678,6 +770,11 @@
       var p = placeById[id];
       if (!p) return;
       var info = statusFor(p);
+      if (openNow && info.st && info.st.state === 'closing_soon' && info.st.closing) {
+        el.textContent = '영업 중 · ' + info.st.closing + ' 마감';
+        el.setAttribute('data-status', 'open');
+        return;
+      }
       el.textContent = info.label;
       el.setAttribute('data-status', info.state);
     });
@@ -727,6 +824,15 @@
 
   function cardHtml(p, isLow) {
     var info = statusFor(p);
+    /* M34: 지금 영업 중 결과에서 마감 30분 이내(closing_soon)는 주황 보조 문구 '곧 마감 (HH:MM)' */
+    var badgeState = info.state;
+    var badgeLabel = info.label;
+    var closingNoteHtml = '';
+    if (openNow && info.st && info.st.state === 'closing_soon' && info.st.closing) {
+      badgeState = 'open';
+      badgeLabel = '영업 중 · ' + info.st.closing + ' 마감';
+      closingNoteHtml = '<span class="closing-soon-note" data-status="closing_soon">곧 마감 (' + esc(info.st.closing) + ')</span>';
+    }
     var dist = nearActive ? placeDistance(p) : null;
     var distHtml = dist != null
       ? '<span class="distance-badge" data-distance-for="' + esc(p.id) + '">' + esc(formatDistance(dist)) + '</span>'
@@ -763,7 +869,8 @@
     return '<article class="' + cls + '" data-place-id="' + esc(p.id) + '" data-confidence="' + esc(p.confidence) + '">' +
       '<a class="card-link" href="' + esc(base + p.url) + '">' +
         '<div class="card-status-row">' +
-          '<span class="status-badge" data-status-for="' + esc(p.id) + '" data-status="' + esc(info.state) + '">' + esc(info.label) + '</span>' +
+          '<span class="status-badge" data-status-for="' + esc(p.id) + '" data-status="' + esc(badgeState) + '">' + esc(badgeLabel) + '</span>' +
+          closingNoteHtml +
           distHtml +
         '</div>' +
         '<div class="card-top"><h3 class="card-name">' + esc(p.name) + '</h3></div>' +
@@ -1796,6 +1903,7 @@
     if (cleanOnly) n += 1;
     if (visitMode !== 'all') n += 1;
     if (bookmarkOnly) n += 1;
+    if (openNow) n += 1;
     if (query && query.trim()) n += 1;
     return n;
   }
@@ -2128,8 +2236,11 @@
       if (bookmarkOnly && bookmarkCount() === 0) {
         emptyMsg = '아직 찜한 곳이 없어요 — 카드의 하트를 눌러 저장해 보세요.';
       }
-      emptyState.textContent = emptyMsg;
+      if (emptyStateMsg) emptyStateMsg.textContent = emptyMsg;
+      else emptyState.textContent = emptyMsg;
       emptyState.hidden = !((viewFiltered && !searchPending) && visibleCount === 0);
+      if (!emptyState.hidden) renderEmptyActions();
+      else if (emptyStateActions) emptyStateActions.innerHTML = '';
     }
     if (resetBtn) resetBtn.hidden = !anyPredicate;
 
@@ -2339,35 +2450,81 @@
     refreshStatusBadges();
   });
 
+  function resetFilters() {
+    selected = [];
+    industry = 'all';
+    category = 'all';
+    city = 'all';
+    quickParking = false;
+    quickSolo = false;
+    excludeLow = false;
+    cleanOnly = false;
+    bookmarkOnly = false;
+    openNow = false;
+    radiusM = null;
+    query = '';
+    if (searchInput) searchInput.value = '';
+    if (searchClear) searchClear.hidden = true;
+    if (searchInputM) searchInputM.value = '';
+    if (searchClearM) searchClearM.hidden = true;
+    visitMode = 'all';
+    visitCustom = null;
+    setDetailOpen(false);
+    syncVisitButtons();
+    syncIndustryButtons();
+    syncCategoryButtons();
+    syncCityButtons();
+    syncQuickButtons();
+    syncBookmarkUi();
+    apply();
+    writeToUrl();
+  }
+
   if (resetBtn) {
-    resetBtn.addEventListener('click', function () {
-      selected = [];
-      industry = 'all';
-      category = 'all';
-      city = 'all';
-      quickParking = false;
-      quickSolo = false;
-      excludeLow = false;
-      cleanOnly = false;
-      bookmarkOnly = false;
-      query = '';
-      if (searchInput) searchInput.value = '';
-      if (searchClear) searchClear.hidden = true;
-      if (searchInputM) searchInputM.value = '';
-      if (searchClearM) searchClearM.hidden = true;
-      visitMode = 'all';
-      visitCustom = null;
-      setDetailOpen(false);
-      syncVisitButtons();
-      syncIndustryButtons();
-      syncCategoryButtons();
-      syncCityButtons();
+    resetBtn.addEventListener('click', resetFilters);
+  }
+
+  /* M34: 지금 영업 중 토글 · 거리 반경 칩 · 0건 빈 상태 완화 CTA */
+  if (quickOpenBtn) {
+    quickOpenBtn.addEventListener('click', function () {
+      openNow = !openNow;
       syncQuickButtons();
-      syncBookmarkUi();
       apply();
       writeToUrl();
     });
   }
+  radiusButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var raw = btn.getAttribute('data-radius') || '';
+      radiusM = raw === '' ? null : Number(raw);
+      syncQuickButtons();
+      apply();
+      writeToUrl();
+    });
+  });
+  document.addEventListener('click', function (ev) {
+    var t = ev.target;
+    var btn = null;
+    while (t && t !== document) {
+      if (t.getAttribute && t.getAttribute('data-empty-act')) { btn = t; break; }
+      t = t.parentNode;
+    }
+    if (!btn) return;
+    var act = btn.getAttribute('data-empty-act');
+    if (act === 'radius3000') {
+      radiusM = 3000;
+      syncQuickButtons();
+      apply();
+      writeToUrl();
+    } else if (act === 'openoff') {
+      openNow = false;
+      syncQuickButtons();
+      apply();
+      writeToUrl();
+    } else if (act === 'reset') {
+      resetFilters();
+    }
+  });
 
   /* 검색창 */
   function syncSearchInputs(val) {
@@ -2576,6 +2733,7 @@
     if (quickSolo) p.set('solo', '1');
     if (cleanOnly) p.set('clean', '1');
     if (excludeLow) p.set('nolow', '1');
+    if (openNow) p.set('open_now', '1');
     var groups = chipParamGroups();
     groups.forEach(function (g) { p.set('chip_' + g.group, g.ids.join('|')); });
     if (CONDITION_FILTERS && CONDITION_FILTERS.length) p.set('chip_cond', CONDITION_FILTERS.join('|'));
@@ -2601,6 +2759,7 @@
       p.set('sort', 'distance');
       p.set('lat', String(userPos.lat));
       p.set('lng', String(userPos.lng));
+      if (radiusM) p.set('radius_m', String(radiusM));
     }
     return p;
   }
@@ -2615,7 +2774,8 @@
 
   function apiAnyPredicate() {
     return selected.length > 0 || !!query.trim() || visitMode !== 'all' || industry !== 'all' || bookmarkOnly ||
-      category !== 'all' || city !== 'all' || quickParking || quickSolo || excludeLow || cleanOnly;
+      category !== 'all' || city !== 'all' || quickParking || quickSolo || excludeLow || cleanOnly || openNow ||
+      (nearActive && radiusM != null);
   }
 
   function apiConfirmTotal() {
@@ -2692,10 +2852,12 @@
 
   function apiApplyListResult(res, visitActive) {
     /* API 원본 항목 → 화면용 장소 객체로 정규화하면서 placeById 에 등록한다(카드 렌더·상태 배지가 이 맵을 쓴다) */
+    if (cardListEl) cardListEl.classList.remove('is-refreshing');
+    if (lowCardListEl) lowCardListEl.classList.remove('is-refreshing');
     var items = (res.items || []).map(apiPlace);
     apiState.items = items;
     apiState.total = Number(res.total != null ? res.total : items.length);
-    apiState.hasMore = !!res.hasMore;
+    apiState.hasMore = !!(res.has_more || res.hasMore);
     var f = apiState.facets;
     apiState.lowTotal = (!visitActive && f && Number(f.total) === apiState.total) ? Number(f.low || 0) : null;
     apiState.confirmIds = [];
@@ -2716,14 +2878,19 @@
       window.__riSearchCount = total;
     }
     if (resultCount) {
+      var radTxt = radiusM ? radiusLabel(radiusM) : '';
       if (picked && !anyPred) {
         if (picked.mode === 'single') resultCount.textContent = '지도에서 고른 곳 ' + total + '곳';
         else if (picked.mode === 'cluster') resultCount.textContent = '겹친 위치 ' + total + '곳';
         else resultCount.textContent = '이 지역 ' + total + '곳';
       } else if (!anyPred) {
         resultCount.textContent = '전체 ' + total + '곳';
+      } else if (openNow) {
+        resultCount.textContent = (nearActive && radiusM ? '반경 ' + radTxt + ' · ' : '') + '지금 영업 중 ' + total + '곳';
       } else if (visitActive) {
         resultCount.textContent = currentContext().label + ' 영업 중 ' + total + '곳';
+      } else if (nearActive && radiusM) {
+        resultCount.textContent = '반경 ' + radTxt + ' · 조건에 맞는 곳 ' + total + '곳';
       } else {
         resultCount.textContent = '조건에 맞는 곳 ' + total + '곳';
       }
@@ -2732,8 +2899,12 @@
     if (emptyState) {
       var emptyMsg = '검색 조건에 맞는 곳이 없어요 — 검색어를 줄이거나 필터를 초기화해 보세요.';
       if (bookmarkOnly && bookmarkCount() === 0) emptyMsg = '아직 찜한 곳이 없어요 — 카드의 하트를 눌러 저장해 보세요.';
-      emptyState.textContent = emptyMsg;
-      emptyState.hidden = !(viewFiltered && total === 0);
+      if (emptyStateMsg) emptyStateMsg.textContent = emptyMsg;
+      else emptyState.textContent = emptyMsg;
+      var showEmpty = viewFiltered && total === 0;
+      emptyState.hidden = !showEmpty;
+      if (showEmpty) renderEmptyActions();
+      else if (emptyStateActions) emptyStateActions.innerHTML = '';
     }
     if (resetBtn) resetBtn.hidden = !anyPred;
   }
@@ -2795,6 +2966,9 @@
     statusCache = {};
     var visitActive = visitMode !== 'all';
     var params = apiQueryParams();
+    /* M34: 필터·정렬 전환 중 기존 카드를 지우지 않고 옅게(opacity .6) 보여 준다 */
+    if (cardListEl) cardListEl.classList.add('is-refreshing');
+    if (lowCardListEl) lowCardListEl.classList.add('is-refreshing');
     var listPromise = visitActive ? apiCollectVisit(params, seq) : apiFetchPage(params, 0, PAGE_SIZE);
     var facetsPromise = apiFetchJson(API_BASE + '/api/facets?' + params.toString()).catch(function () { return null; });
     var boundsPromise = null;
@@ -2813,6 +2987,8 @@
       }
     }).catch(function () {
       if (seq !== apiState.seq) return;
+      if (cardListEl) cardListEl.classList.remove('is-refreshing');
+      if (lowCardListEl) lowCardListEl.classList.remove('is-refreshing');
       if (resultCount) resultCount.textContent = '목록을 불러오지 못했어요. 잠시 후 다시 시도해 주세요.';
     });
 
