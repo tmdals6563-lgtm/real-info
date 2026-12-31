@@ -328,6 +328,9 @@
       payload: payload
     };
     if (authorMode === 'nickname') body.nickname = nickname;
+    /* M34.2: 허니팟(사람은 비워 둠) — 값이 채워져 보이면 서버가 조용히 성공 처리하고 저장하지 않는다 */
+    var hpEl = document.getElementById('report-website-url');
+    if (hpEl && hpEl.value) body.website_url = String(hpEl.value);
 
     sending = true;
     if (submitBtn) submitBtn.disabled = true;

@@ -176,12 +176,7 @@
     return Object.prototype.hasOwnProperty.call(obj, key);
   }
 
-  /* M31.1: 익명 UI 클릭 추적 훅 — analytics.js(realInfoTrack) 가 있으면 action 이벤트 1건을 보낸다(없으면 조용히 무시) */
-  function trackUi(actionKey) {
-    try {
-      if (typeof window.realInfoTrack === 'function') window.realInfoTrack('action', { action_key: actionKey });
-    } catch (e) { /* noop */ }
-  }
+  /* M34.2: 잔클릭·필터 추적 훅 제거 — analytics.js 는 핵심 6종만 보낸다 */
 
   function hasGeo(p) {
     return p && typeof p.lat === 'number' && typeof p.lng === 'number' &&
@@ -1186,7 +1181,6 @@
       markers[p.id] = { marker: marker, place: p, kind: kind, selected: false };
       kakao.maps.event.addListener(marker, 'click', function () {
         markerClickAt = Date.now();
-        trackUi('marker_click');
         selectPicked({ mode: 'single', id: p.id, ids: [p.id], label: '지도에서 고른 곳 · ' + p.name });
         showOverlay(p);
         mapApi.currentId = p.id;
@@ -1466,8 +1460,6 @@
     if (step !== 'collapsed' && step !== 'half' && step !== 'full') step = 'half';
     var prevStep = sheetStep;
     sheetStep = step;
-    /* M31.1: 바텀시트가 목록 전체(full)로 확장될 때만 1회 기록(드래그·탭 공통 진입점) */
-    if (step === 'full' && prevStep !== 'full') trackUi('sheet_expand');
     syncSheetSteps();
     relayoutMap();
   }
@@ -2322,7 +2314,6 @@
       /* M33: ?clean=1 활성 칩 — 누르면 해제(URL 의 clean=1 도 지운다) */
       apply();
       writeToUrl();
-      trackUi('filter');
     });
   }
 
@@ -2850,13 +2841,56 @@
     }
   }
 
+  /* M34.2: 품질 보존형 캐시의 프론트 정밀 재계산
+     · open_now 응답은 5분 버킷(__tm5) 캐시에서 온다 → 현재 시각(RealInfoHours.evalAt)으로 다시 검증해
+       이미 마감된 곳을 결과에서 빼고 total 을 보정한다(마감 직전/방금 마감 배지도 정확해진다).
+     · near 응답은 서버가 3자리 격자 좌표로 계산했다 → 브라우저의 정확한 원본 좌표(haversineM)로
+       반경(radiusM)을 다시 걸러내고 거리순으로 정렬한다. 카드 거리 숫자도 placeDistance(원본 좌표)로 표시한다. */
+  function refineApiItems(items) {
+    var dropped = 0;
+    if (openNow) {
+      statusCache = {};
+      var keep = [];
+      for (var i = 0; i < items.length; i++) {
+        var st = RH ? statusFor(items[i]).st : null;
+        if (st && (st.state === 'open' || st.state === 'closing_soon')) keep.push(items[i]);
+        else dropped += 1;
+      }
+      items = keep;
+    }
+    if (nearActive && userPos) {
+      if (radiusM) {
+        var keep2 = [];
+        for (var j = 0; j < items.length; j++) {
+          var d = placeDistance(items[j]);
+          if (d == null || d <= radiusM + 0.5) keep2.push(items[j]);
+          else dropped += 1;
+        }
+        items = keep2;
+      }
+      items.sort(function (a, b) {
+        var da = placeDistance(a);
+        var db = placeDistance(b);
+        if (da == null && db == null) return 0;
+        if (da == null) return 1;
+        if (db == null) return -1;
+        return da - db;
+      });
+    }
+    return { items: items, dropped: dropped };
+  }
+
   function apiApplyListResult(res, visitActive) {
     /* API 원본 항목 → 화면용 장소 객체로 정규화하면서 placeById 에 등록한다(카드 렌더·상태 배지가 이 맵을 쓴다) */
     if (cardListEl) cardListEl.classList.remove('is-refreshing');
     if (lowCardListEl) lowCardListEl.classList.remove('is-refreshing');
     var items = (res.items || []).map(apiPlace);
+    var reportedTotal = Number(res.total != null ? res.total : items.length);
+    var refined = refineApiItems(items);
+    items = refined.items;
+    reportedTotal = Math.max(0, reportedTotal - refined.dropped);
     apiState.items = items;
-    apiState.total = Number(res.total != null ? res.total : items.length);
+    apiState.total = reportedTotal;
     apiState.hasMore = !!(res.has_more || res.hasMore);
     var f = apiState.facets;
     apiState.lowTotal = (!visitActive && f && Number(f.total) === apiState.total) ? Number(f.low || 0) : null;
@@ -2911,8 +2945,9 @@
 
   /* 방문 시각(영업 중) 필터: 후보를 100개씩 최대 10쪽 모아 클라이언트에서 영업 상태를 계산한다 */
   function apiCollectVisit(params, seq) {
-    var pageSize = 100;
-    var maxPages = 10;
+    /* M34.2: 서버 limit 상한 40 — 40곳 × 25쪽 = 1,000곳까지 모아 클라이언트에서 영업 상태를 판정 */
+    var pageSize = 40;
+    var maxPages = 25;
     function step(offset, page, acc, lastDoc) {
       return apiFetchPage(params, offset, pageSize).then(function (doc) {
         if (seq !== apiState.seq) return null;
@@ -2940,13 +2975,16 @@
       apiState.loading = false;
       if (seq !== apiState.seq) return;
       var more = (doc.items || []).map(apiPlace);
+      var moreTotal = doc.total != null ? Number(doc.total) : apiState.total;
+      var refinedMore = refineApiItems(more);
+      more = refinedMore.items;
       more.forEach(function (p) {
         apiState.items.push(p);
         if (p.confidence === 'low') apiState.lowIds.push(p.id);
         else apiState.confirmIds.push(p.id);
       });
       apiState.hasMore = !!doc.has_more;
-      if (doc.total != null) apiState.total = Number(doc.total);
+      if (doc.total != null) apiState.total = Math.max(0, moreTotal - refinedMore.dropped);
       renderApiLists();
       if (bookmarkApi && typeof bookmarkApi.sync === 'function') {
         try { bookmarkApi.sync(); } catch (e) { /* noop */ }
@@ -3089,7 +3127,6 @@
 
   function apiMarkerClick(id, lightPlace) {
     markerClickAt = Date.now();
-    trackUi('marker_click');
     selectPicked({ mode: 'single', id: id, ids: [id], label: '지도에서 고른 곳 · ' + lightPlace.name });
     showOverlay(lightPlace);
     mapApi.currentId = id;

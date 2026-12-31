@@ -2992,3 +2992,6 @@ input[type="search"]::-webkit-search-results-decoration { -webkit-appearance: no
 .home-near-btn { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; gap: 5px; height: 48px; min-height: 48px; padding: 0 16px; border: 1px solid var(--accent-border); border-radius: 14px; background: var(--accent-soft); color: var(--accent-ink); font-family: inherit; font-size: 14px; font-weight: 800; letter-spacing: -.01em; white-space: nowrap; cursor: pointer; }
 .home-near-btn:hover { border-color: var(--accent); }
 .home-near-btn:disabled { opacity: .6; cursor: default; }
+
+/* M34.2: 제보 폼 허니팟(사람 눈에 보이지 않는 숨김 필드) */
+.hp-field{position:absolute!important;left:-9999px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important;opacity:0!important;pointer-events:none!important;}

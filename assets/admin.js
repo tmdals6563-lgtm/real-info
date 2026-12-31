@@ -39,29 +39,17 @@
   };
   var CITY_LABELS = { sejong: '세종', seoul: '서울' };
   var DEVICE_LABELS = { mobile: '모바일', pc: 'PC' };
-  var CATEGORY_LABELS = { restaurant: '맛집', cafe: '카페' };
+  /* M34.2: 핵심 4개 액션만 — 제거된 항목은 라벨도 없다 */
   var ACTION_LABELS = {
-    directions: '길찾기', copy_address: '주소 복사', share: '공유',
-    bookmark: '찜', youtube_ts: '유튜브 타임스탬프', report_submit: '제보 제출'
+    directions: '길찾기', bookmark: '찜', share: '공유', report_submit: '제보 제출'
   };
-  /* M31.1: 통계 확장 라벨 — 브라우저/인앱 환경 · 세부 UI 클릭 · 요일 (서버 코드만 매핑) */
+  /* M31.1: 통계 확장 라벨 — 브라우저/인앱 환경 · 요일 (서버 코드만 매핑) */
   var ENV_LABELS = {
     kakao_inapp: '카톡 인앱', naver_inapp: '네이버 인앱', insta_inapp: '인스타 인앱',
     ios_safari: 'iOS Safari', android_chrome: '안드로이드 Chrome',
     desktop_chrome: 'PC Chrome', desktop_safari: 'PC Safari', other: '기타'
   };
-  var UI_ACTION_LABELS = {
-    marker_click: '마커 클릭', area_search: '이 지역 보기', review_more: '후기 더 보기',
-    gov_tooltip: '업추비 툴팁', yt_sponsor_drawer: '유튜브 광고 서랍', sheet_expand: '바텀시트 확장'
-  };
   var DOW_LABELS = ['일', '월', '화', '수', '목', '금', '토'];
-  var FILTER_LABELS = {
-    solo: '혼밥 가능', free: '무료 주차', quiet: '조용한 곳', clean: '화장실 쾌적',
-    parking: '주차 가능', low_exclude: '정보 부족 제외', saved: '찜한 곳만 보기',
-    solo_ok: '혼밥 가능', counter: '다찌/카운터석', single_table: '1인석', low_wait: '웨이팅 적음',
-    no_break: '브레이크 없음', self: '자주식', easy: '주차 쉬움', mechanical: '기계식',
-    valet: '발렛', public: '공영주차장', none: '주차 불가'
-  };
 
   var placeNames = {};
   (config.places || []).forEach(function (p) {
@@ -116,7 +104,6 @@
   var anAreas = document.getElementById('an-areas');
   var anPlaces = document.getElementById('an-places');
   var anSearches = document.getElementById('an-searches');
-  var anFilters = document.getElementById('an-filters');
   var anActions = document.getElementById('an-actions');
   var anNote = document.getElementById('an-note');
   /* M31.1: 확장 통계 요소 */
@@ -124,13 +111,10 @@
   var anHourlyEmpty = document.getElementById('an-hourly-empty');
   var anDowBars = document.getElementById('an-dow-bars');
   var anDowEmpty = document.getElementById('an-dow-empty');
-  var anEngSum = document.getElementById('an-eng-sum');
-  var anScrollBuckets = document.getElementById('an-scroll-buckets');
   var anBrowsers = document.getElementById('an-browsers');
   var anZeroSearches = document.getElementById('an-zero-searches');
   var anLandings = document.getElementById('an-landings');
   var anUtmCampaigns = document.getElementById('an-utm-campaigns');
-  var anUiActions = document.getElementById('an-ui-actions');
   var anKpi = {
     uv: document.getElementById('an-kpi-uv'),
     uvSub: document.getElementById('an-kpi-uv-sub'),
@@ -673,24 +657,6 @@
     var base = hasOwn(REFERRER_LABELS, src) ? REFERRER_LABELS[src] : src;
     return (r.host && src !== 'direct') ? (base + ' · ' + String(r.host)) : base;
   }
-  function filterLabel(key) {
-    var k = String(key || '');
-    if (hasOwn(FILTER_LABELS, k)) return FILTER_LABELS[k];
-    var parts = k.split(':');
-    if (parts.length === 2) {
-      if (parts[0] === 'city') return '도시 · ' + (hasOwn(CITY_LABELS, parts[1]) ? CITY_LABELS[parts[1]] : parts[1]);
-      if (parts[0] === 'cat') return '분야 · ' + (hasOwn(CATEGORY_LABELS, parts[1]) ? CATEGORY_LABELS[parts[1]] : parts[1]);
-      if (parts[0] === 'ind') return '업종 · ' + parts[1];
-      if (parts[0] === 'visit') {
-        if (parts[1] === 'now') return '방문 시각 · 지금 영업 중';
-        if (parts[1] === '1h') return '방문 시각 · +1시간';
-        if (parts[1] === '2h') return '방문 시각 · +2시간';
-        if (parts[1] === '3h') return '방문 시각 · +3시간';
-        return '방문 시각 · ' + parts[1];
-      }
-    }
-    return k;
-  }
   function shortDay(date) {
     var d = String(date || '');
     return d.length === 10 ? (d.slice(5, 7) + '.' + d.slice(8, 10)) : d;
@@ -781,51 +747,6 @@
     var s = Math.max(0, Math.round(Number(sec) || 0));
     if (s >= 60) return Math.floor(s / 60) + '분 ' + (s % 60) + '초';
     return s + '초';
-  }
-  function renderEngagement(eng) {
-    var e = eng || {};
-    if (anEngSum) {
-      clearChildren(anEngSum);
-      var tiles = [
-        ['평균 체류 시간', fmtDuration(e.avg_duration_sec)],
-        ['평균 스크롤 깊이', fmtNum(e.avg_scroll_pct) + '%'],
-        ['이탈 기록', fmtNum(e.leave_count) + '건']
-      ];
-      tiles.forEach(function (t) {
-        var box = el('div', 'an-eng-tile');
-        box.appendChild(el('span', 'an-eng-label', t[0]));
-        box.appendChild(el('strong', 'an-eng-val', t[1]));
-        anEngSum.appendChild(box);
-      });
-    }
-    if (anScrollBuckets) {
-      clearChildren(anScrollBuckets);
-      var buckets = e.scroll_buckets || {};
-      var keys = ['25', '50', '75', '100'];
-      var total = 0;
-      keys.forEach(function (k) { total += Number(buckets[k]) || 0; });
-      if (total <= 0) {
-        anScrollBuckets.appendChild(emptyRow('아직 스크롤 기록이 없어요.'));
-      } else {
-        keys.forEach(function (k) {
-          var v = Number(buckets[k]) || 0;
-          anScrollBuckets.appendChild(rowWithBar('최대 ' + k + '% 구간', fmtNum(v) + '건 · ' + fmtPct(v, total), total > 0 ? (v / total) * 100 : 0, null));
-        });
-      }
-    }
-  }
-  function renderUiActions(actions) {
-    if (!anUiActions) return;
-    clearChildren(anUiActions);
-    (actions || []).forEach(function (a) {
-      var key = String(a.action_key || '');
-      var tile = el('div', 'an-action');
-      tile.setAttribute('data-action-key', key);
-      tile.appendChild(el('span', 'an-action-label', hasOwn(UI_ACTION_LABELS, key) ? UI_ACTION_LABELS[key] : key));
-      tile.appendChild(el('strong', 'an-action-val', fmtNum(a.count)));
-      tile.appendChild(el('span', 'an-action-unit', '회'));
-      anUiActions.appendChild(tile);
-    });
   }
   function landingLabel(path) {
     var p = String(path || '');
@@ -951,19 +872,11 @@
       text: function (r) { return fmtNum(r.count) + '회'; },
       empty: '아직 검색 기록이 없어요.'
     });
-    renderRank(anFilters, data.filters || [], {
-      label: function (r) { return filterLabel(r.filter_key); },
-      value: function (r) { return r.count; },
-      text: function (r) { return fmtNum(r.count) + '회'; },
-      empty: '아직 필터 기록이 없어요.'
-    });
     renderActions(data.actions || []);
 
     /* M31.1: 확장 통계 카드 */
     renderHourly(data.hourly || []);
     renderDow(data.dow || []);
-    renderEngagement(data.engagement || {});
-    renderUiActions(data.ui_actions || []);
     renderRank(anBrowsers, data.browsers || [], {
       label: function (r) {
         var k = String(r.env_browser || 'other');
@@ -1005,11 +918,13 @@
       empty: 'UTM 캠페인 기록이 없어요.'
     });
   }
-  function loadAnalytics() {
+  /* M34.2: 응답은 서버 isolate 메모리 5분 캐시 · 새로고침 버튼은 ?fresh=1 로 강제 재집계 */
+  function loadAnalytics(forceFresh) {
     if (state.an.loading) return;
     state.an.loading = true;
     if (anMsg) anMsg.textContent = '불러오는 중…';
-    adminFetch('/api/admin/analytics?days=' + encodeURIComponent(String(state.an.days))).then(function (r) {
+    var anUrl = '/api/admin/analytics?days=' + encodeURIComponent(String(state.an.days)) + (forceFresh ? '&fresh=1' : '');
+    adminFetch(anUrl).then(function (r) {
       state.an.loading = false;
       if (handleUnauthorized(r)) return;
       if (r.status !== 200 || !r.data || r.data.ok === false) {
@@ -1132,7 +1047,7 @@
       loadAnalytics();
     });
   });
-  if (anRefreshBtn) anRefreshBtn.addEventListener('click', function () { loadAnalytics(); });
+  if (anRefreshBtn) anRefreshBtn.addEventListener('click', function () { loadAnalytics(true); });
 
   statusBtns.forEach(function (btn) {
     btn.addEventListener('click', function () {
