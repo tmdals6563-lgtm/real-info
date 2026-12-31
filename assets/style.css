@@ -2391,7 +2391,8 @@ body { background: var(--bg); color: var(--ink); }
 
 /* PC: 좌 40% 카드 레일 + 우 60% 전체 높이 지도 */
 @media (min-width: 1024px) {
-  .page-list main.wrap { max-width: none; padding: 0; }
+  /* M33: >1680px 에서도 PC 헤더(.wrap 1680)와 목록 레일이 같은 폭·중앙 정렬을 쓴다 */
+  .page-list main.wrap { max-width: 1680px; padding: 0; }
   .page-list .browse {
     display: grid;
     grid-template-columns: minmax(420px, 40%) minmax(0, 1fr);
@@ -2417,6 +2418,7 @@ body { background: var(--bg); color: var(--ink); }
     grid-column: 2;
     grid-row: 1;
     position: relative;
+    top: 0; /* M33 P1-A: .map-panel(top:76px) 상속 제거 — 지도 상단 0·하단 카카오 로고 노출 */
     height: 100%;
     min-height: 0;
     border: 0;

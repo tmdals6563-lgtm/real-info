@@ -7,19 +7,23 @@
 (function () {
   'use strict';
 
-  var dataEl = document.getElementById('home-search-data');
+  /* M33 3단계: api 모드에서는 D1 /api/search 로 검색한다(임베드 목록 없음).
+     static 롤백(assets/data-mode.js 한 줄)이면 data/places.public.json + data/search-index.json 으로 동작한다. */
+  var DATA_HOME_MODE = (window.REAL_INFO_DATA_MODE === 'static') ? 'static' : 'api';
   var input = document.getElementById('home-search-input');
-  if (!dataEl || !input) return;
-
+  if (!input) return;
+  var dataEl = document.getElementById('home-search-data');
+  var homeCfgEl = document.getElementById('home-config');
+  var homeCfg = {};
+  try { homeCfg = JSON.parse((homeCfgEl && homeCfgEl.textContent) || '{}') || {}; } catch (e) { homeCfg = {}; }
+  var API_BASE = String(homeCfg.api_base || '').replace(/\/+$/, '');
   var places = [];
-  try {
-    places = JSON.parse(dataEl.textContent || '[]');
-  } catch (e) {
-    return;
+  if (dataEl) {
+    try { places = JSON.parse(dataEl.textContent || '[]') || []; } catch (e) { return; }
   }
   if (!Array.isArray(places)) return;
 
-  var base = dataEl.getAttribute('data-base') || '';
+  var base = (dataEl && dataEl.getAttribute('data-base')) || homeCfg.base || '/real-info';
   var resultsEl = document.getElementById('home-search-results');
   var emptyEl = document.getElementById('home-search-empty');
   var countEl = document.getElementById('home-search-count');
@@ -102,7 +106,9 @@
   }
 
   function placeHref(p) {
-    return base + (p.url || ('/matjip/place/' + p.id + '/'));
+    var u = p.url || ('/matjip/place/' + p.id + '/');
+    if (String(u).indexOf('http') === 0) return u;
+    return base + u;
   }
 
   function listHref(q) {
@@ -111,7 +117,97 @@
 
   var lastMatches = [];
 
+  /* ---- M33 3단계: API 검색 (D1 /api/search, 180ms 디바운스) ---- */
+  var apiSeq = 0;
+  var apiTimer = null;
+
+  function resetHomeSearchUI() {
+    resultsEl.hidden = true;
+    emptyEl.hidden = true;
+    if (countEl) countEl.hidden = true;
+    if (clearBtn) clearBtn.hidden = true;
+    if (moreEl) { moreEl.hidden = true; moreEl.textContent = ''; }
+    lastMatches = [];
+  }
+
+  function renderApi() {
+    var q = (input.value || '').trim();
+    clearChildren(resultsEl);
+    if (!q) {
+      resetHomeSearchUI();
+      window.__riHomeSearchQuery = '';
+      window.__riHomeSearchCount = -1;
+      if (apiTimer) window.clearTimeout(apiTimer);
+      apiSeq++;
+      return;
+    }
+    if (clearBtn) clearBtn.hidden = false;
+    window.__riHomeSearchQuery = q;
+    window.__riHomeSearchCount = -1;
+    if (apiTimer) window.clearTimeout(apiTimer);
+    apiTimer = window.setTimeout(function () { runApiSearch(q); }, 180);
+  }
+
+  function runApiSearch(q) {
+    var seq = ++apiSeq;
+    fetch(API_BASE + '/api/search?q=' + encodeURIComponent(q) + '&limit=' + MAX_RESULTS, { credentials: 'omit' })
+      .then(function (res) { return res.json(); })
+      .then(function (doc) {
+        if (seq !== apiSeq) return;
+        if ((input.value || '').trim() !== q) return;
+        var items = (doc && doc.items) || [];
+        var total = Number(doc && doc.total != null ? doc.total : items.length);
+        lastMatches = items.map(function (it) {
+          return { id: it.id, name: it.name, category_name: it.category_name, area_short: it.area_short, url: it.url };
+        });
+        window.__riHomeSearchCount = total;
+        clearChildren(resultsEl);
+        if (!total) {
+          resultsEl.hidden = true;
+          emptyEl.hidden = false;
+          if (countEl) { countEl.textContent = ''; countEl.hidden = true; }
+          if (moreEl) { moreEl.hidden = true; moreEl.textContent = ''; }
+          return;
+        }
+        emptyEl.hidden = true;
+        if (countEl) {
+          countEl.textContent = '검색 결과 ' + total + '곳';
+          countEl.hidden = false;
+        }
+        lastMatches.forEach(function (p) {
+          var li = document.createElement('li');
+          var a = document.createElement('a');
+          a.className = 'home-search-item';
+          a.href = placeHref(p);
+          var name = document.createElement('span');
+          name.className = 'home-search-name';
+          name.textContent = p.name || '';
+          var meta = document.createElement('span');
+          meta.className = 'home-search-meta';
+          meta.textContent = (p.category_name || '') + ' · ' + (p.area_short || '');
+          a.appendChild(name);
+          a.appendChild(meta);
+          li.appendChild(a);
+          resultsEl.appendChild(li);
+        });
+        resultsEl.hidden = false;
+        if (moreEl && total > items.length) {
+          moreEl.textContent = '목록에서 ' + total + '곳 보기 →';
+          moreEl.href = listHref(q);
+          moreEl.hidden = false;
+        } else if (moreEl) {
+          moreEl.hidden = true;
+        }
+      })
+      .catch(function () {
+        if (seq !== apiSeq) return;
+        resultsEl.hidden = true;
+        emptyEl.hidden = false;
+      });
+  }
+
   function render() {
+    if (DATA_HOME_MODE === 'api') { renderApi(); return; }
     var q = (input.value || '').trim();
     clearChildren(resultsEl);
     lastMatches = [];
@@ -177,7 +273,8 @@
   function goOnEnter() {
     var q = (input.value || '').trim();
     if (!q) return;
-    if (lastMatches.length === 1) {
+    if (DATA_HOME_MODE === 'api' && window.__riHomeSearchCount === -1) { runApiSearch(q); return; }
+    if (lastMatches.length === 1 && (DATA_HOME_MODE !== 'api' || window.__riHomeSearchCount === 1)) {
       window.location.href = placeHref(lastMatches[0]);
       return;
     }
@@ -185,11 +282,11 @@
   }
 
   input.addEventListener('focus', function () {
-    ensureIndex(refreshAfterIndex);
+    if (DATA_HOME_MODE === 'static') ensureIndex(refreshAfterIndex);
   });
   input.addEventListener('input', function () {
     render();
-    if ((input.value || '').trim()) ensureIndex(refreshAfterIndex);
+    if (DATA_HOME_MODE === 'static' && (input.value || '').trim()) ensureIndex(refreshAfterIndex);
   });
   input.addEventListener('keydown', function (ev) {
     if (ev.key === 'Escape' && input.value) {
@@ -268,5 +365,18 @@
     setRegionOpen(false);
   }
 
-  render();
+  /* static 롤백 + M33 빌드(임베드 목록 없음): 공개 JSON 을 내려받아 옛 검색 엔진을 쓴다 */
+  if (DATA_HOME_MODE === 'static' && !places.length && typeof window.fetch === 'function') {
+    fetch(base + '/data/places.public.json', { credentials: 'omit' })
+      .then(function (r) { return r.json(); })
+      .then(function (doc) {
+        places = ((doc && doc.places) || []).map(function (it) {
+          return { id: it.id, name: it.name, area_name: it.area_name, area_short: it.area_short, city_name: it.city_name, category_name: it.category_name, url: it.url };
+        });
+        render();
+      })
+      .catch(function () { render(); });
+  } else {
+    render();
+  }
 })();

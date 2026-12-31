@@ -276,6 +276,7 @@
     if (id === 'quick-solo') return 'solo';
     if (id === 'quick-parking') return 'parking';
     if (id === 'quick-low-exclude') return 'low_exclude';
+    if (id === 'quick-clean') return 'clean';
     if (id === 'saved-filter') return 'saved';
     return '';
   }
@@ -313,7 +314,7 @@
       if (bm.getAttribute('aria-pressed') !== 'true') send('action', { action_key: 'bookmark' });
       return;
     }
-    var fel = t.closest('.qcard, .dchip, .cchip, .ctychip, .ichip, .vchip, #quick-solo, #quick-parking, #quick-low-exclude, #saved-filter');
+    var fel = t.closest('.qcard, .dchip, .cchip, .ctychip, .ichip, .vchip, #quick-solo, #quick-parking, #quick-low-exclude, #quick-clean, #saved-filter');
     if (!fel) return;
     if (fel.getAttribute('aria-pressed') === 'true') return;
     var key = filterOf(fel);

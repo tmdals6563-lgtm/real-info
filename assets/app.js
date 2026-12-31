@@ -1,21 +1,23 @@
 (function () {
   'use strict';
 
-  var dataEl = document.getElementById('place-data');
-  if (!dataEl) return;
-  var places = [];
-  try {
-    places = JSON.parse(dataEl.textContent || '[]') || [];
-  } catch (e) {
-    return;
-  }
-  var base = dataEl.getAttribute('data-base') || '';
-  var RH = window.RealInfoHours || null;
-
-  /* M29(P1-1): 목록 카드는 정적 HTML 에서 걷어내고 이 데이터로 첫 40장부터 페이징 렌더한다. */
+  /* M33 3단계: 데이터 모드 — api(D1) 기본, static 은 롤백 스위치(assets/data-mode.js 한 줄 수정) */
+  var DATA_MODE = (window.REAL_INFO_DATA_MODE === 'static') ? 'static' : 'api';
   var cfgEl = document.getElementById('list-config');
   var listCfg = {};
   try { if (cfgEl) listCfg = JSON.parse(cfgEl.textContent || '{}') || {}; } catch (e) { listCfg = {}; }
+  var dataEl = document.getElementById('place-data');
+  var places = [];
+  if (dataEl) {
+    try { places = JSON.parse(dataEl.textContent || '[]') || []; } catch (e) { places = []; }
+  }
+  if (DATA_MODE === 'static' && !dataEl && document.getElementById('list-config') === null) return;
+  var base = (dataEl && dataEl.getAttribute('data-base')) || listCfg.base || '/real-info';
+  var API_BASE = String(listCfg.api_base || '').replace(/\/+$/, '');
+  var PAGE_AREA = listCfg.area || null;
+  var PAGE_CAT = listCfg.page_category || null;
+  var CONDITION_FILTERS = listCfg.condition_filters || null;
+  var RH = window.RealInfoHours || null;
   var badgeLabels = listCfg.badge_labels || {};
   var PAGE_SIZE = listCfg.page_size || 40;
   var MORE_STEP = listCfg.more_step || 40;
@@ -26,7 +28,7 @@
   var headerCount = document.getElementById('header-count');
   var emptyState = document.getElementById('empty-state');
   var unconfirmedSection = document.getElementById('unconfirmed-section');
-  var totalAll = places.length;
+  var totalAll = (DATA_MODE === 'api') ? Number(listCfg.total || 0) : places.length;
 
   var cardListEl = document.getElementById('card-list');
   var lowCardListEl = document.getElementById('low-card-list');
@@ -77,6 +79,7 @@
   var quickParkingBtn = document.getElementById('quick-parking');
   var quickSoloBtn = document.getElementById('quick-solo');
   var quickLowBtn = document.getElementById('quick-low-exclude');
+  var quickCleanBtn = document.getElementById('quick-clean');
   var lowCountEl = document.getElementById('low-count');
 
   var mapPanel = document.getElementById('map-panel');
@@ -355,8 +358,17 @@
       var p = filterParams();
       p.forEach(function (value, key) {
         if (key === 'category' && url.searchParams.has('category')) return;
+        if (key === 'f' && CONDITION_FILTERS && CONDITION_FILTERS.length) {
+          /* 조건별 랜딩(/area/<지역>/<조건>/)에서 지역을 옮기면 경로의 조건이 사라지므로 f= 칩으로 옮겨 보존 */
+          var mergedF = String(value || '').split(',').filter(Boolean);
+          CONDITION_FILTERS.forEach(function (cid) { if (mergedF.indexOf(cid) === -1) mergedF.push(cid); });
+          value = mergedF.join(',');
+        }
         url.searchParams.set(key, value);
       });
+      if (CONDITION_FILTERS && CONDITION_FILTERS.length && !url.searchParams.has('f')) {
+        url.searchParams.set('f', CONDITION_FILTERS.join(','));
+      }
       return url.pathname + url.search + url.hash;
     } catch (e) {
       return raw;
@@ -365,6 +377,23 @@
   regionChips.forEach(function (a) {
     a.addEventListener('click', function () {
       a.setAttribute('href', regionChipHref(a));
+    });
+  });
+
+  /* M33 P1-B: 조건 pill(같은 동네 다른 조건·전체)로 옮길 때도 현재 필터(q·분야·업종·방문시각·빠른 조건)를 잃지 않는다.
+     경로의 조건 집합은 pill 이 정하고, 나머지 필터만 쿼리로 실어 보낸다(조건 자체인 f 칩은 pill 이 대신하므로 제외). */
+  var condPills = Array.prototype.slice.call(document.querySelectorAll('.cond-pill'));
+  condPills.forEach(function (a) {
+    a.addEventListener('click', function () {
+      try {
+        var url = new URL(a.getAttribute('href') || '', window.location.href);
+        var p2 = filterParams();
+        p2.forEach(function (value, key) {
+          if (key === 'f') return;
+          if (!url.searchParams.has(key)) url.searchParams.set(key, value);
+        });
+        a.setAttribute('href', url.pathname + url.search + url.hash);
+      } catch (e) { /* noop */ }
     });
   });
 
@@ -380,6 +409,10 @@
     if (quickLowBtn) {
       quickLowBtn.classList.toggle('is-active', excludeLow);
       quickLowBtn.setAttribute('aria-pressed', excludeLow ? 'true' : 'false');
+    }
+    if (quickCleanBtn) {
+      quickCleanBtn.classList.toggle('is-active', cleanOnly);
+      quickCleanBtn.setAttribute('aria-pressed', cleanOnly ? 'true' : 'false');
     }
   }
 
@@ -832,6 +865,7 @@
 
   /* M32: 마커 클릭 시 페이지를 자동 스크롤하지 않는다(지도·화면 고정). 카드가 아직 안 그려졌으면 펼쳐서 강조만 한다. */
   function ensureCardRendered(id) {
+    if (DATA_MODE === 'api') { setActiveCard(id); return; }
     var idxC = currentConfirmed.indexOf(id);
     var idxL = currentLow.indexOf(id);
     if (idxC !== -1) {
@@ -986,11 +1020,11 @@
   function setupMap() {
     var kakao = window.kakao;
     var geoPlaces = places.filter(hasGeo);
-    if (!kakao || !kakao.maps || !mapEl || !geoPlaces.length) {
+    if (!kakao || !kakao.maps || !mapEl || (DATA_MODE !== 'api' && !geoPlaces.length)) {
       useMapFallback();
       return;
     }
-    var first = geoPlaces[0];
+    var first = geoPlaces[0] || { lat: 37.5665, lng: 126.978 };
     var map = new kakao.maps.Map(mapEl, {
       center: new kakao.maps.LatLng(first.lat, first.lng),
       level: 4
@@ -1087,6 +1121,25 @@
       });
     }
 
+    if (DATA_MODE === 'api') {
+      /* API 모드: 핀은 뷰포트(bbox)마다 /api/map-pins 로 받는다.
+         상세에서 돌아온 스냅샷이 있으면 그 중심·레벨을 그대로 되돌리고, 아니면 대기 중인 결과 범위로 맞춘다. */
+      if (pendingSnap && pendingSnap.mapCenter && typeof pendingSnap.mapCenter.lat === 'number' && typeof pendingSnap.mapCenter.lng === 'number') {
+        try {
+          map.setCenter(new mapApi.LatLng(pendingSnap.mapCenter.lat, pendingSnap.mapCenter.lng));
+          if (typeof pendingSnap.mapLevel === 'number') map.setLevel(pendingSnap.mapLevel);
+        } catch (e) { /* noop */ }
+        pendingFitIdle = true;
+        if (fitIdleTimer) window.clearTimeout(fitIdleTimer);
+        fitIdleTimer = window.setTimeout(function () { pendingFitIdle = false; }, 800);
+        appliedBounds = readMapBounds();
+        hideAreaPill();
+        if (pendingSnap.selectedId) setSelectedMarkerId(pendingSnap.selectedId);
+        return;
+      }
+      if (pendingApiBounds) applyApiBounds(pendingApiBounds);
+      return;
+    }
     if (lastVisible) syncMap(lastVisible);
     if (pendingSnap && pendingSnap.selectedId && markers[pendingSnap.selectedId]) {
       setSelectedMarkerId(pendingSnap.selectedId);
@@ -1684,6 +1737,7 @@
   }
 
   function onMapIdle() {
+    if (DATA_MODE === 'api') { apiOnMapIdle(); return; }
     if (!mapApi || !mapApi.map) return;
     var cur = readMapBounds();
     if (!cur) return;
@@ -1707,6 +1761,15 @@
     if (!mapApi || !mapApi.map) return;
     var cur = readMapBounds();
     if (!cur) return;
+    if (DATA_MODE === 'api') {
+      var shown = areaCountEl ? areaCountEl.textContent : '0';
+      picked = { mode: 'bounds', bbox: [cur.swLat, cur.swLng, cur.neLat, cur.neLng], label: '이 지역 ' + shown + '곳만 보기' };
+      appliedBounds = cur;
+      pendingFitIdle = false;
+      hideAreaPill();
+      apply({ fit: false });
+      return;
+    }
     var src = baseVisible || lastVisible || {};
     var ids = [];
     places.forEach(function (p) {
@@ -1767,7 +1830,7 @@
         scrollY: Math.round(window.scrollY || window.pageYOffset || 0),
         railScrollTop: railEl ? Math.round(railEl.scrollTop || 0) : null,
         selectedId: (mapApi && mapApi.currentId) || (picked && picked.mode === 'single' ? picked.id : null),
-        picked: picked ? { mode: picked.mode, id: picked.id || null, ids: (picked.ids || []).slice(0, 300), label: picked.label || '' } : null,
+        picked: picked ? { mode: picked.mode, id: picked.id || null, ids: (picked.ids || []).slice(0, 300), bbox: picked.bbox || null, label: picked.label || '' } : null,
         mapCenter: null,
         mapLevel: null,
         mapFilterIds: null,
@@ -1837,6 +1900,11 @@
   /* ---------------- 필터 · 검색 · 방문 시각 ---------------- */
 
   function apply(opts) {
+    if (DATA_MODE === 'api') { apiApply(opts); return; }
+    applyStatic(opts);
+  }
+
+  function applyStatic(opts) {
     var fit = !(opts && opts.fit === false);
     var keepPick = !!(opts && opts.keepPick);
     var keepPage = !!(opts && opts.keepPage);
@@ -2135,6 +2203,15 @@
       writeToUrl();
     });
   }
+  if (quickCleanBtn) {
+    quickCleanBtn.addEventListener('click', function () {
+      cleanOnly = !cleanOnly;
+      /* M33: ?clean=1 활성 칩 — 누르면 해제(URL 의 clean=1 도 지운다) */
+      apply();
+      writeToUrl();
+      trackUi('filter');
+    });
+  }
 
   if (savedFilterBtn) {
     savedFilterBtn.addEventListener('click', function () {
@@ -2158,12 +2235,14 @@
 
   if (listMoreBtn) {
     listMoreBtn.addEventListener('click', function () {
+      if (DATA_MODE === 'api') { apiFetchMore(); return; }
       confirmedShown += MORE_STEP;
       renderLists();
     });
   }
   if (lowMoreBtn) {
     lowMoreBtn.addEventListener('click', function () {
+      if (DATA_MODE === 'api') { apiFetchMore(); return; }
       lowShown += MORE_STEP;
       renderLists();
     });
@@ -2431,6 +2510,502 @@
     });
   }
 
+  /* ================= M33 3단계: D1 API 모드 엔진 =================
+     목록·칩 건수·지도 핀·검색을 D1 API 로 받는다.
+       · GET /api/places (또는 /api/search) — 필터·정렬·offset 페이징(40)
+       · GET /api/facets — 칩·분류·도시·업종 건수(정적 칩 숫자와 같은 규칙)
+       · GET /api/map-pins?bbox=… — 화면 영역 핀(이동·확대 시 갱신), bounds_only=1 — 결과 전체 범위
+     방문 시각(영업 중) 필터는 후보를 100개씩 모아 클라이언트에서 영업 상태를 계산한다(최대 10쪽). */
+
+  var apiState = { seq: 0, total: 0, lowTotal: null, items: [], confirmIds: [], lowIds: [], loading: false, facets: null, hasMore: false };
+  var pendingApiBounds = null;
+  var pinsSeq = 0;
+
+  function apiPlace(it) {
+    var conf = it.confidence || {};
+    var url = it.url || ('/matjip/place/' + it.id + '/');
+    if (url.indexOf('http') === 0) {
+      var k = url.indexOf('/real-info/');
+      if (k !== -1) url = url.slice(k + '/real-info'.length);
+    }
+    var p = {
+      id: it.id, city: it.city, name: it.name,
+      confidence: conf.key || (typeof it.confidence === 'string' ? it.confidence : 'low'),
+      reason: conf.reason || '',
+      category: it.category, category_name: it.category_name,
+      subcategory: it.subcategory || it.category_name || '',
+      industry: it.industry, filters: it.filters || [],
+      parking_summary: it.parking_summary, latest_post_date: it.latest_post_date,
+      latest_post_label: it.latest_post_label, clean: !!it.clean, badges: it.badges || [],
+      lat: it.lat, lng: it.lng, url: url, area_short: it.area_short,
+      area_id: it.area_id, area_name: it.area_name,
+      youtube: it.youtube || null, gov_spend: it.gov_spend || null, hours: it.hours || null
+    };
+    placeById[p.id] = p;
+    return p;
+  }
+
+  function apiFetchJson(url) {
+    return fetch(url, { credentials: 'omit', headers: { Accept: 'application/json' } }).then(function (res) {
+      if (!res.ok) throw new Error('http_' + res.status);
+      return res.json();
+    });
+  }
+
+  function chipParamGroups() {
+    var order = [];
+    var map = {};
+    selected.forEach(function (id) {
+      var g = chipGroup[id] || 'etc';
+      if (!map[g]) { map[g] = []; order.push(g); }
+      map[g].push(id);
+    });
+    return order.map(function (g) { return { group: g, ids: map[g] }; });
+  }
+
+  function apiQueryParams() {
+    var p = new URLSearchParams();
+    if (PAGE_AREA) p.set('area', PAGE_AREA);
+    if (PAGE_CAT) p.set('cat', PAGE_CAT);
+    else if (category !== 'all') p.set('cat', category);
+    if (city !== 'all' && cityIds.length) p.set('city', city);
+    if (industry !== 'all') p.set('industry', industry);
+    if (quickParking) p.set('parking_ok', '1');
+    if (quickSolo) p.set('solo', '1');
+    if (cleanOnly) p.set('clean', '1');
+    if (excludeLow) p.set('nolow', '1');
+    var groups = chipParamGroups();
+    groups.forEach(function (g) { p.set('chip_' + g.group, g.ids.join('|')); });
+    if (CONDITION_FILTERS && CONDITION_FILTERS.length) p.set('chip_cond', CONDITION_FILTERS.join('|'));
+    var idsFilter = null;
+    if (picked && (picked.mode === 'single' || picked.mode === 'cluster') && picked.ids && picked.ids.length) {
+      idsFilter = picked.ids.slice(0, 100);
+    } else if (picked && picked.mode === 'bounds' && picked.bbox) {
+      p.set('bbox', picked.bbox.join(','));
+    }
+    if (bookmarkOnly) {
+      var bIds = Object.keys(bookmarkMap);
+      if (idsFilter) {
+        idsFilter = idsFilter.filter(function (id) { return !!bookmarkMap[id]; });
+      } else {
+        idsFilter = bIds.slice(0, 100);
+      }
+      if (!idsFilter.length) idsFilter = ['no-such-place-000'];
+    }
+    if (idsFilter) p.set('ids', idsFilter.join(','));
+    var q = query.trim();
+    if (q) p.set('q', q);
+    if (nearActive && userPos) {
+      p.set('sort', 'distance');
+      p.set('lat', String(userPos.lat));
+      p.set('lng', String(userPos.lng));
+    }
+    return p;
+  }
+
+  function apiFetchPage(params, offset, limit) {
+    var q = query.trim();
+    var p = new URLSearchParams(params.toString());
+    p.set('offset', String(offset));
+    p.set('limit', String(limit));
+    return apiFetchJson(API_BASE + (q ? '/api/search?' : '/api/places?') + p.toString());
+  }
+
+  function apiAnyPredicate() {
+    return selected.length > 0 || !!query.trim() || visitMode !== 'all' || industry !== 'all' || bookmarkOnly ||
+      category !== 'all' || city !== 'all' || quickParking || quickSolo || excludeLow || cleanOnly;
+  }
+
+  function apiConfirmTotal() {
+    if (apiState.lowTotal != null) return Math.max(0, apiState.total - apiState.lowTotal);
+    return Math.max(apiState.confirmIds.length, apiState.total - apiState.lowIds.length);
+  }
+
+  function apiLowTotal() {
+    return apiState.lowTotal != null ? apiState.lowTotal : apiState.lowIds.length;
+  }
+
+  function renderApiLists() {
+    openGovTip = null;
+    renderInto(cardListEl, apiState.confirmIds, apiState.confirmIds.length, false);
+    renderInto(lowCardListEl, apiState.lowIds, apiState.lowIds.length, true);
+    updateMoreButton(listMoreWrap, listMoreBtn, apiConfirmTotal(), apiState.confirmIds.length, '');
+    updateMoreButton(lowMoreWrap, lowMoreBtn, apiLowTotal(), apiState.lowIds.length, '');
+  }
+
+  function apiApplyFacets(f) {
+    var chips = f.chips || {};
+    chipButtons.forEach(function (btn) {
+      var id = btn.getAttribute('data-chip');
+      var isSel = selected.indexOf(id) !== -1;
+      var count = Number(chips[id] || 0);
+      var countEl = btn.querySelector('.chip-count');
+      if (!isSel && countEl) countEl.textContent = String(count);
+      btn.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+      btn.disabled = !isSel && count === 0;
+    });
+    var ind = f.industry || {};
+    industryButtons.forEach(function (btn) {
+      var id = btn.getAttribute('data-industry');
+      var isSel = id === industry;
+      var count = Number(ind[id] || 0);
+      var countEl = btn.querySelector('.chip-count');
+      if (countEl) countEl.textContent = String(count);
+      btn.classList.toggle('is-active', isSel);
+      btn.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+      btn.disabled = !isSel && count === 0;
+      if (id !== 'all') btn.hidden = !isSel && count === 0;
+    });
+    var cat = f.category || {};
+    categoryButtons.forEach(function (btn) {
+      var id = btn.getAttribute('data-category');
+      var isSel = id === category;
+      var count = Number(cat[id] || 0);
+      var countEl = btn.querySelector('.chip-count');
+      if (countEl) countEl.textContent = String(count);
+      btn.classList.toggle('is-active', isSel);
+      btn.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+      btn.disabled = !isSel && count === 0;
+    });
+    var ct = f.city || {};
+    cityButtons.forEach(function (btn) {
+      var id = btn.getAttribute('data-city');
+      var isSel = id === city;
+      var count = Number(ct[id] || 0);
+      var countEl = btn.querySelector('.chip-count');
+      if (countEl) countEl.textContent = String(count);
+      btn.classList.toggle('is-active', isSel);
+      btn.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+      btn.disabled = !isSel && count === 0;
+    });
+    if (detailCountEl) {
+      detailCountEl.textContent = String(selected.length);
+      detailCountEl.hidden = selected.length === 0;
+    }
+    if (lowCountEl) lowCountEl.textContent = String(Number(f.low || 0));
+    if (unconfirmedSection) {
+      unconfirmedSection.hidden = excludeLow ? true : (apiAnyPredicate() ? Number(f.low || 0) === 0 : false);
+    }
+  }
+
+  function apiApplyListResult(res, visitActive) {
+    var items = res.items || [];
+    apiState.items = items;
+    apiState.total = Number(res.total != null ? res.total : items.length);
+    apiState.hasMore = !!res.hasMore;
+    var f = apiState.facets;
+    apiState.lowTotal = (!visitActive && f && Number(f.total) === apiState.total) ? Number(f.low || 0) : null;
+    apiState.confirmIds = [];
+    apiState.lowIds = [];
+    items.forEach(function (item) {
+      if (item.confidence === 'low') apiState.lowIds.push(item.id);
+      else apiState.confirmIds.push(item.id);
+    });
+    renderApiLists();
+    if (bookmarkApi && typeof bookmarkApi.sync === 'function') {
+      try { bookmarkApi.sync(); } catch (e) { /* noop */ }
+    }
+    var total = apiState.total;
+    var anyPred = apiAnyPredicate();
+    var viewFiltered = anyPred || !!picked;
+    if (query.trim()) {
+      window.__riSearchQuery = query;
+      window.__riSearchCount = total;
+    }
+    if (resultCount) {
+      if (picked && !anyPred) {
+        if (picked.mode === 'single') resultCount.textContent = '지도에서 고른 곳 ' + total + '곳';
+        else if (picked.mode === 'cluster') resultCount.textContent = '겹친 위치 ' + total + '곳';
+        else resultCount.textContent = '이 지역 ' + total + '곳';
+      } else if (!anyPred) {
+        resultCount.textContent = '전체 ' + total + '곳';
+      } else if (visitActive) {
+        resultCount.textContent = currentContext().label + ' 영업 중 ' + total + '곳';
+      } else {
+        resultCount.textContent = '조건에 맞는 곳 ' + total + '곳';
+      }
+    }
+    if (headerCount) headerCount.textContent = (viewFiltered ? total : totalAll) + '곳';
+    if (emptyState) {
+      var emptyMsg = '검색 조건에 맞는 곳이 없어요 — 검색어를 줄이거나 필터를 초기화해 보세요.';
+      if (bookmarkOnly && bookmarkCount() === 0) emptyMsg = '아직 찜한 곳이 없어요 — 카드의 하트를 눌러 저장해 보세요.';
+      emptyState.textContent = emptyMsg;
+      emptyState.hidden = !(viewFiltered && total === 0);
+    }
+    if (resetBtn) resetBtn.hidden = !anyPred;
+  }
+
+  /* 방문 시각(영업 중) 필터: 후보를 100개씩 최대 10쪽 모아 클라이언트에서 영업 상태를 계산한다 */
+  function apiCollectVisit(params, seq) {
+    var pageSize = 100;
+    var maxPages = 10;
+    function step(offset, page, acc, lastDoc) {
+      return apiFetchPage(params, offset, pageSize).then(function (doc) {
+        if (seq !== apiState.seq) return null;
+        var raw = doc.items || [];
+        raw.forEach(function (it) {
+          var p = apiPlace(it);
+          if (RH && RH.isOpenState(statusFor(p).st)) acc.push(p);
+        });
+        var next = offset + raw.length;
+        if (doc.has_more && raw.length && page + 1 < maxPages) return step(next, page + 1, acc, doc);
+        return { items: acc, total: acc.length, hasMore: false };
+      });
+    }
+    return step(0, 0, [], null);
+  }
+
+  function apiFetchMore() {
+    if (apiState.loading || !apiState.hasMore) return;
+    if (visitMode !== 'all') return;
+    apiState.loading = true;
+    var seq = apiState.seq;
+    var params = apiQueryParams();
+    var offset = apiState.items.length;
+    apiFetchPage(params, offset, PAGE_SIZE).then(function (doc) {
+      apiState.loading = false;
+      if (seq !== apiState.seq) return;
+      var more = (doc.items || []).map(apiPlace);
+      more.forEach(function (p) {
+        apiState.items.push(p);
+        if (p.confidence === 'low') apiState.lowIds.push(p.id);
+        else apiState.confirmIds.push(p.id);
+      });
+      apiState.hasMore = !!doc.has_more;
+      if (doc.total != null) apiState.total = Number(doc.total);
+      renderApiLists();
+      if (bookmarkApi && typeof bookmarkApi.sync === 'function') {
+        try { bookmarkApi.sync(); } catch (e) { /* noop */ }
+      }
+    }, function () { apiState.loading = false; });
+  }
+
+  function apiApply(opts) {
+    var fit = !(opts && opts.fit === false);
+    var keepPick = !!(opts && opts.keepPick);
+    if (!hasFetch) { if (resultCount) resultCount.textContent = '이 브라우저에서는 목록을 불러올 수 없어요.'; return; }
+    if (fit && !keepPick) {
+      picked = null;
+      hideAreaPill();
+    }
+    var seq = ++apiState.seq;
+    statusCache = {};
+    var visitActive = visitMode !== 'all';
+    var params = apiQueryParams();
+    var listPromise = visitActive ? apiCollectVisit(params, seq) : apiFetchPage(params, 0, PAGE_SIZE);
+    var facetsPromise = apiFetchJson(API_BASE + '/api/facets?' + params.toString()).catch(function () { return null; });
+    var boundsPromise = null;
+    if (fit) boundsPromise = apiFetchJson(API_BASE + '/api/map-pins?' + params.toString() + '&bounds_only=1').catch(function () { return null; });
+
+    listPromise.then(function (res) {
+      if (seq !== apiState.seq || !res) return;
+      apiApplyListResult(res, visitActive);
+      if (fit && boundsPromise) {
+        boundsPromise.then(function (b) {
+          if (seq !== apiState.seq) return;
+          if (!b || !b.count || !b.bounds) { pendingApiBounds = null; hideAreaPill(); return; }
+          pendingApiBounds = { bounds: b.bounds, count: b.count };
+          if (mapApi && mapApi.map) applyApiBounds(pendingApiBounds);
+        });
+      }
+    }).catch(function () {
+      if (seq !== apiState.seq) return;
+      if (resultCount) resultCount.textContent = '목록을 불러오지 못했어요. 잠시 후 다시 시도해 주세요.';
+    });
+
+    facetsPromise.then(function (f) {
+      if (seq !== apiState.seq || !f) return;
+      apiState.facets = f;
+      apiApplyFacets(f);
+      /* facets.total 이 목록 total 과 같으면 정보 부족 건수를 정확히 안다 */
+      if (!visitActive && Number(f.total) === apiState.total) {
+        apiState.lowTotal = Number(f.low || 0);
+        renderApiLists();
+      }
+    });
+
+    syncQuickButtons();
+    setPickBar();
+    syncFilterToggleLabel();
+    syncRegionChips();
+    updateChipScrollers();
+  }
+
+  function applyApiBounds(b) {
+    if (!mapApi || !mapApi.map || !b || !b.bounds) return;
+    try {
+      if (b.count === 1) {
+        mapApi.map.setCenter(new mapApi.LatLng(b.bounds[0], b.bounds[1]));
+        mapApi.map.setLevel(4);
+      } else if (b.count > 1) {
+        var lb = new mapApi.LatLngBounds();
+        lb.extend(new mapApi.LatLng(b.bounds[0], b.bounds[1]));
+        lb.extend(new mapApi.LatLng(b.bounds[2], b.bounds[3]));
+        mapApi.map.setBounds(lb, 40, 40, 40, 40);
+      } else {
+        hideAreaPill();
+        return;
+      }
+    } catch (e) { return; }
+    pendingFitIdle = true;
+    if (fitIdleTimer) window.clearTimeout(fitIdleTimer);
+    fitIdleTimer = window.setTimeout(function () { pendingFitIdle = false; }, 800);
+    appliedBounds = readMapBounds();
+    hideAreaPill();
+  }
+
+  function apiOnMapIdle() {
+    if (!mapApi || !mapApi.map) return;
+    var cur = readMapBounds();
+    if (!cur) return;
+    if (pendingFitIdle || !appliedBounds) {
+      appliedBounds = cur;
+      pendingFitIdle = false;
+      if (fitIdleTimer) window.clearTimeout(fitIdleTimer);
+      hideAreaPill();
+      apiLoadPins(cur, false);
+      return;
+    }
+    if (!boundsShifted(appliedBounds, cur)) {
+      hideAreaPill();
+      return;
+    }
+    apiLoadPins(cur, true);
+  }
+
+  function apiLoadPins(bounds, showPill) {
+    if (!mapApi || !mapApi.map || !bounds) return;
+    var seq = ++pinsSeq;
+    var params = apiQueryParams();
+    params.delete('bbox');
+    if (picked && picked.mode === 'bounds' && picked.bbox) params.delete('bbox');
+    params.set('bbox', [bounds.swLat, bounds.swLng, bounds.neLat, bounds.neLng].join(','));
+    apiFetchJson(API_BASE + '/api/map-pins?' + params.toString()).then(function (doc) {
+      if (seq !== pinsSeq) return;
+      var pins = (doc && doc.pins) || [];
+      apiSyncMarkers(pins);
+      if (showPill) {
+        if (areaCountEl) areaCountEl.textContent = String(pins.length);
+        if (areaPill) areaPill.hidden = false;
+      }
+    }).catch(function () { /* noop */ });
+  }
+
+  function apiCreateMarker(pin) {
+    var kakao = window.kakao;
+    var id = pin[0], lat = pin[1], lng = pin[2], cat = pin[3], name = pin[4], areaId = pin[5], flags = pin[6];
+    var kind = (flags & 32) ? 'low' : (cat === 'c' ? 'cafe' : 'restaurant');
+    var place = {
+      id: id, name: name, lat: lat, lng: lng, category: cat === 'c' ? 'cafe' : 'restaurant',
+      category_name: '', subcategory: '', area_short: '', area_id: areaId,
+      confidence: (flags & 32) ? 'low' : 'confirmed', filters: [], badges: [], url: '/matjip/place/' + id + '/'
+    };
+    var opts = { position: new kakao.maps.LatLng(lat, lng), title: name };
+    if (mapApi.markerImages && mapApi.markerImages[kind]) opts.image = mapApi.markerImages[kind].normal;
+    var marker = new kakao.maps.Marker(opts);
+    marker.__realinfoId = id;
+    kakao.maps.event.addListener(marker, 'click', function () { apiMarkerClick(id, place); });
+    return { marker: marker, place: place, kind: kind, selected: false };
+  }
+
+  function apiMarkerClick(id, lightPlace) {
+    markerClickAt = Date.now();
+    trackUi('marker_click');
+    selectPicked({ mode: 'single', id: id, ids: [id], label: '지도에서 고른 곳 · ' + lightPlace.name });
+    showOverlay(lightPlace);
+    mapApi.currentId = id;
+    setSelectedMarkerId(id);
+    apiFetchJson(API_BASE + '/api/places?ids=' + encodeURIComponent(id) + '&limit=1').then(function (doc) {
+      var it = doc && doc.items && doc.items[0];
+      if (!it) return;
+      var full = apiPlace(it);
+      if (mapApi && mapApi.markers[id]) mapApi.markers[id].place = full;
+      if (!mapApi || mapApi.currentId !== id) return;
+      showOverlay(full);
+      ensureCardRendered(id);
+    }).catch(function () { ensureCardRendered(id); });
+  }
+
+  function apiSyncMarkers(pins) {
+    if (!mapApi || !mapApi.map) return;
+    var wanted = {};
+    pins.forEach(function (pin) { wanted[pin[0]] = pin; });
+    Object.keys(mapApi.markers).forEach(function (id) {
+      if (wanted[id]) return;
+      var rec = mapApi.markers[id];
+      try { rec.marker.setMap(null); } catch (e) { /* noop */ }
+      if (mapApi.clusterer) { try { mapApi.clusterer.removeMarkers([rec.marker]); } catch (e) { /* noop */ } }
+      delete mapApi.markers[id];
+      if (mapApi.currentId === id) {
+        try { if (mapApi.overlay) mapApi.overlay.setMap(null); } catch (e2) { /* noop */ }
+        mapApi.currentId = null;
+      }
+    });
+    var added = [];
+    pins.forEach(function (pin) {
+      if (mapApi.markers[pin[0]]) return;
+      var rec = apiCreateMarker(pin);
+      mapApi.markers[pin[0]] = rec;
+      added.push(rec.marker);
+    });
+    if (mapApi.clusterer) {
+      if (added.length) { try { mapApi.clusterer.addMarkers(added); } catch (e) { /* noop */ } }
+    } else {
+      added.forEach(function (m) { try { m.setMap(mapApi.map); } catch (e) { /* noop */ } });
+    }
+  }
+
+  function apiBoot() {
+    var hasSnapMap = !!(pendingSnap && pendingSnap.mapCenter && typeof pendingSnap.mapCenter.lat === 'number');
+    initMap();
+    apiApply({ fit: !hasSnapMap, keepPick: !!(pendingSnap && pendingSnap.picked), keepPage: true });
+    if (pendingSnap) {
+      if (pendingSnap.selectedId) setActiveCard(pendingSnap.selectedId);
+      restoreScrollSoon(pendingSnap.scrollY, pendingSnap.railScrollTop);
+    }
+    updateChipScrollers();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(updateChipScrollers);
+    if (wantNearFromUrl && !nearActive && navigator.geolocation) {
+      wantNearFromUrl = false;
+      requestNearPosition(true);
+    }
+  }
+
+  /* static 롤백(인라인 목록 데이터가 없는 M33 빌드): 공개 JSON 을 내려받아 옛 엔진으로 동작 */
+  function loadStaticCompat() {
+    return fetch(base + '/data/places.public.json', { credentials: 'omit' }).then(function (r) { return r.json(); }).then(function (doc) {
+      var list = (doc && doc.places) || [];
+      var thresholds = (doc && doc.gov_spend_badge_thresholds) || {};
+      places = list.map(function (it) {
+        var conf = it.confidence || {};
+        var url = it.url || ('/matjip/place/' + it.id + '/');
+        if (url.indexOf('http') === 0) {
+          var k = url.indexOf('/real-info/');
+          if (k !== -1) url = url.slice(k + '/real-info'.length);
+        }
+        var fl = it.filters || [];
+        var yt = it.youtube ? { video_count: it.youtube.video_count || 0, unique_channels: it.youtube.unique_channels || 0, sponsored_hint_count: it.youtube.sponsored_hint_count || 0 } : null;
+        var th = Number(thresholds[it.area_id] || 2);
+        var gs = it.gov_spend ? { count: it.gov_spend.count || 0, threshold: th, badge: (it.gov_spend.count || 0) >= th } : null;
+        var restroom = String(((it.facts || {}).restroom || {}).value || '');
+        var clean = restroom.indexOf('깔끔') !== -1 || restroom.indexOf('쾌적') !== -1;
+        var badges = fl.indexOf('solo_ok') !== -1 ? ['solo'] : [];
+        return {
+          id: it.id, city: it.city, name: it.name, confidence: conf.key || 'low', reason: conf.reason || '',
+          category: it.category, category_name: it.category_name, subcategory: it.subcategory || it.category_name,
+          industry: it.industry, filters: fl, parking_summary: it.parking_summary,
+          latest_post_date: it.latest_post_date, latest_post_label: it.latest_post_label,
+          clean: clean, badges: badges, lat: it.lat, lng: it.lng, url: url, area_short: it.area_short,
+          youtube: yt, gov_spend: gs, hours: null
+        };
+      });
+      placeById = {};
+      defaultOrder = {};
+      places.forEach(function (pp, idx) { placeById[pp.id] = pp; defaultOrder[pp.id] = idx; });
+      totalAll = places.length;
+    });
+  }
+
   /* ---------------- 부트스트랩 ---------------- */
 
   function bootFinish() {
@@ -2462,11 +3037,12 @@
   refreshBookmarks();
   readFromUrl();
   pendingSnap = readListSnapshot();
-  if (pendingSnap && pendingSnap.picked && pendingSnap.picked.mode && pendingSnap.picked.ids) {
+  if (pendingSnap && pendingSnap.picked && pendingSnap.picked.mode && (pendingSnap.picked.ids || pendingSnap.picked.bbox)) {
     picked = {
       mode: pendingSnap.picked.mode,
       id: pendingSnap.picked.id || null,
-      ids: pendingSnap.picked.ids,
+      ids: pendingSnap.picked.ids || [],
+      bbox: pendingSnap.picked.bbox || null,
       label: pendingSnap.picked.label || ''
     };
   }
@@ -2478,10 +3054,18 @@
   syncSheetSteps();
 
   var needSearchNow = !!(query && query.trim());
-  if (!hasFetch) {
+  if (DATA_MODE === 'api') {
+    apiBoot();
+  } else if (!hasFetch) {
     hoursReady = true;
     searchIndexReady = true;
     bootFinish();
+  } else if (!places.length) {
+    loadStaticCompat().then(function () {
+      var chain0 = loadHours();
+      if (needSearchNow) chain0 = chain0.then(function () { return ensureSearchIndex(); });
+      return chain0;
+    }).then(bootFinish, bootFinish);
   } else {
     var bootChain = loadHours();
     if (needSearchNow) bootChain = bootChain.then(function () { return ensureSearchIndex(); });

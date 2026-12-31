@@ -15,6 +15,10 @@
 
   var API_BASE = String(config.api_base).replace(/\/+$/, '');
   var NEW_PLACE_SLUG = String(config.new_place_slug || 'new-place-request');
+  /* M33 3단계: api 모드에서는 장소 검색을 D1 /api/search 로 한다(옵션 목록 임베드 없음) */
+  var REPORT_DATA_MODE = (window.REAL_INFO_DATA_MODE === 'static') ? 'static' : 'api';
+  var REPORT_BASE = String(config.base || '/real-info');
+  var reportClearBtnEarly = document.getElementById('report-place-search-clear');
   var TOKEN_KEY = 'real_info_device_token_v1';
   var PLACE_ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
   var NICKNAME_RE = /^[가-힣A-Za-z0-9_.\-]{2,16}$/;
@@ -507,12 +511,118 @@
     return false;
   }
 
+  /* ---------------- M33 3단계: D1 /api/search 기반 장소 검색 ---------------- */
+  var apiSearchSeq = 0;
+  var apiSearchTimer = null;
+  var apiSearchItems = [];
+
+  function apiClearDynamicGroups() {
+    if (!placeSelect) return;
+    var groups = placeSelect.querySelectorAll ? toArray(placeSelect.querySelectorAll('optgroup[data-api-group]')) : [];
+    for (var i = 0; i < groups.length; i++) {
+      if (groups[i].parentNode) groups[i].parentNode.removeChild(groups[i]);
+    }
+    apiSearchItems = [];
+  }
+
+  function apiRenderOptions(items, total, q) {
+    if (!placeSelect) return;
+    var keepVal = String(placeSelect.value || '');
+    var keepOpt = null;
+    if (keepVal && keepVal !== NEW_PLACE_SLUG) {
+      keepOpt = optionFor(keepVal);
+      if (keepOpt && keepOpt.parentNode && keepOpt.parentNode.removeChild) {
+        /* 선택 중인 옵션은 잠시 떼어 두었다가 맨 위에 다시 붙인다 */
+        keepOpt = keepOpt.cloneNode(true);
+      }
+    }
+    apiClearDynamicGroups();
+    apiSearchItems = items || [];
+    if (!q) {
+      if (placeSearchCount) { placeSearchCount.textContent = ''; placeSearchCount.hidden = true; }
+      return;
+    }
+    if (!apiSearchItems.length) {
+      if (placeSearchCount) {
+        placeSearchCount.textContent = '검색 결과가 없어요 — 다른 가게 이름·동네로 찾아보세요.';
+        placeSearchCount.hidden = false;
+      }
+      return;
+    }
+    var grp = document.createElement('optgroup');
+    grp.setAttribute('label', '검색 결과 ' + total + '곳' + (total > apiSearchItems.length ? ' (상위 ' + apiSearchItems.length + '곳)' : ''));
+    grp.setAttribute('data-api-group', '1');
+    var hasKeep = false;
+    apiSearchItems.forEach(function (it) {
+      var opt = document.createElement('option');
+      opt.value = it.id;
+      var label = String(it.name || '') + (it.area_short ? ' · ' + it.area_short : '');
+      opt.textContent = label;
+      placeNames[it.id] = label;
+      if (it.id === keepVal) hasKeep = true;
+      grp.appendChild(opt);
+    });
+    if (keepOpt && !hasKeep) {
+      var kopt = document.createElement('option');
+      kopt.value = keepVal;
+      kopt.textContent = keepOpt.textContent || keepVal;
+      grp.appendChild(kopt);
+    }
+    placeSelect.appendChild(grp);
+    if (keepVal) placeSelect.value = keepVal;
+    if (placeSearchCount) {
+      placeSearchCount.textContent = '검색된 장소 ' + total + '곳';
+      placeSearchCount.hidden = false;
+    }
+  }
+
+  function runApiPlaceSearch(q) {
+    var seq = ++apiSearchSeq;
+    fetch(API_BASE + '/api/search?q=' + encodeURIComponent(q) + '&limit=20', { credentials: 'omit' })
+      .then(function (res) { return res.json(); })
+      .then(function (doc) {
+        if (seq !== apiSearchSeq) return;
+        if (String(placeSearchInput.value || '').trim() !== q) return;
+        var items = (doc && doc.items) || [];
+        var total = Number(doc && doc.total != null ? doc.total : items.length);
+        apiRenderOptions(items, total, q);
+      })
+      .catch(function () {
+        if (seq !== apiSearchSeq) return;
+        if (placeSearchCount) {
+          placeSearchCount.textContent = '장소를 검색하지 못했어요. 잠시 후 다시 시도해 주세요.';
+          placeSearchCount.hidden = false;
+        }
+      });
+  }
+
+  function onPlaceSearchInput() {
+    if (!placeSearchInput) return;
+    var q = String(placeSearchInput.value || '').trim();
+    if (placeSearchClear) placeSearchClear.hidden = !placeSearchInput.value;
+    if (REPORT_DATA_MODE !== 'api') { filterPlaceOptions(); return; }
+    if (apiSearchTimer) window.clearTimeout(apiSearchTimer);
+    if (!q) { apiSearchSeq++; apiRenderOptions([], 0, ''); return; }
+    apiSearchTimer = window.setTimeout(function () { runApiPlaceSearch(q); }, 180);
+  }
+
+  function onPlaceSearchClear() {
+    if (!placeSearchInput) return;
+    placeSearchInput.value = '';
+    placeSearchInput.focus();
+    if (placeSearchClear) placeSearchClear.hidden = true;
+    if (REPORT_DATA_MODE !== 'api') { filterPlaceOptions(); return; }
+    if (apiSearchTimer) window.clearTimeout(apiSearchTimer);
+    apiSearchSeq++;
+    apiRenderOptions([], 0, '');
+  }
+
   if (placeSearchInput) {
-    placeSearchInput.addEventListener('input', filterPlaceOptions);
+    placeSearchInput.addEventListener('input', onPlaceSearchInput);
     placeSearchInput.addEventListener('keydown', function (ev) {
       if (ev.key === 'Escape' && placeSearchInput.value) {
         placeSearchInput.value = '';
-        filterPlaceOptions();
+        onPlaceSearchClear();
       } else if (ev.key === 'Enter') {
         ev.preventDefault();
         pickFirstVisiblePlace();
@@ -520,14 +630,44 @@
     });
   }
   if (placeSearchClear) {
-    placeSearchClear.addEventListener('click', function () {
-      if (!placeSearchInput) return;
-      placeSearchInput.value = '';
-      placeSearchInput.focus();
-      filterPlaceOptions();
-    });
+    placeSearchClear.addEventListener('click', onPlaceSearchClear);
+  }
+
+  /* static 롤백 + M33 빌드(옵션 목록 없음): 공개 JSON 으로 옵션을 채운 뒤 옛 필터를 쓴다 */
+  function loadStaticReportOptions() {
+    if (REPORT_DATA_MODE !== 'static' || !placeSelect) return;
+    if (selectOptions().length > 2) return;
+    fetch(REPORT_BASE + '/data/places.public.json', { credentials: 'omit' })
+      .then(function (r) { return r.json(); })
+      .then(function (doc) {
+        var groups = {};
+        ((doc && doc.places) || []).forEach(function (it) {
+          var key = it.area_name || '기타';
+          if (!groups[key]) groups[key] = [];
+          groups[key].push(it);
+        });
+        Object.keys(groups).forEach(function (key) {
+          var grp = document.createElement('optgroup');
+          grp.setAttribute('label', key);
+          groups[key].forEach(function (it) {
+            var opt = document.createElement('option');
+            opt.value = it.id;
+            opt.textContent = String(it.name || '') + (it.area_short ? ' · ' + it.area_short : '');
+            placeNames[it.id] = it.name || '';
+            grp.appendChild(opt);
+          });
+          placeSelect.appendChild(grp);
+        });
+        filterPlaceOptions();
+      })
+      .catch(function () { /* noop */ });
   }
 
   applyPrefill();
-  filterPlaceOptions();
+  if (REPORT_DATA_MODE === 'api') {
+    if (placeSearchCount) placeSearchCount.hidden = true;
+  } else {
+    filterPlaceOptions();
+    loadStaticReportOptions();
+  }
 })();
