@@ -1,8 +1,10 @@
-/* real-info · 홈 가게명 즉시 검색 (M16 · M25 · M29 · M33.1 자동완성 · 지역 선택)
+/* real-info · 홈 가게명 즉시 검색 (M16 · M25 · M29 · M33.1 자동완성 · M34.1 지역 선택 A+B 합친 안)
    - M33 3단계: api 모드에서는 D1 /api/search 로 검색한다(임베드 목록 없음).
    - M33.1: 입력 중 180ms 디바운스로 자동완성 드롭다운(매장명 + 동네·업종 추천)을 띄우고
      ↑/↓/Enter/Esc·바깥 클릭을 지원한다(모바일 항목 터치 44px 이상).
-   - M33.1: 검색창 바로 아래 '지역·주소 선택'에서 동네를 고르면 고른 동네가 함께 적용된다
+   - M34.1: 검색창 아래 지역 선택 = 겉박스 없이 1줄 드롭다운 트리거(#home-region-trigger) + 내 주변,
+     열면 #home-region-panel(전체 + 세종·서울 동네 칩)이 펼쳐지고, 아래 인기 동네 1탭 칩(#home-popular)과
+     선택 상태를 동기화한다(Esc·바깥 클릭·항목 선택 시 닫힘). 동네를 고르면 고른 동네가 함께 적용된다
      (자동완성 /api/search?area=… · 목록 이동 /matjip/area/<id>/?q=…).
    - static 롤백(assets/data-mode.js 한 줄)이면 data/places.public.json + data/search-index.json 으로 동작한다.
    - 모든 텍스트는 textContent 로만 렌더링한다. */
@@ -389,13 +391,44 @@
     window.location.href = listHref(q);
   }
 
-  /* ---- M33.1: 지역·주소 선택 ---- */
+  /* ---- M34.1: 지역 선택 (A+B 합친 안) — 1줄 드롭다운 트리거 + 열린 패널 + 인기 동네 1탭 칩 ---- */
   var areaChips = [];
   try { areaChips = Array.prototype.slice.call(document.querySelectorAll('[data-home-area]')); } catch (e) { areaChips = []; }
-  var pickEl = document.getElementById('home-region-pick');
-  var pickNameEl = document.getElementById('home-region-pick-name');
-  var pickGoEl = document.getElementById('home-region-go');
-  var pickClearEl = document.getElementById('home-region-clear');
+  var regionEl = document.getElementById('home-region');
+  var regionTrigger = document.getElementById('home-region-trigger');
+  var regionLabelEl = document.getElementById('home-region-trigger-label');
+  var regionMetaEl = document.getElementById('home-region-trigger-meta');
+  var regionSelectWrap = document.getElementById('home-region-select');
+  var regionResetEl = document.getElementById('home-region-reset');
+  var regionPanel = document.getElementById('home-region-panel');
+  var regionAllEl = document.getElementById('home-region-all');
+  var regionGoEl = document.getElementById('home-region-go');
+  var popularScroller = document.getElementById('home-popular-scroller');
+  var REGION_META_TEXT = regionMetaEl ? (regionMetaEl.textContent || '') : '';
+  var REGION_GO_TEXT = regionGoEl ? (regionGoEl.textContent || '전체 목록 보기 →') : '전체 목록 보기 →';
+  var REGION_GO_HREF = regionGoEl ? (regionGoEl.getAttribute('href') || '') : '';
+  var regionOpen = false;
+
+  function setRegionOpen(open) {
+    regionOpen = !!open;
+    if (regionPanel) regionPanel.hidden = !regionOpen;
+    if (regionTrigger) regionTrigger.setAttribute('aria-expanded', regionOpen ? 'true' : 'false');
+    if (regionEl && regionEl.classList) regionEl.classList.toggle('is-open', regionOpen);
+    if (regionOpen) fitRegionPanel();
+  }
+
+  /* 열린 패널이 화면 아래로 넘치지 않게 남은 높이에 맞춘다(360×780 같은 작은 화면) */
+  function fitRegionPanel() {
+    if (!regionPanel || !regionPanel.querySelector) return;
+    var box = regionPanel.querySelector('.dd-panel');
+    if (!box || !box.style) return;
+    try {
+      var top = regionPanel.getBoundingClientRect().top;
+      var avail = Math.floor(window.innerHeight - top - 16);
+      if (avail > 180) box.style.maxHeight = Math.min(520, avail) + 'px';
+    } catch (e) { /* noop */ }
+  }
+  window.addEventListener('resize', function () { if (regionOpen) fitRegionPanel(); });
 
   function syncAreaUI() {
     for (var i = 0; i < areaChips.length; i++) {
@@ -404,60 +437,125 @@
       if (on) areaChips[i].setAttribute('aria-current', 'true');
       else areaChips[i].removeAttribute('aria-current');
     }
+    if (regionAllEl) {
+      var allOn = !selectedArea;
+      if (regionAllEl.classList) regionAllEl.classList.toggle('is-selected', allOn);
+      regionAllEl.setAttribute('aria-pressed', allOn ? 'true' : 'false');
+    }
     if (selectedArea) {
-      if (pickNameEl) pickNameEl.textContent = selectedArea.name;
-      if (pickGoEl) pickGoEl.href = selectedArea.href;
-      if (pickEl) pickEl.hidden = false;
+      if (regionLabelEl) regionLabelEl.textContent = '지역 · ' + selectedArea.name;
+      if (regionMetaEl) regionMetaEl.hidden = true;
+      if (regionSelectWrap && regionSelectWrap.classList) regionSelectWrap.classList.add('has-selection');
+      if (regionResetEl) regionResetEl.hidden = false;
+      if (regionGoEl) {
+        regionGoEl.href = selectedArea.href;
+        regionGoEl.textContent = selectedArea.name + ' 목록 보기 →';
+      }
       input.placeholder = selectedArea.name + '에서 상호·메뉴 검색';
     } else {
-      if (pickEl) pickEl.hidden = true;
+      if (regionLabelEl) regionLabelEl.textContent = '지역 · 전체';
+      if (regionMetaEl) { regionMetaEl.textContent = REGION_META_TEXT; regionMetaEl.hidden = false; }
+      if (regionSelectWrap && regionSelectWrap.classList) regionSelectWrap.classList.remove('has-selection');
+      if (regionResetEl) regionResetEl.hidden = true;
+      if (regionGoEl) {
+        if (REGION_GO_HREF) regionGoEl.href = REGION_GO_HREF;
+        regionGoEl.textContent = REGION_GO_TEXT;
+      }
       input.placeholder = DEFAULT_PLACEHOLDER;
     }
   }
 
-  function setSelectedArea(area) {
-    if (area && selectedArea && area.id === selectedArea.id) {
-      selectedArea = null; /* 같은 동네를 다시 누르면 해제 */
+  /* 검색어가 있으면 고른 동네 기준으로 다시 찾는다 */
+  function rerunAreaSearch() {
+    if (!(input.value || '').trim()) return;
+    if (DATA_HOME_MODE === 'api') {
+      if (apiTimer) window.clearTimeout(apiTimer);
+      runApiSearch((input.value || '').trim());
     } else {
+      renderStatic();
+    }
+  }
+
+  function setSelectedArea(area, toggle) {
+    if (area && toggle && selectedArea && area.id === selectedArea.id) {
+      selectedArea = null; /* 인기 칩: 같은 칩을 다시 누르면 해제 */
+    } else if (!(area && selectedArea && area.id === selectedArea.id)) {
       selectedArea = area;
     }
     syncAreaUI();
-    /* 검색어가 있으면 고른 동네 기준으로 다시 찾는다 */
-    if ((input.value || '').trim()) {
-      if (DATA_HOME_MODE === 'api') {
-        if (apiTimer) window.clearTimeout(apiTimer);
-        runApiSearch((input.value || '').trim());
-      } else {
-        renderStatic();
-      }
-    }
+    rerunAreaSearch();
     if (window.__riTrack) { /* noop — analytics.js 가 input 이벤트를 본다 */ }
   }
 
   for (var ac = 0; ac < areaChips.length; ac++) {
     (function (chip) {
-      /* 동네 칩: 누르면 그 동네를 선택(검색 범위) — 선택된 상태에서 목록 보기 링크로 이동 */
+      /* 동네 칩: 누르면 그 동네를 선택(검색 범위)
+         - 드롭다운 패널 안 동네: 선택 후 패널 닫힘(같은 동네를 다시 눌러도 유지, 해제는 전체·×)
+         - 인기 동네 칩: 선택 토글(같은 칩 재클릭 시 해제) */
       chip.addEventListener('click', function (ev) {
         if (ev && ev.preventDefault) ev.preventDefault();
+        var isPopular = !!(chip.hasAttribute && chip.hasAttribute('data-popular-area'));
         setSelectedArea({
           id: chip.getAttribute('data-home-area') || '',
           name: chip.getAttribute('data-area-name') || '',
           city: chip.getAttribute('data-area-city') || '',
           href: chip.getAttribute('href') || areaHref(chip.getAttribute('data-home-area') || '')
-        });
+        }, isPopular);
+        if (!isPopular) setRegionOpen(false);
       });
     })(areaChips[ac]);
   }
-  if (pickClearEl) {
-    pickClearEl.addEventListener('click', function () {
+  if (regionTrigger && regionPanel) {
+    regionTrigger.addEventListener('click', function () {
+      var next = !regionOpen;
+      setRegionOpen(next);
+      if (next) closeDropdown(); /* 검색 자동완성과 겹치지 않게 */
+    });
+  }
+  if (regionAllEl) {
+    regionAllEl.addEventListener('click', function () {
       selectedArea = null;
       syncAreaUI();
-      if ((input.value || '').trim()) {
-        if (DATA_HOME_MODE === 'api') runApiSearch((input.value || '').trim());
-        else renderStatic();
-      }
+      rerunAreaSearch();
+      setRegionOpen(false);
+    });
+  }
+  if (regionResetEl) {
+    regionResetEl.addEventListener('click', function (ev) {
+      if (ev && ev.stopPropagation) ev.stopPropagation();
+      selectedArea = null;
+      syncAreaUI();
+      rerunAreaSearch();
+      setRegionOpen(false);
       try { input.focus(); } catch (e) { /* noop */ }
     });
+  }
+  /* Esc·바깥 클릭으로 지역 패널 닫기 */
+  document.addEventListener('click', function (ev) {
+    if (!regionOpen) return;
+    var t = ev.target;
+    if (regionEl && t && regionEl.contains && regionEl.contains(t)) return;
+    setRegionOpen(false);
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (regionOpen && ev.key === 'Escape') {
+      setRegionOpen(false);
+      try { regionTrigger.focus(); } catch (e) { /* noop */ }
+    }
+  });
+
+  /* 인기 동네 가로 스크롤 — 넘칠 때만 양끝 페이드 마스크(.has-overflow / .has-overflow-left) */
+  function updatePopularScroller() {
+    if (!popularScroller || !popularScroller.classList) return;
+    var overflow = popularScroller.scrollWidth - popularScroller.clientWidth;
+    var atEnd = popularScroller.scrollLeft + popularScroller.clientWidth >= popularScroller.scrollWidth - 1;
+    popularScroller.classList.toggle('has-overflow', overflow > 1 && !atEnd);
+    popularScroller.classList.toggle('has-overflow-left', overflow > 1 && popularScroller.scrollLeft > 1);
+  }
+  if (popularScroller) {
+    popularScroller.addEventListener('scroll', updatePopularScroller, { passive: true });
+    window.addEventListener('resize', updatePopularScroller);
+    window.addEventListener('load', updatePopularScroller);
   }
 
   input.addEventListener('focus', function () {
@@ -514,71 +612,10 @@
     closeDropdown();
   });
 
-  /* M24: 홈 도시 탭(전체 · 세종 · 서울) — 고른 도시의 지역 칩 묶음만 보여 준다 */
-  var cityTabs = document.querySelectorAll ? Array.prototype.slice.call(document.querySelectorAll('.city-tab[data-home-city]')) : [];
-  var cityGroups = document.querySelectorAll ? Array.prototype.slice.call(document.querySelectorAll('.home-area-group[data-home-city-group]')) : [];
-  var areaGroupsEl = document.getElementById('home-area-groups');
-  var regionToggle = document.getElementById('home-region-toggle');
-  var regionSection = areaGroupsEl && areaGroupsEl.closest ? areaGroupsEl.closest('.m301-region') : null;
-
-  /* M30.1: 컴팩트 지역 스크롤 행 — 넘칠 때만 오른쪽 페이드 힌트(.has-overflow) */
-  function updateHomeScroller() {
-    if (!areaGroupsEl || !areaGroupsEl.classList) return;
-    var compact = areaGroupsEl.classList.contains('is-compact');
-    if (!compact) { areaGroupsEl.classList.remove('has-overflow'); return; }
-    var padR = 0;
-    try {
-      if (window.getComputedStyle) padR = parseFloat(window.getComputedStyle(areaGroupsEl).paddingRight) || 0;
-    } catch (e) { padR = 0; }
-    var overflow = areaGroupsEl.scrollWidth - areaGroupsEl.clientWidth - padR;
-    var atEnd = areaGroupsEl.scrollLeft + areaGroupsEl.clientWidth >= areaGroupsEl.scrollWidth - padR - 1;
-    areaGroupsEl.classList.toggle('has-overflow', overflow > 1 && !atEnd);
-    areaGroupsEl.classList.toggle('has-overflow-left', overflow > 1 && areaGroupsEl.scrollLeft > 1);
-  }
-
-  function applyHomeCity(city) {
-    cityTabs.forEach(function (tab) {
-      var on = tab.getAttribute('data-home-city') === city;
-      tab.classList.toggle('is-active', on);
-      tab.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
-    cityGroups.forEach(function (group) {
-      var gid = group.getAttribute('data-home-city-group');
-      group.hidden = city !== 'all' && gid !== city;
-    });
-    if (selectedArea && city !== 'all' && selectedArea.city && selectedArea.city !== city) {
-      selectedArea = null;
-      syncAreaUI();
-    }
-    if (areaGroupsEl && areaGroupsEl.scrollLeft) areaGroupsEl.scrollLeft = 0;
-    updateHomeScroller();
-  }
-  cityTabs.forEach(function (tab) {
-    tab.addEventListener('click', function () {
-      applyHomeCity(tab.getAttribute('data-home-city') || 'all');
-    });
-  });
-  applyHomeCity('all');
+  /* M34.1: 인기 동네 칩 페이드 초기 계산(첫 페인트 뒤 폭이 정해지면 다시) */
   syncAreaUI();
-
-  /* M30: 25개 지역 그리드 접기/펼치기 — 기본은 도시별 앞 6개 + 전체만 보이는 컴팩트 한 줄 스크롤 */
-  if (areaGroupsEl && regionToggle) {
-    var regionTotal = regionToggle.getAttribute('data-total') || '';
-    var setRegionOpen = function (open) {
-      if (areaGroupsEl.classList) areaGroupsEl.classList.toggle('is-compact', !open);
-      if (regionSection && regionSection.classList) regionSection.classList.toggle('is-open', !!open);
-      regionToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      regionToggle.textContent = open ? '지역 접기 ▴' : '전체 ' + regionTotal + '개 보기 ▾';
-      updateHomeScroller();
-    };
-    regionToggle.addEventListener('click', function () {
-      var open = areaGroupsEl.classList && areaGroupsEl.classList.contains('is-compact');
-      setRegionOpen(!!open);
-    });
-    areaGroupsEl.addEventListener('scroll', updateHomeScroller, { passive: true });
-    window.addEventListener('resize', updateHomeScroller);
-    setRegionOpen(false);
-  }
+  updatePopularScroller();
+  window.setTimeout(updatePopularScroller, 0);
 
   /* M34: 내 주변 1탭 버튼 — 현재 위치를 한 번 받아 목록(/matjip/?near=1&lat&lng&radius=1000)으로 바로 이동.
      좌표는 브라우저 주소에만 잠시 쓰고 서버 DB·통계에는 보내지 않는다(analytics.js 는 pathname 만 보낸다).
@@ -595,10 +632,9 @@
   }
   function focusRegionSelect() {
     try {
-      var target = document.getElementById('home-city-tabs') || document.getElementById('home-region');
+      var target = document.getElementById('home-region') || regionTrigger;
       if (target && typeof target.scrollIntoView === 'function') target.scrollIntoView({ block: 'center', behavior: 'smooth' });
-      var first = document.querySelector ? document.querySelector('#home-city-tabs .city-tab') : null;
-      if (first && typeof first.focus === 'function') first.focus({ preventScroll: true });
+      if (regionTrigger && typeof regionTrigger.focus === 'function') regionTrigger.focus({ preventScroll: true });
     } catch (e) { /* noop */ }
   }
   function homeNearErrorText(err) {
